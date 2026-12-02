@@ -1,757 +1,971 @@
 [
   {
-    "title": "PP and far-right Vox win 184-seat majority in Spain on record turnout, ousting Sánchez and setting up first far-right government role since Franco",
-    "summary": "Spain's conservative People's Party (PP) under Alberto Núñez Feijóo won 132 seats and Santiago Abascal's far-right Vox 52 in Sunday's snap election, a combined 184 against the 176 needed for a majority in the 350-seat congress, while Pedro Sánchez's Socialists took about 116; turnout above 78% was a 40-year record. Sánchez, who called the vote in October after the PP, Vox and Junts sank his housing legislation, conceded in a call to Feijóo, called it a 'sad night' for Spain and urged progressive Spain to 'stand firm'. Feijóo promised to 'tear down all the walls and open all the doors' and govern for all Spaniards, cutting off supporters chanting for Sánchez's imprisonment, and will need Vox, which campaigned on remigration and priority for Spanish-born people in housing and services, to form the first government with far-right participation since Franco's dictatorship ended in the 1970s. Donald Trump said Sánchez 'did a terrible job' and 'deserves to lose', Marine Le Pen hailed a 'patriotic wave' sweeping Europe and Giorgia Meloni congratulated Feijóo and Abascal, while Ursula von der Leyen pledged to work with Feijóo and the European parliament's Left leader Manon Aubry called the result a 'cataclysm'.",
+    "title": "Nvidia's Jensen Huang denies passing secrets to suspected Chinese spy in 12-hour House testimony, admits some chips diverted to China as lawmakers cite 'wilful blindness'",
+    "summary": "Nvidia CEO Jensen Huang, reinstated more than a week after resigning over extramarital affairs, was questioned for nearly 12 hours behind closed doors on Tuesday by the House Foreign Affairs Committee and the select committee on China over his affair with Alice Huang, a former executive at Nvidia's Singapore-based customer Megaspeed whom US intelligence believes worked for Chinese intelligence, and over the diversion of Nvidia's AI chips to China. In prepared remarks he said he did not believe she was a spy, had never received a defensive intelligence briefing about her and did not believe he 'ever provided sensitive or confidential information about Nvidia or anything else' to her. Lawmakers said he repeatedly answered 'I don't know' or 'I don't recall', said he had been unaware of Megaspeed's role in chip smuggling and of China's intelligence laws, and said key decisions were left to general counsel Tim Teter and CFO Colette Kress. Foreign Affairs chairman Brian Mast accused him of 'wilful blindness' to national security, China committee chairman John Moolenaar said Huang had dropped his claim that chip smuggling was 'fake news' and had been 'very naive' about China, and top Democrat Gregory Meeks said Huang admitted under oath for the first time that some chips had been diverted to China. Lawmakers also asked about Nvidia's $25 million donation to President Trump's ballroom project, while Teter, Nvidia's key channel to the Commerce Department, was due to testify on Wednesday; Trump has stood by Huang.",
     "sources": [
       {
-        "source": "nytimes.com",
-        "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
-        "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html"
+        "source": "cnn.com",
+        "title": "Nvidia’s top lawyer helped shape US chip policy. Now lawmakers want answers",
+        "url": "https://www.cnn.com/2026/12/02/politics/nvidia-lawyer-tim-teter-testimony-us-chip-policy"
       },
       {
         "source": "cnn.com",
-        "title": "Conservatives win Spain’s election but need far right to govern, ending 8 years of PM Sánchez",
-        "url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl"
+        "title": "‘Willful blindness’: Lawmakers slam Jensen Huang for unsatisfying answers on Nvidia scandal, chip smuggling",
+        "url": "https://www.cnn.com/2026/12/01/politics/jensen-huang-testimony-capitol-hill-nvidia"
       },
       {
         "source": "bbc.com",
-        "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
-        "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss"
+        "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+        "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
       },
       {
         "source": "aljazeera.com",
-        "title": "Spain swings to the right, handing Vox kingmaker role",
-        "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss"
+        "title": "Nvidia’s Huang denies sharing secrets: Key takeaways from Congress hearing",
+        "url": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss"
       },
       {
-        "source": "npr.org",
-        "title": "Spain's conservative party wins, but will need far-right to govern",
-        "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives"
-      },
-      {
-        "source": "theguardian.com",
-        "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
-        "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe"
+        "source": "aljazeera.com",
+        "title": "US lawmakers hit out at Jensen Huang over alleged spy links",
+        "url": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss"
       },
       {
         "source": "theguardian.com",
-        "title": "Triumph of the right in Spain will send shockwaves across Europe",
-        "url": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe"
-      },
-      {
-        "source": "theguardian.com",
-        "title": "Spain’s rightwing parties win majority, ending Sánchez era",
-        "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory"
+        "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+        "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
       },
       {
         "source": "lemonde.fr/en",
-        "title": "Spanish conservatives' election victory paves way for far-right Vox to enter government",
-        "url": "https://www.lemonde.fr/en/international/article/2026/11/30/spanish-conservatives-election-victory-paves-the-way-for-far-right-vox-to-enter-power_6791743_4.html"
+        "title": "US lawmaker says Nvidia chief admits some chips 'diverted' to China",
+        "url": "https://www.lemonde.fr/en/international/article/2026/12/01/nvidia-chief-jensen-huang-arrives-at-us-congress-for-questioning-over-china-spy-scandal_6792865_4.html"
       },
       {
         "source": "welt.de",
-        "title": "'He lost? Oh, that's good. He deserved it' – Trump celebrates Sánchez's defeat",
-        "url": "https://www.welt.de/politik/ausland/article6b0ca2b9a31ad7ed7343e019/spanien-er-hat-verloren-oh-das-ist-gut-er-hat-es-verdient-trump-freut-sich-ueber-sanchez-niederlage.html"
+        "title": "Nvidia chief admits knowledge of chip diversion to China – $25 million donation for ballroom",
+        "url": "https://www.welt.de/politik/ausland/article6b0fa4fd741a4ef94785b9f6/12-stuendige-anhoerung-nvidia-chef-raeumt-wissen-ueber-chip-umleitung-nach-china-ein-25-mio-spende-fuer-ballsaal.html"
       },
       {
         "source": "welt.de",
-        "title": "'Tore down the wall' – right-wing alliance wins absolute majority in Spain",
-        "url": "https://www.welt.de/politik/ausland/article6b0c794ca31ad7ed7343de32/wahl-in-spanien-rechtsbuendnis-holt-die-absolute-mehrheit-sozialist-sanchez-abgewaehlt.html"
+        "title": "'I did not have the impression that she was a spy,' says Nvidia chief Jensen Huang",
+        "url": "https://www.welt.de/politik/ausland/article6b0edbe6741a4ef94785ad39/nvidia-chef-jensen-huang-ich-hatte-nicht-den-eindruck-dass-sie-eine-spionin-war.html"
       },
       {
-        "source": "bloomberght.com",
-        "title": "İspanya'da seçimin galibi sağ blok oldu",
-        "url": "https://www.bloomberght.com/ispanya-da-secimin-galibi-sag-blok-oldu-3796015"
+        "source": "sozcu.com.tr",
+        "title": "Kongre'den Nvidia CEO'suna ağır suçlama: 'Bilerek görmezden geldi'",
+        "url": "https://www.sozcu.com.tr/kongre-den-nvidia-ceo-suna-agir-suclama-bilerek-gormezden-geldi-p386104"
       },
       {
         "source": "bbc.com/turkce",
-        "title": "İspanya seçimlerini sağ partiler kazandı, Başbakan Sanchez yenilgiyi kabul etti",
-        "url": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss"
+        "title": "Jensen Huang'dan Kongre'ye açıklama: 'Gizli bilgiler verdiğimi düşünmüyorum'",
+        "url": "https://www.bbc.com/turkce/articles/c6n4k1jz791vo?at_medium=RSS&at_campaign=rss"
       }
     ]
   },
   {
-    "title": "Netanyahu–Eisenkot unity talks end without a deal despite Netanyahu offering his rival the first turn as prime minister, as Eisenkot presses on with a coalition",
-    "summary": "Caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot held about two hours of 'businesslike' talks on Sunday at the Kirya military headquarters in Tel Aviv on a national unity government, but Hebrew media reported serious gaps and a decision not to hold further meetings between the negotiating teams. On Saturday Netanyahu had offered to let Eisenkot serve first as prime minister in a rotation, citing the 'existential threat', but reports said the offer was conditioned on Eisenkot taking office only after Netanyahu settled an unspecified security matter, which Eisenkot's Yashar party rejected. Eisenkot, tasked by President Isaac Herzog with forming a government, told Netanyahu that Likud could join later if it accepted its principles and has vowed to announce a government by the 6 December deadline. Netanyahu's bloc won 53 seats and Eisenkot's four-party bloc 48 in October's election, both short of 61 in the 120-seat Knesset, while Arab-led parties won 19 seats and Eisenkot's allies disagree over including Arab or ultra-Orthodox parties.",
+    "title": "Warren Buffett, the 'Oracle of Omaha' who built Berkshire Hathaway into a trillion-dollar conglomerate, dies at 96 as Obama and Clinton lead tributes",
+    "summary": "Warren Buffett, the 'Oracle of Omaha' and one of the world's richest people and most generous philanthropists, died peacefully on Tuesday aged 96, Berkshire Hathaway announced. Over nearly six decades he turned a struggling textile manufacturer into a conglomerate spanning insurance, energy, a railroad and consumer goods, consistently outpacing the S&P 500; he stepped down as CEO at the end of 2025 and as chairman in September, becoming chairman emeritus. Buffett, whose fortune Forbes put at $144.6 billion when he retired, pledged in 2006 to give away 99% of it and launched the Giving Pledge with Bill Gates in 2010. Former President Barack Obama said Buffett's skill as an investor made him one of the richest men in the world 'but his integrity made him one of the most admired', Bill and Hillary Clinton also paid tribute, and his son Howard Buffett, Berkshire's chairman, said the family had lost a man whose guidance, humor and steady presence shaped their lives.",
     "sources": [
       {
-        "source": "nytimes.com",
-        "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-        "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html"
-      },
-      {
-        "source": "nytimes.com",
-        "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
-        "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html"
+        "source": "cnn.com",
+        "title": "Warren Buffett, legendary investor, dies at 96",
+        "url": "https://www.cnn.com/2026/12/01/economy/warren-buffett-obituary"
       },
       {
         "source": "bbc.com",
-        "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-        "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+        "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+        "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
       },
       {
         "source": "npr.org",
-        "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
-        "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government"
+        "title": "Legendary investor Warren Buffett dies",
+        "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
       },
       {
-        "source": "theguardian.com",
-        "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
-        "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
-      },
-      {
-        "source": "welt.de",
-        "title": "Eisenkot breaks off talks with Netanyahu on a unity government for now",
-        "url": "https://www.welt.de/politik/ausland/article6b0c2e5a7df78695bac97ff4/regierungsbildung-in-israel-eisenkot-bricht-gespraeche-mit-netanjahu-ueber-einheitsregierung-vorerst-ab.html"
-      },
-      {
-        "source": "veryansintv.com/direct",
-        "title": "İsrail’de Netanyahu ve Eisenkot koalisyon krizini aşmak için görüştü",
-        "url": "https://www.veryansintv.com/israilde-netanyahu-ve-eisenkot-koalisyon-krizini-asmak-icin-gorustu"
+        "source": "bloomberght.com",
+        "title": "Usta yatırımcı Warren Buffett 96 yaşında hayatını kaybetti",
+        "url": "https://www.bloomberght.com/duayen-yatirimci-warren-buffett-hayatini-kaybetti-3796262"
       },
       {
         "source": "bbc.com/turkce",
-        "title": "İsrail'de Netanyahu - Eisenkot görüşmesinden 'ulusal birlik hükümeti' çıkmadı",
-        "url": "https://www.bbc.com/turkce/articles/cry49jezjy3go?at_medium=RSS&at_campaign=rss"
+        "title": "ABD'li milyarder yatırımcı Warren Buffett 96 yaşında hayatını kaybetti",
+        "url": "https://www.bbc.com/turkce/articles/c6q8ld54z7nqo?at_medium=RSS&at_campaign=rss"
       }
     ]
   },
   {
-    "title": "Kim Jong Un heads to China for Xi-hosted state visit, rebuffing Trump's meeting offers as Beijing and Pyongyang coordinate ahead of Xi–Trump G20 summit",
-    "summary": "North Korean leader Kim Jong Un will make a state visit to China at Xi Jinping's invitation, state media in both countries announced on Monday, the first time Beijing has given a Kim trip its highest protocol grade. South Korea's spy agency said Kim would leave by special train on Monday, pass through the border city of Dandong early Tuesday and return on Thursday, with the two sides expected to 'coordinate messages toward the US' before the US-China G20 summit in Florida in two weeks. The visit, Kim's second meeting with Xi this year, follows Xi's trilateral talks with Donald Trump and Vladimir Putin in Shenzhen, where efforts to arrange a Trump-Kim meeting did not materialise, and comes days after Kim was shown inspecting atomic warheads and calling North Korea's nuclear status an 'irreversible reality'. South Korean President Lee Jae Myung called a Kim-Xi meeting 'a good thing', while analysts said China's ability to mediate between Pyongyang and Washington is limited.",
+    "title": "Kim Jong Un makes first North Korean state visit to China since 1982 as Xi pledges firm support and both vow 'most special' strategic ties",
+    "summary": "North Korean leader Kim Jong Un arrived in Beijing on Tuesday on his armored train for his first state visit to China, the first by a North Korean leader since 1982, and was received with a military display, a red-carpet ceremony at the Great Hall of the People and a banquet. In talks with President Xi Jinping, Kim called developing ties with Beijing the 'primary strategic task' of Pyongyang's foreign policy and pledged 'the most special, sincere and durable strategic relations', while Xi said China's 'firm support' for Kim's leadership 'will not change' and the two agreed on closer political and economic collaboration, according to state media. On Wednesday the leaders and their wives, Peng Liyuan and Ri Sol Ju, met over tea at Zhongnanhai as Beijing, long Pyongyang's diplomatic backer and economic lifeline, draws closer to North Korea after years in which Kim prioritized ties with Russia, supplying weapons and troops for its war against Ukraine.",
     "sources": [
       {
         "source": "nytimes.com",
-        "title": "North Korean Leader Kim Jong Un to Visit China",
-        "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
-      },
-      {
-        "source": "cnn.com",
-        "title": "Kim Jong Un to visit China after resisting offer to meet Trump",
-        "url": "https://www.cnn.com/2026/11/29/asia/xi-jinping-invites-north-koreas-kim-jong-un-to-visit-intl-hnk"
+        "title": "Xi Signals Closer Ties With Kim Amid North Korea’s Tilt Toward Russia",
+        "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
       },
       {
         "source": "bbc.com",
-        "title": "Kim Jong Un to visit China, says state media",
-        "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+        "title": "North Korea and China pledged closer ties in Kim's first state visit",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "source": "theguardian.com",
-        "title": "Kim Jong-un heading to China for state visit hosted by Xi Jinping",
-        "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
-      }
-    ]
-  },
-  {
-    "title": "Pakistan, Türkiye ve Suudi Arabistan'la Mekke Ortak Savunma Anlaşması'na bağlılığı teyit etmesinin ardından Husi saldırılarına karşı Suudi Arabistan'a asker gönderdi",
-    "summary": "Pakistan ordusu pazar günü, Yemen'deki İran destekli Husilerin saldırılarına karşı Suudi Arabistan'ın savunmasını güçlendirmek üzere ülkeye asker gönderdiğini ve birliklerin mevcut savunma iş birliği düzenlemeleri kapsamında Suudi topraklarında görev yapacağını açıkladı; asker sayısı, görev tanımı ve süre açıklanmadı. Duyuru, 27 Kasım'da İslamabad'da Pakistan, Suudi Arabistan ve Türkiye'den üst düzey sivil ve askeri yetkililerin bir araya geldiği ve Husi saldırılarının kınandığı toplantıdan sonra geldi. Üç ülke, 7 Ağustos'ta imzalanan ve TBMM'de de onaylanan, üyelerden birine yapılan silahlı saldırıyı hepsine yapılmış sayan Mekke Ortak Savunma Anlaşması'na bağlılıklarını yinelemişti. Cumartesi günü Pakistan Savunma Bakanı Khawaja Muhammad Asif ve Suudi Arabistan'ın İslamabad Büyükelçisi'nin katıldığı bir uğurlama töreni düzenlendi. Husilerin Kızıldeniz kıyısını ele geçirmesi ve krallığa füze ve İHA saldırıları karşısında Suudi Arabistan, Türkiye, Pakistan, Mısır ve Suriye gibi bölgesel müttefiklerinden destek istemişti; Reuters ekimde Pakistan'ın krallıkta 30-40 bin asker konuşlandırdığını bildirmişti.",
-    "sources": [
-      {
-        "source": "nytimes.com",
-        "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
-        "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html"
+        "source": "aljazeera.com",
+        "title": "N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi",
+        "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss"
       },
       {
         "source": "npr.org",
-        "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-        "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
-      },
-      {
-        "source": "sozcu.com.tr",
-        "title": "Mekke ittifakının ilk askeri sınavı: Pakistan Suudi Arabistan'a asker gönderiyor",
-        "url": "https://www.sozcu.com.tr/mekke-ittifakinin-ilk-askeri-sinavi-pakistan-suudi-arabistan-a-asker-gonderiyor-p385486"
-      },
-      {
-        "source": "bbc.com/turkce",
-        "title": "Pakistan, Mekke İttifakı toplantısı sonrası Suudi Arabistan'a asker gönderdi",
-        "url": "https://www.bbc.com/turkce/articles/cm9w9dwgyrv0o?at_medium=RSS&at_campaign=rss"
-      }
-    ]
-  },
-  {
-    "title": "Jensen Huang faces closed House hearing Tuesday and public Senate grilling Thursday as Himes says probe should focus on alleged Chinese spy Alice Huang",
-    "summary": "Nvidia CEO Jensen Huang will appear on Tuesday in a closed session of three House committees and on Thursday in public before the Senate Banking Committee over how Nvidia's advanced chips reached China despite export controls and whether he was the target of a Chinese espionage operation; Nvidia's general counsel Tim Teter testifies on Wednesday. Incoming House Intelligence Committee chair Jim Himes told CNN he is 'a lot less interested in Jensen Huang than I am in Alice Huang', the Chinese citizen with whom Huang admitted an affair and whom US intelligence believes was recruited by China's Ministry of State Security, calling her 'the bridge' through which information such as R&D locations, chip release timetables and the president's movements in China could have flowed. Alice Huang, former CEO of Megaspeed International, Nvidia's largest buyer in Asia, allegedly helped smuggle Blackwell chips into China; she has stayed silent and was reportedly in Beijing this month. Huang, reinstated by Nvidia's board with Trump's help after resigning, also faces Justice Department and board investigations, while Congress weighs an 18-month ban on Blackwell sales to China and tracking requirements for exported chips.",
-    "sources": [
-      {
-        "source": "cnn.com",
-        "title": "Incoming House intel chair says investigation into Nvidia scandal should focus on Alice Huang",
-        "url": "https://www.cnn.com/2026/11/29/politics/nvidia-scandal-house-investigation-alice-huang"
+        "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
       },
       {
         "source": "theguardian.com",
-        "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
-        "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
-      },
-      {
-        "source": "bloomberght.com",
-        "title": "Nvidia CEO'su Huang'ın zorlu Kongre sınavı",
-        "url": "https://www.bloomberght.com/nvidia-ceo-su-huang-in-zorlu-kongre-sinavi-3796019"
+        "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+        "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
       }
     ]
   },
   {
-    "title": "Israel's cabinet approves pilot deployment of the US-backed International Stabilization Force in Gaza to disarm Hamas after weeks of White House pressure",
-    "summary": "Israel's security cabinet decided on Sunday to allow an 'initial pilot' of the US-backed International Stabilization Force (ISF) into Gaza 'with one mission: disarming Hamas', after weeks of pressure from the White House and Donald Trump's Board of Peace to honour the October 2025 ceasefire plan. The cabinet had approved the deployment in July but soon suspended it, and Netanyahu's government had refused to let the force in before Hamas disarmed and rejected Turkish and Qatari personnel, an option that did not come up in the new vote; National Security Minister Itamar Ben-Gvir was the only minister to vote against. The foreign ministry said no reconstruction will begin before Hamas is disarmed and the Strip demilitarised, while the Board of Peace's Gaza envoy Nickolay Mladenov called it 'a critical and meaningful step'. Hamas said the move should not divert attention from Israel's commitments, including a real ceasefire, aid entry and lifting the blockade, and Trump was expected to meet Board of Peace officials including Jared Kushner and Tony Blair on Monday.",
-    "sources": [
-      {
-        "source": "aljazeera.com",
-        "title": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
-        "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
-      },
-      {
-        "source": "welt.de",
-        "title": "Israel's cabinet approves deployment of a peacekeeping force to Gaza",
-        "url": "https://www.welt.de/politik/ausland/article6b0cc74da31ad7ed7343e0e6/druck-aus-usa-israels-kabinett-billigt-entsendung-einer-friedenstruppe-nach-gaza.html"
-      },
-      {
-        "source": "sozcu.com.tr",
-        "title": "Ne yaptıysa ABD'yi ikna edemedi: Netanyahu'nun canını sıkan Gazze kararı",
-        "url": "https://www.sozcu.com.tr/ne-yaptiysa-ikna-edemedi-netanyahu-nun-canini-sikan-gazze-karari-p385484"
-      }
-    ]
-  },
-  {
-    "title": "Pakistan's first astronaut Muhammad Zeeshan Ali returns from China's Tiangong station as the first foreigner on a Chinese mission, boosting Beijing's space diplomacy",
-    "summary": "Pakistani astronaut Muhammad Zeeshan Ali, a 40-year-old Pakistan Air Force pilot and the first foreigner to fly on a Chinese space mission, landed at the Dongfeng site in Inner Mongolia before dawn on Monday after five days aboard China's Tiangong space station. Ali, who conducted four joint China-Pakistan experiments in life and materials sciences, said 'words can't capture the magnitude of this magnificent experience', and Prime Minister Shehbaz Sharif hailed 'a proud new chapter in Pakistan-China all-weather friendship'. The mission is one of Beijing's most high-profile efforts in space diplomacy as the NASA-led International Space Station faces possible retirement by 2030, with China targeting a crewed lunar landing in 2030 and a Pakistani-built rover set to fly on a Chinese lunar mission around 2028.",
-    "sources": [
-      {
-        "source": "cnn.com",
-        "title": "The International Space Station is winding down. China’s version just hosted a Pakistani astronaut in historic first",
-        "url": "https://www.cnn.com/2026/11/30/china/china-tiangong-space-station-hosts-pakistan-astronaut-intl-hnk"
-      },
-      {
-        "source": "aljazeera.com",
-        "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
-        "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss"
-      }
-    ]
-  },
-  {
-    "title": "İran Yüksek Ulusal Güvenlik Konseyi Sekreteri Rızai, ABD savaşı yeniden başlatırsa bölgedeki ABD veri merkezlerini vurup 'yüzyılın en büyük ekonomik krizini' yaşatacaklarını söyledi",
-    "summary": "İran Yüksek Ulusal Güvenlik Konseyi Sekreteri Muhsin Rızai, CNN'e verdiği özel röportajda ABD Başkanı Donald Trump'ın İran'la savaşı yeniden başlatması halinde Tahran'ın bölgede inşa halindeki ABD şirketlerine ait yapay zekâ veri merkezlerini hedef alacağını ve ABD'de 1929'dan daha ağır 'yüzyılın en büyük ekonomik krizini' başlatacaklarını söyledi. 'ABD ekonomisinin kalbi şu an ayaklarımızın altında' diyen Rızai, ABD sermaye piyasalarının sert bir çöküş yaşayacağını, coğrafi sınır tanımadan bölgedeki ABD askeri ve ekonomik hedeflerine karşılık vereceklerini ve dört ay önce yeniden uygulanan deniz ablukasını kırmaya hazırlandıklarını belirtti. Rızai, ABD'nin ekonomik baskıyla protestoları tetikleyip ardından silahlı grupları harekete geçirmeyi ve öldürülen protestocu sayısını bahane ederek İran'ı bombalamayı planladığını öne sürdü. 1981-1997 arasında Devrim Muhafızları'na komuta eden ve dört kez cumhurbaşkanlığına aday olan Rızai, ağustosta atanmasından bu yana ilk kez uluslararası bir medya kuruluşuna konuştu.",
-    "sources": [
-      {
-        "source": "cnn.com",
-        "title": "Exclusive: Iran’s top security official vows to inflict ‘economic crisis’ if US restarts conflict",
-        "url": "https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk"
-      },
-      {
-        "source": "bloomberght.com",
-        "title": "İran'dan veri merkezlerine saldırı uyarısı",
-        "url": "https://www.bloomberght.com/iran-dan-veri-merkezlerine-saldiri-uyarisi-3796033"
-      }
-    ]
-  },
-  {
-    "title": "Swiss voters approve easing arms export rules by 54.3% to allow sales to 36 Western countries even at war, with Ukraine still excluded",
-    "summary": "Swiss voters on Sunday approved a reform easing the neutral country's strict arms export rules by 54.3% to 45.7%, upholding changes parliament passed in 2025 after Russia's invasion of Ukraine raised European security concerns and Swiss arms exports plummeted. The amendment lets Switzerland sell weapons to 36 countries, including all EU and EFTA members except Liechtenstein, plus the US, UK, Japan, Canada, Australia, New Zealand and Argentina, even when they are at war, and drops the requirement that buyers seek permission before re-exporting. Supporters said it was vital to keep the Swiss arms industry competitive, while the Social Democrats, Greens and NGOs that forced the referendum warned it endangers neutrality and could put Swiss weapons in war zones. Ukraine will not benefit, as neutrality laws still bar exports to Kyiv while Russia remains under embargo.",
-    "sources": [
-      {
-        "source": "bbc.com",
-        "title": "Switzerland votes to ease strict arms export rules",
-        "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "source": "welt.de",
-        "title": "Swiss vote for a 'firecracker ban' and arms exports",
-        "url": "https://www.welt.de/politik/ausland/article6b0c1b2c39d357ec27be2bb8/volksabstimmung-schweizer-stimmen-fuer-ein-boellerverbot-und-waffenexporte.html"
-      }
-    ]
-  },
-  {
-    "title": "US military destroys Iranian sea drone laying mines in Hormuz after Iran says three tankers hit mines, as Araghchi keeps two-day reopening offer",
-    "summary": "US Central Command said a US military aircraft destroyed a sea drone launched by Iran's Revolutionary Guards to lay mines in the Strait of Hormuz before any mines were placed, adding that it had finished clearing Iranian mines from all international shipping routes a week earlier and had escorted more than 4,000 merchant ships carrying two billion barrels of crude through the strait. Iran's IRGC said three oil tankers exploded after hitting naval mines on Sunday, one of them 2km off Ghanam Island, and its navy blamed the ships' use of 'unauthorised' routes based on 'misleading assurances' from CENTCOM; some experts question whether the blasts were caused by mines or by Iranian drones or cruise missiles. Foreign Minister Abbas Araghchi said Iran's offer to reopen the strait within two days if the US meets its terms remains on the table but there are no new developments in negotiations, while President Masoud Pezeshkian said Tehran would pursue talks but 'not accept humiliation'.",
-    "sources": [
-      {
-        "source": "aljazeera.com",
-        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss"
-      },
-      {
-        "source": "welt.de",
-        "title": "Strait of Hormuz conflict – US military stops Iran from laying sea mines",
-        "url": "https://www.welt.de/politik/ausland/article6b0d00ac741a4ef94784d30a/drohnen-abschuss-konflikt-in-strasse-von-hormus-us-militaer-hindert-iran-am-auslegen-von-seeminen.html"
-      }
-    ]
-  },
-  {
-    "title": "İngiltere'de Kültür Bakanı Lisa Nandy'nin Netflix ve Disney+ gibi platformların abonelerine yıllık 180 sterlinlik BBC lisans ücreti getirmeyi planladığı bildirildi",
-    "summary": "The Sunday Times'ın haberine göre İngiltere Kültür Bakanı Lisa Nandy, yıllık 180 sterlin (yaklaşık 11 bin 980 TL) tutarındaki BBC lisans ücretinin Netflix, Amazon Prime Video, Disney+, Discovery+ ve HBO Max gibi yayın platformlarının abonelerini de kapsamasını öngören planı yıl sonundan önce açıklamaya hazırlanıyor. Plan yürürlüğe girerse milyonlarca hane, BBC içeriklerini hiç izlemese bile aboneliklerine ek olarak bu ücreti ödemek zorunda kalacak; YouTube, Instagram ve TikTok kapsam dışında tutulacak. Hükümet, BBC'nin 11 yıllık kuruluş sözleşmesinin 31 Aralık 2027'de sona ermesi öncesinde kurumun finansmanını yeniden düzenlemenin yollarını araştırıyor; şu an haneler yalnızca canlı yayın izlediklerinde ya da BBC iPlayer kullandıklarında lisans ücreti ödüyor. Gazete bilginin kaynağını açıklamazken haber ülkede şimdiden yoğun tartışmalara yol açtı.",
-    "sources": [
-      {
-        "source": "welt.de",
-        "title": "Streaming service users to pay the BBC licence fee too, 'Times' reports",
-        "url": "https://www.welt.de/politik/ausland/article6b0bf3407df78695bac979c2/grossbritannien-nutzer-von-streaming-diensten-sollen-laut-times-auch-bbc-rundfunkgebuehr-zahlen.html"
-      },
-      {
-        "source": "sozcu.com.tr",
-        "title": "Netflix ve Disney+ aboneleri bu kararı konuşuyor: İzlemeyen bile her yıl ödemek zorunda",
-        "url": "https://www.sozcu.com.tr/netflix-ve-disney-aboneleri-bu-karari-konusuyor-izlemeyen-bile-her-yil-odemek-zorunda-p385473"
-      }
-    ]
-  },
-  {
-    "title": "Halk TV sahibi Cafer Mahiroğlu soruşturmasında spikerler dahil 9 kişi adliyeye sevk edildi; Mahiroğlu suçlamaları reddederek hükümetin medyayı kontrol etmek istediğini söyledi",
-    "summary": "İstanbul Cumhuriyet Başsavcılığı'nın Halk TV'nin sahibi Cafer Mahiroğlu hakkında rüşvet, ihaleye fesat karıştırma ve suçtan kaynaklanan malvarlığını aklama suçlamalarıyla yürüttüğü soruşturmanın üçüncü ayağında 27 Kasım'da gözaltına alınan 9 kişi adliyeye sevk edildi. Sevk edilenler arasında Halk TV spikerleri Özge Ece Bayramoğlu (Ece Üner) ile Özgürdeniz (Deniz) Bayramoğlu, BUSTECH yöneticileri ve İzmir Büyükşehir Belediyesi Makine İkmal Bakım ve Onarım Daire Başkanı Ulaş Eroğlu bulunuyor. Soruşturmada yedek parça şirketleriyle anlaşılarak fatura bedelinin yüzde 12-14'ü komisyon karşılığında BUSTECH adına sahte faturalar düzenlendiği, çeklerin Halk TV'nin kasasında ele geçirildiği ve spiker çiftine talimatla gerçeğe aykırı haber yayımlamaları karşılığında aylık 1 milyon 650 bin lira gayriresmi ödeme yapıldığı öne sürüldü. BBC'ye konuşan Mahiroğlu suçlamaları 'tamamen yanlış' diyerek reddetti, Türkiye'ye dönerse tutuklanabileceğini söyledi ve 'Hükümet bütün medyayı kontrol etmek istiyor' dedi; geçen ay Halk TV'ye ve Mahiroğlu'nun şirketlerine TMSF kayyımı atanmış, Mahiroğlu hakkında yakalama kararı çıkarılmıştı.",
+    "title": "Erdoğan'dan İmamoğlu'nun Belçika diplomasına 'soyguncuları bu millete okutamazsınız' tepkisi; Bakan Tekin 'hukuken geçersiz' dedi, Gürlek başvuru kaydı olmadığını açıkladı, ODTÜ VUB ile işbirliğini askıya aldı",
+    "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, AK Parti grup toplantısında YENİ Parti Genel Başkanı Özgür Özel'in, tutuklanarak İBB Başkanlığı görevinden uzaklaştırılan Ekrem İmamoğlu'nun Belçika'daki Vrije Universiteit Brussel'den (VUB) lisans diploması aldığına ilişkin açıklamalarına 'Biz kimin kimin velisi olduğunu bilmeyiz... Hangi renge boyarsanız boyayın, soyguncuları bu millete okutamazsınız' sözleriyle tepki gösterdi ve 'siyasi kıbleleri Ankara yerine Avrupa başkentleri olanların' milletin teveccühüne mazhar olamayacağını söyledi. Özel, İmamoğlu'nun 10 Eylül 2025'te üniversiteye başvurduğunu ve 2 Temmuz 2026'da mezun olduğunu açıklamıştı. Milli Eğitim Bakanı Yusuf Tekin, diplomanın YÖK denklik onayı olmadan Türkiye'de 'hukuken geçerliliği' bulunmadığını söylerken Adalet Bakanı Akın Gürlek, cezaevine gelen tüm evrakın kayıt altına alındığını ve İmamoğlu'nun eğitim-öğretim hakkından yararlanmak için herhangi bir başvuru kaydının bulunmadığını açıkladı. ODTÜ Rektörlüğü'ne atfedilen açıklamada ise VUB'un son dönemdeki uygulamalarının bilimsel etik, akademik özgürlük ve akademik bağımsızlık ilkeleriyle bağdaşmadığı belirtilerek üniversiteyle ikili akademik işbirliklerinin tek taraflı olarak askıya alındığı duyuruldu.",
     "sources": [
       {
         "source": "sozcu.com.tr",
-        "title": "Halk TV spikerlerinin de aralarında olduğu 9 kişi adliyeye sevk edildi",
-        "url": "https://www.sozcu.com.tr/halk-tv-spikerlerinin-de-aralarinda-oldugu-9-kisi-adliyeye-sevk-edildi-p385492"
+        "title": "Cumhurbaşkanı Erdoğan’dan diploma tepkisi: “Soyguncuları bu millete okutamazsınız\"",
+        "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-ak-parti-grup-toplantisinda-konusuyor-p386139"
       },
-      {
-        "source": "bbc.com/turkce",
-        "title": "Halk TV soruşturmasında gözaltına alınan dokuz kişi adliyeye sevk edildi",
-        "url": "https://www.bbc.com/turkce/articles/cmge3r8983wno?at_medium=RSS&at_campaign=rss"
-      }
-    ]
-  },
-  {
-    "title": "Türkiye'nin dış ticaret açığı ekimde ihracatın yüzde 8 artmasıyla yüzde 11,3 daralarak 6,7 milyar dolara geriledi, on aylık açık 77,7 milyar dolara yükseldi",
-    "summary": "TÜİK ve Ticaret Bakanlığı verilerine göre ekimde ihracat yıllık yüzde 8 artışla 25 milyar 874 milyon dolara, ithalat yüzde 3,4 artışla 32 milyar 580 milyon dolara ulaştı ve dış ticaret açığı yüzde 11,3 daralarak 7 milyar 562 milyon dolardan 6 milyar 706 milyon dolara geriledi. İhracatın ithalatı karşılama oranı yüzde 76'dan yüzde 79,4'e yükselirken, enerji ürünleri ve parasal olmayan altın hariç ihracat yüzde 5,4 artışla 24 milyar 70 milyon dolara çıktı, aynı kapsamda ithalat yüzde 0,8 azaldı ve 402 milyon dolarlık dış ticaret fazlası oluştu. Ocak-ekim döneminde ise ihracat yüzde 5,5 artışla 236 milyar 837 milyon dolar, ithalat yüzde 5,1 artışla 314 milyar 507 milyon dolar oldu ve on aylık açık yüzde 3,9 büyüyerek 77 milyar 670 milyon dolara yükseldi.",
-    "sources": [
       {
         "source": "sozcu.com.tr",
-        "title": "Dış ticaret açığı ekimde daraldı",
-        "url": "https://www.sozcu.com.tr/dis-ticaret-acigi-ekimde-daraldi-p385514"
+        "title": "Son dakika... 'İmamoğlu'nun diplomasının geçerliliği yok' Milli Eğitim Bakanı Tekin ve Adalet Bakanı Gürlek'ten açıklama!",
+        "url": "https://www.sozcu.com.tr/milli-egitim-bakani-tekin-ve-adalet-bakani-gurlek-ten-aciklama-imamoglu-nun-diplomasinin-gecerliligi-p386128"
       },
       {
-        "source": "bloomberght.com",
-        "title": "Dış ticaret açığı Ekim'de geriledi",
-        "url": "https://www.bloomberght.com/dis-ticaret-acigi-ekim-de-geriledi-3796042"
+        "source": "veryansintv.com/direct",
+        "title": "Erdoğan’dan İmamoğlu’nun diplomasıyla ilgili ilk mesaj: ‘Biz kim kimin velisi olduğuyla ilgilenmeyiz…’",
+        "url": "https://www.veryansintv.com/erdogandan-imamoglunun-diplomasiyla-ilgili-ilk-mesaj-biz-kim-kimin-velisi-olduguyla-ilgilenmeyiz"
+      },
+      {
+        "source": "veryansintv.com/direct",
+        "title": "Akın Gürlek’ten İmamoğlu’nun diplomasına ilişkin açıklama: ‘Cezaevine gelen bir kayıt yok’",
+        "url": "https://www.veryansintv.com/akin-gurlekten-imamoglunun-diplomasina-iliskin-aciklama-cezaevine-gelen-bir-kayit-yok"
+      },
+      {
+        "source": "veryansintv.com/direct",
+        "title": "ODTÜ’den İmamoğlu’nun diploma aldığı üniversiteye yönelik dikkat çeken karar",
+        "url": "https://www.veryansintv.com/odtuden-imamoglunun-diploma-aldigi-universiteye-yonelik-dikkat-ceken-karar"
       }
     ]
   },
   {
-    "title": "Türk-İş: Kasımda 39 bin 508 liraya çıkan açlık sınırı asgari ücreti 11 bin lira aştı, yoksulluk sınırı 128 bin 690 lira oldu",
-    "summary": "TÜRK-İŞ'in kasım araştırmasına göre Ankara'da yaşayan dört kişilik bir ailenin sağlıklı ve yeterli beslenmesi için gereken aylık gıda harcaması (açlık sınırı) bir önceki aydaki 38 bin 24 liradan 1.484 lira artışla 39 bin 508 liraya yükseldi. Gıdanın yanı sıra konut, giyim, ulaşım, eğitim ve sağlık harcamalarını kapsayan yoksulluk sınırı 4 bin 834 lira artışla 128 bin 690 liraya, bekâr bir çalışanın aylık yaşama maliyeti 50 bin 999 liraya çıktı. Açlık sınırı 28 bin 75 liralık asgari ücreti 11 bin lira aşarken, mutfak enflasyonu aylık yüzde 3,90, son 12 ayda yüzde 32,45 oldu.",
-    "sources": [
-      {
-        "source": "sozcu.com.tr",
-        "title": "Açlık sınırı 39 bin 508 liraya yükseldi",
-        "url": "https://www.sozcu.com.tr/aclik-siniri-39-bin-508-liraya-yukseldi-p385508"
-      },
-      {
-        "source": "bloomberght.com",
-        "title": "Açlık sınırı",
-        "url": "https://www.bloomberght.com/turk-is-yoksulluk-siniri-128-bin-690-tlye-yukseldi-3796049"
-      }
-    ]
-  },
-  {
-    "title": "TÜİK: İşsizlik oranı ekimde 0,1 puan düşerek yüzde 8,3'e geriledi, geniş tanımlı işsizlik ise yüzde 31,6'ya yükseldi",
-    "summary": "TÜİK'in Hanehalkı İşgücü Araştırması'na göre mevsim etkisinden arındırılmış işsizlik oranı ekimde bir önceki aya göre 0,1 puan azalarak yüzde 8,3'e geriledi ve işsiz sayısı 29 bin kişi azalarak 2 milyon 937 bine düştü. İşsizlik oranı erkeklerde yüzde 6,8, kadınlarda yüzde 11,1 olurken 15-24 yaş grubunda eylüldeki yüzde 14,9'dan yüzde 14,4'e indi. İstihdam 131 bin kişi artarak 32 milyon 582 bine, istihdam oranı yüzde 48,5'e çıktı; ancak zamana bağlı eksik istihdamı ve potansiyel işgücünü de kapsayan atıl işgücü oranı eylüldeki yüzde 31,2'den yüzde 31,6'ya yükseldi.",
-    "sources": [
-      {
-        "source": "sozcu.com.tr",
-        "title": "TÜİK açıkladı: İşsizlik yeniden azalışa geçti",
-        "url": "https://www.sozcu.com.tr/tuik-acikladi-issizlik-yeniden-azalisa-gecti-p385503"
-      },
-      {
-        "source": "bloomberght.com",
-        "title": "İşsizlik",
-        "url": "https://www.bloomberght.com/issizlik-ekim-3796028"
-      }
-    ]
-  },
-  {
-    "title": "SEDDK, trafik sigortasıyla sunulan İMM teminatlarının fiyatlaması nedeniyle Ray Sigorta'ya 2 milyar, Quick Sigorta'ya 680 milyon lira idari para cezası verdi",
-    "summary": "Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu (SEDDK), Ray Sigorta'ya 2 milyar 13 milyon 216 bin lira idari para cezası verdi; ceza, 2024 ve 2025'te ihtiyari mali mesuliyet (İMM) sigortasının zorunlu trafik sigortasıyla birlikte nasıl sunulduğu ve primlerin nasıl belirlendiğine ilişkin değerlendirmeye dayanıyor. Ray Sigorta, peşin ödeme indirimiyle 1 milyar 510 milyon lira ödeyeceğini, karara karşı yasal başvuru yapacağını ve sermaye yeterlilik oranının yüzde 151,2 ile yasal asgarinin üzerinde kalacağını KAP'a bildirdi. Quick Sigorta da SEDDK'nın yazım ve fiyatlama politikası denetimi kapsamında 25 Kasım tarihli kararla trafik sigortasındaki ek teminatların primlendirilmesi nedeniyle şirkete 680 milyon lira ceza verdiğini, erken ödemede tutarın 510,4 milyon liraya ineceğini açıkladı.",
-    "sources": [
-      {
-        "source": "bloomberght.com",
-        "title": "SEDDK’dan Ray Sigorta’ya 2 milyar TL ceza",
-        "url": "https://www.bloomberght.com/seddkdan-ray-sigortaya-2-milyar-tl-ceza-3796026"
-      },
-      {
-        "source": "bloomberght.com",
-        "title": "Quick Sigorta'ya SEDDK'dan 680 milyon lira ceza",
-        "url": "https://www.bloomberght.com/quick-sigorta-ya-seddk-dan-680-milyon-lira-ceza-3796023"
-      }
-    ]
-  },
-  {
-    "title": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote",
-    "summary": "India's Parliament is expected to vote this week on expanding its lower house for the first time in more than half a century, from 543 seats to a maximum of 850, while amending the constitution to reserve one-third of the seats for women. Prime Minister Narendra Modi says representation has become uneven since seats were last set on the 1971 census, while the population has nearly tripled to 1.4 billion; opponents accuse him of tilting the field toward his Bharatiya Janata Party, which is stronger in the more populous north, and of coupling women's representation with redistricting to win the needed two-thirds majority. In a major concession, the B.J.P. dropped its plan to distribute seats by recent population trends and now offers every state and territory a 50 percent increase, though it would still control the redrawing of parliamentary districts.",
+    "title": "Israeli extremists torch West Bank churches in Taybeh and Aboud, drawing condemnation from Huckabee, Netanyahu and Eisenkot as Israel launches operation against outposts",
+    "summary": "Israeli extremists attacked two Palestinian churches and a monastery in the occupied West Bank at about 2am on Tuesday, the first day of Advent for many denominations, setting fire to the Melkite Greek Catholic church in Taybeh, the only entirely Christian village in the West Bank, where the blaze reached the altar, pews, icons and a newly set-up nativity scene, and leaving Hebrew graffiti calling for 'revenge' and 'religious war'. US Ambassador Mike Huckabee called the attacks 'despicable' acts by 'Israeli terrorists', and caretaker Prime Minister Benjamin Netanyahu and his rival Gadi Eisenkot both condemned them; the attackers had also sprayed 'Huckabee we are waiting for your condemnation' on one wall. Italy's foreign minister Antonio Tajani denounced 'acts of terrorism' and said Rome would consider expanding sanctions on violent settlers and joining European nations boycotting settlement goods. On Wednesday Israeli forces launched 'Operation Milestone' against six illegal outposts in the Shilo Valley that the military called 'flashpoints of violence', with arrests and equipment confiscations, as settler violence reaches an all-time high.",
     "sources": [
       {
         "source": "nytimes.com",
-        "title": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote",
-        "url": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html"
+        "title": "Israeli Extremists Attack 2 Churches in West Bank",
+        "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html"
+      },
+      {
+        "source": "bbc.com",
+        "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+        "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "source": "aljazeera.com",
+        "title": "Israeli forces launch West Bank settlements operation after church attacks",
+        "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss"
+      },
+      {
+        "source": "theguardian.com",
+        "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+        "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
       }
     ]
   },
   {
-    "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
-    "summary": "Kyiv will bar journalists from reporting details of Russian strikes against Ukraine's critical infrastructure. The new restrictions on war coverage have stirred press freedom concerns in Ukraine.",
+    "title": "India's lower house passes Modi's constitutional amendment expanding it to 850 seats, reserving a third for women and redrawing boundaries, amid gerrymandering fears",
+    "summary": "India's lower house, the Lok Sabha, on Tuesday passed by 363 votes to 166 a constitutional amendment package that will expand it by 50% in every state, from 543 to a maximum of 850 seats, bring forward the reservation of a third of seats for women and raise the maximum size of state assemblies from 500 to 650, while the 245-member upper house stays unchanged. Prime Minister Narendra Modi's government secured the needed two-thirds majority after a failed first attempt in April, by guaranteeing that no state would lose its share of seats and winning over southern parties and recently defected opposition MPs. A delimitation committee will redraw constituencies using the 2011 census rather than waiting for a new count, and opponents fear the redistricting will overwhelmingly benefit the Bharatiya Janata Party ahead of the 2029 election, making the question of who draws the boundaries the most contentious one.",
     "sources": [
       {
         "source": "nytimes.com",
-        "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
-        "url": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html"
+        "title": "Plan to Transform India’s Parliament Passes Its First Test",
+        "url": "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html"
+      },
+      {
+        "source": "bbc.com",
+        "title": "India wants a bigger parliament – but who wins, who loses?",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "source": "theguardian.com",
+        "title": "India’s lower house passes divisive bill to increase number of MPs and redraw political map",
+        "url": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi"
+      },
+      {
+        "source": "lemonde.fr/en",
+        "title": "India's lower house passes historic electoral reform giving Modi's party the upper hand",
+        "url": "https://www.lemonde.fr/en/international/article/2026/12/02/india-s-lower-house-passes-historic-electoral-reform-giving-modi-s-party-the-upper-hand_6793327_4.html"
       }
     ]
   },
   {
-    "title": "As many as 38,000 children taken from Ukraine to Russia during war, report finds",
-    "summary": "As many as 38,601 children were taken from Ukraine to Russia and occupied Crimea after Russia's 2022 invasion, according to a new report by the Yale Humanitarian Research Lab, which says they were moved for pro-Russia reeducation, medical interventions, coerced adoption or fostering, or unknown reasons. The lab, calling it the largest high-confidence assessment to date, documented at least 372 groups of children taken since February 2022 and said the real number is likely significantly higher; forced deportation of children is a war crime for which the ICC issued an arrest warrant for Vladimir Putin in 2023. The Trump administration cut funding for the lab's tracking work in 2025, and despite bipartisan congressional pressure the money has not been restored, leaving the lab to run out of private funding around Christmas.",
+    "title": "Rubio warns NATO ministers that risk of Ukraine war spreading has grown alarmingly, as allies split on Poland's call to shoot down Russian missiles",
+    "summary": "US Secretary of State Marco Rubio warned at a meeting of NATO foreign ministers in Brussels on Wednesday that the risk of Russia's war against Ukraine 'metastasising and spreading to other places' had grown 'in a way that is alarming', citing missiles and drones encroaching on allies' territory along with sabotage and possible assassinations. Asked about Ukraine's strikes on Russian targets in Libya and the Baltic Sea, which have unsettled European allies, he said he would not tell Ukraine how to fight but expected allies to seek more coordination and de-escalation; Chancellor Friedrich Merz had also warned Kyiv against further Baltic attacks. NATO Secretary General Mark Rutte said there was no consensus on Poland's proposal to intercept Russian missiles over Ukraine before they reach NATO airspace, and German Foreign Minister Johann Wadephul rejected it, saying the alliance should defend 'every inch of allied territory… not more and not less'. Rutte told Moscow 'We are stronger than you… you cannot defeat our military', as a Russian strike on a Kharkiv bus station killed at least six people.",
     "sources": [
       {
-        "source": "cnn.com",
-        "title": "As many as 38,000 children taken from Ukraine to Russia during war, report finds",
-        "url": "https://www.cnn.com/2026/11/29/politics/ukrainian-children-taken-russia-war"
+        "source": "theguardian.com",
+        "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
+        "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+      },
+      {
+        "source": "theguardian.com",
+        "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
+        "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+      },
+      {
+        "source": "welt.de",
+        "title": "'We see signs' – Rubio warns of Ukraine war spreading to NATO territory",
+        "url": "https://www.welt.de/politik/ausland/article6b0fe4002b2d12c57f5d4089/ukraine-krieg-wir-sehen-anzeichen-rubio-warnt-vor-ausweitung-des-kriegs-auf-nato-gebiet.html"
+      },
+      {
+        "source": "welt.de",
+        "title": "'You cannot defeat our military' – NATO secretary general sends message to Russia",
+        "url": "https://www.welt.de/politik/ausland/article6b0eb47d886684c1f15ed8e6/nato-chef-sendet-botschaft-an-russland-sie-koennen-unser-militaer-nicht-besiegen.html"
       }
     ]
   },
   {
-    "title": "Black Friday spending climbs nearly 6% with a focus on tech products",
-    "summary": "US retail spending on Black Friday rose nearly 6% year-over-year despite inflationary pressures, according to Mastercard SpendingPulse, which measures in-store and online sales excluding gas and autos and is not adjusted for inflation. Electronics and software led with a 7.9% rise, helped by the mid-November release of 'Grand Theft Auto VI', which generated nearly $4 billion in sales, while apparel rose 4.4% and jewelry 4.6%. Consumers have faced higher gas prices since the start of the Iran war and an inflation gauge almost double the Fed's 2% target, and the National Retail Federation had estimated 183 million Thanksgiving-weekend shoppers, down from almost 187 million last year.",
+    "title": "Cevdet Yılmaz: emekli maaşı düzenlemesi yılbaşından önce tamamlanacak, asgari ücret üçlü mekanizmayla belirlenecek, fonlarda olağanüstü tasfiye bitti ve ödemeler güncel değerden yapılacak",
+    "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, AK Parti'nin TBMM grup toplantısı öncesinde gazetecilere, emekli aylıklarına yönelik hem prim gün sayısını hem yaşı dikkate alan teknik alternatifler üzerinde çalıştıklarını ve düzenlemeyi yılbaşından önce tamamlamayı hedeflediklerini söyledi. Yılmaz, asgari ücret görüşmelerinin henüz başlamadığını, rakamın Çalışma ve Sosyal Güvenlik Bakanlığı koordinasyonunda kamu, işçi ve işveren temsilcilerinden oluşan üçlü mekanizmayla belirleneceğini belirterek bir rakam vermedi. SPK'nın 17 Eylül'de 131 fon hakkında aldığı tasfiye kararının ardından başlatılan olağanüstü tasfiye programının bazı istisnalar dışında sona erdiğini ve ödemelerin SPK kararları doğrultusunda olağan tasfiye süreciyle devam edeceğini açıklayan Yılmaz, 'Şişirilmiş değerler üzerinden ödeme yapılmasını beklemek doğru olmaz, portföy değerleri güncel neyse bunun hesaplaması yapılır' dedi.",
     "sources": [
       {
-        "source": "cnn.com",
-        "title": "Black Friday spending climbs nearly 6% with a focus on tech products",
-        "url": "https://www.cnn.com/2026/11/29/business/black-friday-shopping-increase"
+        "source": "sozcu.com.tr",
+        "title": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz'dan emekli maaşı açıklaması",
+        "url": "https://www.sozcu.com.tr/cumhurbaskani-yardimcisi-cevdet-yilmaz-dan-emekli-maasi-aciklamasi-p386138"
+      },
+      {
+        "source": "sozcu.com.tr",
+        "title": "Cumhurbaşkanı Yardımcısı Yılmaz'dan fon tasfiyesi açıklaması",
+        "url": "https://www.sozcu.com.tr/cumhurbaskani-yardimcisi-yilmaz-dan-fon-tasfiyesi-aciklamasi-p386143"
+      },
+      {
+        "source": "bloomberght.com",
+        "title": "Yılmaz'dan asgari ücret ve fon açıklaması",
+        "url": "https://www.bloomberght.com/yilmaz-dan-asgari-ucret-ve-fon-aciklamasi-3796308"
+      },
+      {
+        "source": "veryansintv.com/direct",
+        "title": "Cevdet Yılmaz’dan emekli maaşı açıklaması",
+        "url": "https://www.veryansintv.com/cevdet-yilmazdan-emekli-maasi-aciklamasi"
       }
     ]
   },
   {
-    "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-    "summary": "Yemen's Houthis say they attacked the port of Jeddah, gas facilities and other targets in Saudi Arabia; there was no Saudi confirmation and the damage is unclear, but Saudi-led forces said they struck Houthi sites at the Yemeni port of Ras Isa and intercepted three cruise missiles. The escalation follows a two-month Houthi offensive, completed in mid-November, that captured territory around the Bab al-Mandab strait as government forces withdrew to defend Aden, contributing to a surge in oil prices because Saudi Arabia had relied on the Red Sea for exports since the US-Israeli war with Iran effectively closed the Strait of Hormuz. Houthi spokesman Yahya Saree called the strikes a response to 'brutal Saudi aggression', while coalition spokesman Turki al-Maliki said its forces hit five targets in Ras Isa and 19 others tied to Houthi missile and drone launches.",
+    "title": "TBMM İzleme Komisyonu ilk toplantısını 4 Aralık'ta yapacak; YENİ Parti ve İYİ Parti üye vermedi, Bakırhan YENİ Parti'yi eleştirdi, Dervişoğlu 'ne umuyorlar' dedi",
+    "summary": "TBMM Başkanı Numan Kurtulmuş, iktidarın 'Terörsüz Türkiye', DEM Parti'nin 'Barış ve Demokratik Toplum' olarak adlandırdığı süreç kapsamında Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun'la kurulan İzleme Komisyonu'nu 4 Aralık Cuma günü saat 14.00'te ilk toplantısına çağırdı; toplantıda komisyonun çalışma usul ve esasları belirlenecek. 19 üyeli olması planlanan komisyonda AKP 9 üyeyle temsil edilecek, MHP'den Feti Yıldız ve Levent Bülbül, DEM Parti'den Cengiz Çandar ve Halide Türkoğlu, CHP'den İnan Akgül Alp ve Yeni Yol grubundan Bülent Kaya yer alacak; üye vermeyen İYİ Parti ve YENİ Parti'ye ayrılan 4 kontenjanın diğer partilere dağıtılması bekleniyor. DEM Parti Eş Genel Başkanı Tuncer Bakırhan, 'Yeni Parti'ye soruyoruz. Komisyona girmeyerek demokratikleşme adımlarını nasıl attırtacaksınız?' diye sorarken MGK'dan silah bırakmanın teyit ve tespitine ilişkin kararın yine çıkmamasını eleştirdi ve 'Gereken tek şey siyasi iradedir' dedi. İYİ Parti Genel Başkanı Müsavat Dervişoğlu ise 'İzleme Komisyonu'nu izlemekle devam edeceğiz. Yani öncesinden ne çıktı ki bundan ne umuyorlar?' dedi.",
+    "sources": [
+      {
+        "source": "veryansintv.com/direct",
+        "title": "Müsavat Dervişoğlu’ndan İzleme Komisyonu yorumu: Öncesinden ne çıktı ki bundan ne umuyorlar?",
+        "url": "https://www.veryansintv.com/musavat-dervisoglundan-izleme-komisyonu-yorumu-oncesinden-ne-cikti-ki-bundan-ne-umuyorlar"
+      },
+      {
+        "source": "veryansintv.com/direct",
+        "title": "İzleme Komisyonu’nun ilk toplantı tarihi belli oldu",
+        "url": "https://www.veryansintv.com/izleme-komisyonunun-ilk-toplanti-tarihi-belli-oldu"
+      },
+      {
+        "source": "veryansintv.com/direct",
+        "title": "Tuncer Bakırhan’dan Yeni Parti’ye ‘komisyon’ çağrısı: ‘Adımları nasıl attıracaksınız?’",
+        "url": "https://www.veryansintv.com/tuncer-bakirhandan-yeni-partiye-komisyon-cagrisi-adimlari-nasil-attiracaksiniz"
+      },
+      {
+        "source": "bbc.com/turkce",
+        "title": "TBMM İzleme Komisyonu ilk toplantısını cuma günü yapacak",
+        "url": "https://www.bbc.com/turkce/articles/ckx28dd9j54zo?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  {
+    "title": "Eisenkot seals coalition deals with Bennett and Lapid and wins Trump's praise after first call, nearing government that would replace Netanyahu within days",
+    "summary": "Israeli opposition leader Gadi Eisenkot said on Tuesday he had struck coalition agreements with Naftali Bennett and Yair Lapid of the Together party, the final holdouts in his bloc, declaring it 'united and ready for the next and most important step in forming Israel's 38th government'; advisers said he was at most days from being sworn in and could report his readiness to President Isaac Herzog as soon as Wednesday. Eisenkot has secured 48 Knesset votes from three parties and handed out the key ministerial portfolios, is courting an ultra-Orthodox faction to break with Benjamin Netanyahu, and could take office immediately with the backing of 19 legislators from Palestinian-led parties, after the October 27 election left neither leader a clear path to a 61-seat majority. After their first direct call, President Trump said he and Eisenkot were 'on the same wavelength', including that Iran cannot have a nuclear weapon, though Eisenkot opposes fresh strikes on Iran before a new government is installed and Trump said 'you have to find out who the government is before you go on a strike against Iran'. Eisenkot has pledged to crack down on settler violence, cooperate with Trump's Gaza peace plan, wind down fronts in Lebanon and Syria and set up a national inquiry into the security failures before the October 7, 2023 attacks.",
+    "sources": [
+      {
+        "source": "nytimes.com",
+        "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+        "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
+      },
+      {
+        "source": "theguardian.com",
+        "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
+        "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks"
+      },
+      {
+        "source": "bbc.com/turkce",
+        "title": "İsrail'de koalisyona doğru: Eisenkot, Trump ile görüştü",
+        "url": "https://www.bbc.com/turkce/articles/cmrrgk54z8llo?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  {
+    "title": "Papua New Guinea's parliament rejects Bougainville independence 81 to 25 despite 97.7% referendum vote, as Marape offers a 15-year self-government period instead",
+    "summary": "Papua New Guinea's parliament voted 81 to 25 against ratifying the 2019 referendum in which 97.7% of Bougainville's voters backed independence, falling short of the three-quarters majority needed and capping a 25-year peace process with the islands, which fought a civil war in the 1990s that killed about 15,000 people. Prime Minister James Marape called it a 'defining moment' in the nation's history, said he was bound to protect the constitution and the country's territorial integrity, and told Bougainville's people the decision was 'not the end of the road', proposing a 15-year period of self-government. The outcome throws into uncertainty the political future of the region of about 300,000 people, which had aimed to become an independent state by 2030 at the latest.",
+    "sources": [
+      {
+        "source": "aljazeera.com",
+        "title": "Papua New Guinea rejects Bougainville’s bid for independence",
+        "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence?traffic_source=rss"
+      },
+      {
+        "source": "theguardian.com",
+        "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+        "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote"
+      },
+      {
+        "source": "sozcu.com.tr",
+        "title": "Halkın yüzde 97'si ülke kurmak için referandumda 'evet' demişti: Tüm planları altüst oldu",
+        "url": "https://www.sozcu.com.tr/halkin-yuzde-97-si-ulke-kurmak-icin-referandumda-evet-demisti-tum-planlari-altust-oldu-p386155"
+      }
+    ]
+  },
+  {
+    "title": "2027 asgari ücretini belirleyecek Asgari Ücret Tespit Komisyonu ilk toplantısını 9 Aralık'ta Çalışma Bakanlığı'nda yapacak, ilk görüşmede süreç takvimi belirlenecek",
+    "summary": "Çalışma ve Sosyal Güvenlik Bakanlığı, 2027'de geçerli olacak asgari ücreti belirlemek için Asgari Ücret Tespit Komisyonu'nda işçi kesimini temsil eden TÜRK-İŞ ile işveren kesimini temsil eden TİSK'i 9 Aralık Çarşamba günü saat 11.00'de Bakanlıkta yapılacak ilk toplantıya davet etti. İlk görüşmede sürecin işleyişine dair takvimin oluşturulması, sonraki toplantılarda ise tarafların beklentileri ve ekonomik verilerin ele alınması bekleniyor. Belirlenecek ücret kıdem tazminatı tabanı, işsizlik ödeneği, askerlik ve doğum borçlanması gibi kalemleri de etkileyecek.",
+    "sources": [
+      {
+        "source": "bloomberght.com",
+        "title": "Asgari ücrette ilk toplantı tarihi belli oldu",
+        "url": "https://www.bloomberght.com/asgari-ucret-toplantisinin-ilk-tarihi-belli-oldu-3796295"
+      },
+      {
+        "source": "veryansintv.com/direct",
+        "title": "Asgari ücret için ilk toplantı tarihi belli oldu",
+        "url": "https://www.veryansintv.com/asgari-ucret-icin-ilk-toplanti-tarihi-belli-oldu-2"
+      },
+      {
+        "source": "bbc.com/turkce",
+        "title": "Asgari ücret görüşmelerinde ilk toplantı 9 Aralık'ta",
+        "url": "https://www.bbc.com/turkce/articles/c5n4ed0j29njo?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  {
+    "title": "UN investigators say Israel likely committed war crimes and possible crimes against humanity in Lebanon, Hezbollah too; Israel rejects 'biased' report",
+    "summary": "A report by the UN human rights office says there are reasonable grounds to believe Israel committed war crimes in its conflict with Hezbollah in Lebanon since March and that its conduct may amount to crimes against humanity, citing air strikes that 'deliberately targeted and killed' clearly identifiable first responders and journalists and the 'forcible transfer' of hundreds of thousands of civilians in southern Lebanon. It also finds that Hezbollah's 'indiscriminate and targeted attacks' on civilians in northern Israel amount to war crimes. Israel rejected 'the biased report and its false conclusions', saying its message 'is clear: terrorism pays', while Hezbollah had not commented on the findings, which are not legally binding.",
+    "sources": [
+      {
+        "source": "nytimes.com",
+        "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+        "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html"
+      },
+      {
+        "source": "bbc.com",
+        "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+        "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  {
+    "title": "Pentagon says China tested a space-based weapon that can hit satellites; Beijing says it opposes space weaponization as Trump cites US 'Golden Dome'",
+    "summary": "The Pentagon said China recently tested a space-based weapon system, which Reuters reported was a kinetic system able to hit a satellite with a missile or projectile, tested in late October in low-Earth orbit, adding that China 'is actively developing weapons capabilities that threaten US national security interests'. China's embassy in Washington said Beijing advocates the peaceful use of outer space and opposes its weaponization and an arms race there. President Trump said the US was 'looking' into the matter and added, 'We're testing a lot of things in space, also', after the US admitted in September for the first time that it had tested space weapons; his administration counts space-based capabilities as part of its planned 'Golden Dome' missile defence, which the Congressional Budget Office estimates could cost about $1.2 trillion over 20 years.",
     "sources": [
       {
         "source": "bbc.com",
-        "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-        "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+        "title": "China tested a new space-based weapon, Pentagon says",
+        "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "source": "welt.de",
+        "title": "Pentagon confirms Chinese weapons test in space and plans its own 'Golden Dome'",
+        "url": "https://www.welt.de/politik/ausland/article6b0f7736741a4ef94785b872/wettruesten-im-all-pentagon-bestaetigt-chinesischen-waffentest-im-weltraum-und-plant-selbst-golden-dome.html"
       }
     ]
   },
   {
-    "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-    "summary": "About 2,000 migrants arrived on Crete over the weekend in small boats from North Africa, which Migration and Asylum Minister Thanos Plevris called the most difficult influx of the year for Greece. More than 1,000 people were rescued near Crete and Gavdos, where two bodies were found on Saturday, and hundreds were housed in a gymnasium in Heraklion as local facilities were overwhelmed; a deputy regional governor said 'the situation has spiralled out of control', with almost 2,000 people stranded at the port. More than 40,000 migrants have reached Greece so far this year, according to UN figures, already more than in all of 2025.",
+    "title": "Senate Democrats re-elect Chuck Schumer, 76, as leader 38 to 12 over Chris Van Hollen in secret ballot, making him majority leader from January",
+    "summary": "Senate Democrats on Tuesday re-elected Chuck Schumer of New York as their leader for two more years, with sources telling CNN he won a closed-door secret ballot 38 votes to 12 over Chris Van Hollen of Maryland, who challenged him from the left. The 76-year-old will become majority leader in January after Democrats captured a 56-seat majority in last month's midterms, flipping nine Republican-held seats. Despite his comfortable margin, Schumer has faced skepticism from the party's left flank, and Democratic senators fielded an influx of calls from constituents opposing him before the vote.",
+    "sources": [
+      {
+        "source": "cnn.com",
+        "title": "How each senator voted in the Schumer-Van Hollen secret vote",
+        "url": "https://www.cnn.com/2026/12/01/politics/schumer-van-hollen-votes-senate-vis"
+      },
+      {
+        "source": "welt.de",
+        "title": "Chuck Schumer survives leadership vote – 76-year-old to lead the Senate majority from January",
+        "url": "https://www.welt.de/politik/ausland/article6b0ef3b039eb86163fa320a7/us-demokrat-chuck-schumer-uebersteht-kampfabstimmung-76-jaehriger-fuehrt-ab-januar-die-mehrheit-im-senat.html"
+      }
+    ]
+  },
+  {
+    "title": "House passes BAAJA permitting overhaul 249-176 with 46 Democrats' votes; Trump expected to sign as progressives warn it hampers fights against ICE detention centers",
+    "summary": "The outgoing Republican-majority House on Tuesday passed the Bipartisan American Affordability and Jobs Act (BAAJA), which overhauls federal permitting of big energy, transmission and infrastructure projects, including fossil-fuel, clean-energy and data-center projects, by 249 votes to 176, and President Trump is expected to sign it into law. Forty-six Democrats voted in favor, ensuring passage despite 11 Republican defections, while House Democratic leader Hakeem Jeffries and 164 Democrats opposed it; Speaker Mike Johnson hailed it as a fix for 'a broken federal permitting system'. Environmental groups said the bill was 'crafted by and for pipeline executives, big tech lobbyists, and gas billionaires', and progressives warned it would weaken the National Environmental Policy Act, which Democratic attorneys general have used to stall new immigration detention centers in Maryland, New Jersey, Arizona and Texas.",
+    "sources": [
+      {
+        "source": "theguardian.com",
+        "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – as it happened",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates"
+      },
+      {
+        "source": "theintercept.com",
+        "title": "The House Passed BAAJA. Progressives Warn It Will Get Harder to Stop ICE Detention Centers.",
+        "url": "https://theintercept.com/2026/12/01/baaja-house-vote-ice-detention-centers/"
+      }
+    ]
+  },
+  {
+    "title": "AB'de bataryalı elektrikli otomobiller 12 aylık dönemde ilk kez benzinlileri geride bıraktı: Ember verilerine göre yeni tescillerde pay yüzde 23'e karşı 22",
+    "summary": "Londra merkezli enerji düşünce kuruluşu Ember'in verilerine göre Ekim 2025-Ekim 2026 arasındaki 12 aylık dönemde AB'de bataryalı elektrikli araçlar yeni otomobil tescillerinin yüzde 23'ünü oluştururken benzinli araçların payı yüzde 22'de kaldı; böylece elektrikli araçlar ilk kez bir yıllık dönemde benzinlileri geride bıraktı. Bu dönemde 2,6 milyon elektrikli araç satılırken benzinli satışları 2,5 milyonda kaldı; elektrikli tescilleri bir önceki 12 aylık döneme göre yüzde 49 artarken benzinli tescilleri yüzde 20 geriledi. Tam elektrikli araç satışları haziran ayından bu yana her ay benzinlilerin, ağustostan bu yana ise benzinli ve dizel araçların toplamının üzerinde gerçekleşiyor ve 2027'de yıllık bazda da ikisini birlikte geçmesi bekleniyor; Ember analisti Euan Graham, 'Elektrikli araçlara doğru küresel bir dönüşüm yaşanıyor' dedi.",
+    "sources": [
+      {
+        "source": "theguardian.com",
+        "title": "EVs outsell petrol cars in EU over a full year for the first time",
+        "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time"
+      },
+      {
+        "source": "bloomberght.com",
+        "title": "AB'de elektrikli araç satışları 12 ayda ilk kez benzinli araçları geride bıraktı",
+        "url": "https://www.bloomberght.com/ab-de-elektrikli-arac-satislari-12-ayda-ilk-kez-benzinli-araclari-geride-birakti-3796299"
+      }
+    ]
+  },
+  {
+    "title": "Labor routed in Victoria as Coalition set to win at least 67 of 88 seats; Chalmers says federal government 'on notice' but rejects policy reset",
+    "summary": "Australia's center-left Labor Party was crushed in Saturday's election in Victoria, with the Liberal-National coalition projected to win at least 67 of 88 lower-house seats, up from 28, while Labor could fall from 56 seats to as few as four, short of even opposition status; Liberal Jess Wilson was sworn in as premier on Monday and moved to drop Labor policies such as enshrining the right to work from home. Prime Minister Anthony Albanese cast the result as a referendum on a 12-year-old state government mired in an infrastructure corruption scandal, but federal Treasurer Jim Chalmers said it was 'a pretty stunning reminder that every incumbent government is on notice', with Labor national secretary Paul Erickson to lead a review. Chalmers rejected calls for a policy reset and a gas tax, including Labor elder Bill Kelty's call to dump controversial capital gains tax and trusts changes, as new figures showed growth slowing to 0.3% in the September quarter.",
+    "sources": [
+      {
+        "source": "nytimes.com",
+        "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
+        "url": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html"
+      },
+      {
+        "source": "theguardian.com",
+        "title": "Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax",
+        "url": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending"
+      }
+    ]
+  },
+  {
+    "title": "İTO: İstanbul'da kasımda perakende fiyatlar yüzde 1,09 arttı, yıllık enflasyon yüzde 32,32 oldu; en çok patlıcan, kabak ve salatalık zamlandı",
+    "summary": "İstanbul Ticaret Odası'nın (İTO) açıkladığı verilere göre İstanbul'da tüketici fiyatları kasımda bir önceki aya göre yüzde 1,09, geçen yılın aynı ayına göre yüzde 32,32 arttı. Endeksteki 336 ana üründen 208'inin fiyatı artarken 42'sininki düştü; en çok artan ürünler yüzde 37,03 ile patlıcan, yüzde 35,11 ile kabak, yüzde 28,24 ile salatalık ve yüzde 22,24 ile LPG (otogaz) olurken en çok düşenler arasında uçak bileti ve limon yer aldı. Gözler TÜİK'in 3 Aralık'ta açıklayacağı kasım ayı enflasyonuna çevrildi.",
+    "sources": [
+      {
+        "source": "sozcu.com.tr",
+        "title": "İstanbul'da kasım ayında en çok patlıcanın fiyatı arttı",
+        "url": "https://www.sozcu.com.tr/istanbul-da-kasim-ayinda-en-cok-patlicanin-fiyati-artti-p386126"
+      },
+      {
+        "source": "veryansintv.com/direct",
+        "title": "İstanbul’un kasım ayı enflasyonu belli oldu",
+        "url": "https://www.veryansintv.com/istanbulun-kasim-ayi-enflasyonu-belli-oldu-3"
+      }
+    ]
+  },
+  {
+    "title": "Trump 'Türkiye S-400'leri elden çıkarmayı kabul etti, F-35'leri vereceğiz' dedi; Bahçeli CAATSA'nın kaldırılmasını ve F-35'lerde tam Türk kontrolünü istedi",
+    "summary": "ABD Başkanı Donald Trump, Azerbaycan Cumhurbaşkanı İlham Aliyev'in Washington ziyareti sırasında Oval Ofis'te 'Türkiye çok sayıda F-35 satın almak istiyor. Ama ellerinde S-400'ler varken bunu yapamayız. Onlar da Patriot savunma sistemlerinin kötü bir versiyonu olan S-400'leri ellerinden çıkarmayı kabul ettiler' diyerek F-35'leri Türkiye'ye vereceklerini söyledi. ABD, Türkiye'nin 2019'da S-400'leri almasının ardından Aralık 2020'den bu yana CAATSA yaptırımları uyguluyor ve Türkiye F-35 programından çıkarılmıştı; Rusya Dışişleri Bakanı Sergey Lavrov 27 Eylül'de S-400'lerin 'dost bir üçüncü ülkeye' transferini kabul edebileceklerini söylemişti. MHP Genel Başkanı Devlet Bahçeli ise S-400 konusundaki tutumun ABD karşısında geri adım değil, güvenlik politikalarının yeniden belirlenmesi olarak okunması gerektiğini belirterek CAATSA yaptırımlarının acilen kaldırılmasını, Türkiye için üretilen altı uçağın teslim takviminin belirlenmesini, uçakların teknik kontrolünün tamamen Türkiye'de olmasını ve kullanımları konusunda ABD'ye taahhütte bulunulmamasını istedi. Bahçeli, milli muharip uçak KAAN'ın F-35 tedarikinden bağımsız olarak bir an önce envantere alınması gerektiğini de vurguladı.",
+    "sources": [
+      {
+        "source": "sozcu.com.tr",
+        "title": "Devlet Bahçeli'den F-35 ve S-400 açıklaması",
+        "url": "https://www.sozcu.com.tr/devlet-bahceli-den-f-35-ve-s-400-aciklamasi-p386135"
+      },
+      {
+        "source": "bbc.com/turkce",
+        "title": "Trump: 'Türkiye S-400'leri elden çıkarmayı kabul etti, F-35'leri vereceğiz'",
+        "url": "https://www.bbc.com/turkce/articles/cm98x9lj2yxno?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  {
+    "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
+    "summary": "Average global temperatures have stayed more than 2 degrees Celsius (3.6 Fahrenheit) above preindustrial levels for 11 days and counting, the first extended period on record above the threshold that countries pledged a decade ago to try to stay below. Scientists attribute the run to decades of greenhouse gas emissions, a huge El Niño approaching full strength in the tropical Pacific and a spell of unusual Arctic heat, and warn that beyond 2 degrees devastating droughts, storms and heat waves and irreparable changes to ice sheets and ecosystems become likelier. The planet had its first single day above 1.5 degrees only in 2015 and averaged above 1.5 degrees for all of 2024; 'It's a sign of where we're heading and how fast we're changing the climate system,' said University of Melbourne climate scientist Andrew King.",
+    "sources": [
+      {
+        "source": "nytimes.com",
+        "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
+        "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html"
+      }
+    ]
+  },
+  {
+    "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
+    "summary": "Federal and state intelligence agencies in Germany are working to shield sensitive investigations from the next government of Saxony-Anhalt, which is set to be led by the far-right Alternative for Germany (AfD) for the first time since 1945, according to 12 federal and state officials who spoke on condition of anonymity; three said the efforts have already begun. The officials fear AfD leaders could spike ongoing investigations scrutinizing the party and other far-right groups, including those designated as terrorist groups, warn their targets, or expose or punish those carrying out the surveillance. The AfD, which won a landslide in the state's September elections and is set to take power as soon as Tuesday, sees the moves as part of a broader anti-democratic push by the establishment to undermine the will of voters.",
+    "sources": [
+      {
+        "source": "nytimes.com",
+        "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
+        "url": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html"
+      }
+    ]
+  },
+  {
+    "title": "In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government",
+    "summary": "Sweden has formed a center-right government, in another blow to Europe's left. A coalition of center-left parties won more votes in the general elections in September, but disagreements among them doomed their chances of taking power.",
+    "sources": [
+      {
+        "source": "nytimes.com",
+        "title": "In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government",
+        "url": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html"
+      }
+    ]
+  },
+  {
+    "title": "Trump Removes Longtime Sanctions on Azerbaijan",
+    "summary": "President Trump has removed longtime US sanctions on Azerbaijan, promising a long-term end to them. Several experts criticized the decision for coming without Azerbaijan taking more concrete steps toward peace with Armenia.",
+    "sources": [
+      {
+        "source": "nytimes.com",
+        "title": "Trump Removes Longtime Sanctions on Azerbaijan",
+        "url": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html"
+      }
+    ]
+  },
+  {
+    "title": "US diplomats’ sense of ‘betrayal’ and ‘lost trust’ in Trump admin revealed in new report",
+    "summary": "A new report by the American Foreign Service Association, the union of US foreign service officers, based on a survey of more than 1,000 active-duty diplomats, says Trump administration changes at the State Department, vacant ambassador posts and the dismantling of USAID have hindered diplomats' ability to respond to global crises and advance US interests abroad. Nearly nine in 10 said policy changes had undermined their ability to advance US diplomatic priorities and 65% cited negative impacts on their relationships with foreign counterparts, describing a sense of 'betrayal' and 'lost trust'. 'Credibility is the key to effective diplomacy. When it fades, progress is no longer possible,' the report said, as the administration confronts the war against Iran, Russia's war against Ukraine and an Ebola outbreak in eastern Africa.",
+    "sources": [
+      {
+        "source": "cnn.com",
+        "title": "US diplomats’ sense of ‘betrayal’ and ‘lost trust’ in Trump admin revealed in new report",
+        "url": "https://www.cnn.com/2026/12/02/politics/us-diplomats-lost-trust-trump-administration"
+      }
+    ]
+  },
+  {
+    "title": "White House official says Lutnick will reschedule congressional testimony after GOP chairman blasts him for withdrawing",
+    "summary": "Commerce Secretary Howard Lutnick will agree to a rescheduled appearance before the Senate Banking Committee over Nvidia and export controls, a White House official said late Tuesday, after GOP senators raised concerns that he was backing out of an agreement to testify voluntarily on December 10. Committee chairman Tim Scott called the move 'troubling and potentially telling' and demanded the Commerce Department retain all records relating to Nvidia and Megaspeed, while Sen. John Kennedy said he had heard Lutnick say 'I'm not coming'. Lutnick has faced questions over whether his department did enough to stop Nvidia chips from reaching China, with Treasury Secretary Scott Bessent last month accusing Commerce of delaying labeling Megaspeed a possible national security threat; the White House called reports that it had blocked his testimony false.",
+    "sources": [
+      {
+        "source": "cnn.com",
+        "title": "White House official says Lutnick will reschedule congressional testimony after GOP chairman blasts him for withdrawing",
+        "url": "https://www.cnn.com/2026/12/01/politics/howard-lutnick-congressional-testimony"
+      }
+    ]
+  },
+  {
+    "title": "House overwhelmingly passes new Epstein files bill — but four Republicans oppose it",
+    "summary": "The House passed by 419 votes to 4 a bill giving Jeffrey Epstein survivors, lawmakers and state officials more leverage to obtain Epstein files still withheld by the Justice Department, with Republicans Pete Sessions, Tom McClintock, Clay Higgins and John Rutherford voting against. Building on last year's law that forced the release of 3.5 million pages of records, the measure creates an enforcement mechanism to sue Attorney General Todd Blanche if the department refuses document requests, letting victims sue for their own files, New Mexico investigators pursue outstanding requests and lawmakers seek withheld material such as internal DOJ deliberations. It is unclear if or when the Senate will take up the bill.",
+    "sources": [
+      {
+        "source": "cnn.com",
+        "title": "House overwhelmingly passes new Epstein files bill — but four Republicans oppose it",
+        "url": "https://www.cnn.com/2026/12/01/politics/house-passes-epstein-files-bill"
+      }
+    ]
+  },
+  {
+    "title": "Speaker Johnson forced to pull stock trading bill after GOP revolt",
+    "summary": "House GOP leaders were forced on Tuesday to pull a bill restricting stock trading by members of Congress after a bloc of hardline Republicans demanded a stricter version that would ban the practice outright and include limits for the White House, a version that has won Democratic support but drawn President Trump's ire. The revolt derails one of the party's last priorities in its final days in the majority, leaving Speaker Mike Johnson with no plan to resolve the impasse, while Democrats have vowed to bring their own ban to the floor early in 2027. Republican leaders, unwilling to provoke Trump, signaled in a last-ditch meeting that they remain hesitant to institute a complete ban, arguing it could hurt lawmakers financially.",
+    "sources": [
+      {
+        "source": "cnn.com",
+        "title": "Speaker Johnson forced to pull stock trading bill after GOP revolt",
+        "url": "https://www.cnn.com/2026/12/01/politics/gop-revolt-stock-trading-bill"
+      }
+    ]
+  },
+  {
+    "title": "Hezbollah backers block roads, burn tires as Lebanon’s government refers explosives case to court",
+    "summary": "Lebanon's government on Tuesday referred to the Judicial Council, whose state-security rulings cannot be appealed, the case of 13 people accused of smuggling explosives for Hezbollah, the first such step taken against the group, prompting its supporters to block roads at at least half a dozen points around Beirut, including the airport road, and burn tires. Hezbollah says the explosives seized on October 5 were intended for use against Israel, which occupied a swath of southern Lebanon earlier this year; its two ministers walked out of the cabinet session, and Health Minister Rakan Nasreddine warned the decision would 'create more and more internal crisis'. The US Embassy welcomed the move as 'an important step', as President Joseph Aoun and Prime Minister Nawaf Salam pursue Hezbollah's disarmament.",
+    "sources": [
+      {
+        "source": "cnn.com",
+        "title": "Hezbollah backers block roads, burn tires as Lebanon’s government refers explosives case to court",
+        "url": "https://www.cnn.com/2026/12/01/middleeast/beirut-hezbollah-explosives-case-intl-latam"
+      }
+    ]
+  },
+  {
+    "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+    "summary": "The UK will become the first NATO country to sanction Rassvet, a satellite system described as 'Russia's answer' to Starlink, with Foreign Secretary Ed Miliband announcing 17 new sanctions on companies enabling Russia's war in Ukraine at a meeting of NATO foreign ministers in Brussels on Wednesday. The five companies developing Rassvet, which is not yet fully operational but could make Kremlin strikes and drone operations more effective and harder to jam, are among the targets, along with alleged military intelligence officer Maksim Vladimirovich Filchenkov, accused of posing as an Aeroflot employee while running an illicit procurement network. Miliband called Britain's support for Ukraine 'unshakeable' and said Vladimir Putin 'is not prevailing'.",
     "sources": [
       {
         "source": "bbc.com",
-        "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-        "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+        "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+        "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss"
       }
     ]
   },
   {
-    "title": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
-    "summary": "Indonesian President Prabowo Subianto accused former national police chief Listyo Sigit Prabowo of wanting to 'kill' him in a televised speech on Sunday marking the Golkar Party's anniversary, without offering evidence. Authorities said last week that Listyo, arrested and dismissed after a month as presidential chief of staff over the alleged wiretapping of the president and ministers, and five other former senior officers are suspected of a treason plot; six people have been arrested. Prabowo also claimed the group protected illegal mining, online gambling, smuggling and drug networks and tried to bribe judges, generals, ministers and him, while Listyo skipped a police ethics hearing on Monday where he was expected to be discharged.",
+    "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+    "summary": "The Pentagon is considering a new Arctic strategy that would pressure Canada, the UK and other NATO members to ramp up security spending across the region, with security demands for Greenland and other areas delivered in blunt terms, according to a draft obtained by the BBC. A European official who has seen it said allies 'won't like the Pentagon telling them what to do, and not in that tone', calling it a reflection of 'the aggressive posture the Pentagon has against allies'. Designed to counter Russian and Chinese influence, the plan would replace the Biden-era framework built on cooperation with allies and is due to be published before the end of the year.",
+    "sources": [
+      {
+        "source": "bbc.com",
+        "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  {
+    "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+    "summary": "Spain's conservative leader Alberto Núñez Feijóo said he wants to turn the People's Party's election win into a 'stable government whose objective is to govern and not hold on at all costs', an apparent dig at outgoing Prime Minister Pedro Sánchez, who resigned on Monday as Socialist party leader and MP. The PP lacks a majority without the anti-immigration Vox, whose leader Santiago Abascal intends to press for a Spaniards-first policy, tax cuts and 'remigration'; Feijóo, who made no mention of Vox, has prioritised tightening immigration but opposes putting Spaniards before foreigners, saying any deal must comply with the constitution and EU treaties. The PP already governs with Vox in four regions, but a national deal would bring the far right into government for the first time since Franco's death in 1975.",
+    "sources": [
+      {
+        "source": "bbc.com",
+        "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+        "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  {
+    "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
+    "summary": "A severe winter storm pounded Gaza with heavy rain on Tuesday, flooding at least two tented camps in the south and at least 20,000 tents, with more than 2,000 buildings at risk of collapse, according to the Palestinian Civil Defence, whose teams received distress calls from Khan Younis, Deir el-Balah and parts of Gaza City. The agency said it was working with 'virtually no resources' and accused the international community of ignoring its appeals for basic shelter supplies, as the storm raised the risk of a meningitis outbreak. It is the fourth winter in tents for displaced Palestinians, with 2 million people crammed into less than 30 percent of the Strip.",
     "sources": [
       {
         "source": "aljazeera.com",
-        "title": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
-        "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss"
+        "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
+        "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss"
       }
     ]
   },
   {
-    "title": "Yemen president to continue military operations ‘until Houthis defeated’",
-    "summary": "Yemeni President Rashad al-Alimi pledged on Sunday to continue Operation Dawn of Yemen until the Houthis are defeated and state authority is restored, promising in an Independence Day address to lift the siege of Taiz, reopen the roads to Lahij and Aden and return displaced people. Armed forces spokesman Colonel Majed al-Nazili said 723 operations, including air and drone strikes, had 'neutralised' 123 Houthi fighters and destroyed 72 pieces of equipment. Shortly after midnight on Monday the Saudi-led coalition said it destroyed 16 military targets in Sanaa, Saada and Amran in response to a Houthi attempt to strike western Saudi Arabia.",
+    "title": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
+    "summary": "Russia's defence ministry said it shot down more than 850 drones in one of the largest Ukrainian attacks of the nearly five-year war, targeting numerous Russian regions and annexed Crimea; three people were killed when a drone hit a civilian vehicle in Bryansk, and debris damaged two commercial vessels in the port of Azov. The strikes came a day after Russian assaults on Kyiv with four ballistic missiles, 36 cruise missiles and nearly 100 drones killed at least five people, while overnight Russian strikes on energy infrastructure cut power in eight Ukrainian regions. The attacks coincided with a meeting of NATO foreign ministers in Brussels, where Mark Rutte said Russia was fully aware of the alliance's red lines on hybrid attacks.",
     "sources": [
       {
         "source": "aljazeera.com",
-        "title": "Yemen president to continue military operations ‘until Houthis defeated’",
-        "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss"
+        "title": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
+        "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss"
       }
     ]
   },
   {
-    "title": "PNG leader says he closed Taiwan office to win China’s UN backing",
-    "summary": "Papua New Guinea Prime Minister James Marape said on Monday he shut down Taiwan's trade office to win China's support at the UN Security Council, telling a Sydney conference that he told Xi Jinping in Shenzhen this month, 'I'll give you Taiwan'. Marape said PNG faces its own 'sovereignty contest' over Bougainville, whose 2019 independence vote needs ratification by three-quarters of PNG's parliament in a vote on Wednesday; Bougainville wants self-government next year and independence by 2030. Taiwan, a major buyer of PNG gas, cut its spot purchases after the closure announced in July, and Taipei said PNG went further than other countries by targeting commercial activities.",
+    "title": "UAE withdraws from Quad group set up to end war in Sudan",
+    "summary": "The United Arab Emirates withdrew with immediate effect from the Quad, the US, Saudi, Egyptian and Emirati group leading diplomatic efforts to end Sudan's more than three-and-a-half-year war between the army and the paramilitary Rapid Support Forces, after its priorities, including an immediate unconditional ceasefire and a transition to civilian rule, failed to win consensus. Foreign Ministry spokesperson Afra Al Hameli called it 'a difference in the approach, not in the objective', saying the UAE would no longer take part in discussions on Sudan's future and that its engagement there is 'solely humanitarian'. Sudan's army chief had rejected the Quad's ceasefire plan in November, calling the UAE's involvement biased, and a 2024 UN report said the UAE had sent arms to the RSF, which it denies.",
     "sources": [
       {
         "source": "aljazeera.com",
-        "title": "PNG leader says he closed Taiwan office to win China’s UN backing",
-        "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss"
+        "title": "UAE withdraws from Quad group set up to end war in Sudan",
+        "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss"
       }
     ]
   },
   {
-    "title": "Israel to seek death penalty for Palestinian in first case under new law",
-    "summary": "Israeli military prosecutors will seek the death penalty against Palestinian Qadri Samara, accused of killing settler Netanel Shukrun in the occupied West Bank in September, the first case under an amended law. The Knesset passed the law in March by 62 votes to 48, and a military order amended in May makes death the mandatory sentence for Palestinians convicted of killing Israelis in 'terror' acts, while the same penalty does not apply to Israelis who kill Palestinians. Defence Minister Israel Katz said his policy is now being implemented and Itamar Ben-Gvir called it a 'historic day', while UN human rights chief Volker Turk called the law 'deeply discriminatory'.",
+    "title": "Baghdad, Erbil reach agreement on three of four longstanding issues",
+    "summary": "Iraq's federal government and the Kurdistan region agreed on Tuesday to settle three of four longstanding disputes, which have centred on territory, oil exports and budgets, at a meeting brokered by judicial council head Faiq Zaidan, who did not say which issues were resolved. The sides formed a follow-up committee and reaffirmed their commitment to a 'united, federal' Iraq, with Prime Minister Ali al-Zaidi, President Nizar Amedi, Speaker Haybat al-Halbousi, KDP leader Masoud Barzani and PUK leader Bafel Jalal Talabani attending and, according to AFP, US envoy Tom Barrack. Hours earlier, Trump told al-Zaidi in a phone call that he supported his efforts to extend state authority across Iraq and bring all weapons under state control, according to the Iraqi readout.",
     "sources": [
       {
         "source": "aljazeera.com",
-        "title": "Israel to seek death penalty for Palestinian in first case under new law",
-        "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss"
+        "title": "Baghdad, Erbil reach agreement on three of four longstanding issues",
+        "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss"
       }
     ]
   },
   {
-    "title": "Chancellor to write to households advising them to fix energy bill tariffs",
-    "summary": "Chancellor John Healey will write to millions of households for the first time advising them to consider fixing their energy tariffs before Ofgem's price cap rises 26% in January, lifting a typical annual dual-fuel bill to £2,166 for about 22 million households. Wholesale gas prices have soared since the US and Israel began their war on Iran in late February; the letters go to families receiving a £100 household energy payment for council tax bands A to D, alongside a VAT cut on electricity. Cornwall Insight expects only a 1% dip in prices from April, while the Conservatives urge scrapping windfarm subsidies and the carbon tax on fossil fuels.",
+    "title": "OpenAI models beat UK watchdog’s toughest-ever cybersecurity test",
+    "summary": "The UK's AI Security Institute (AISI) said OpenAI's newest models, GPT-6.2 Astra and GPT-6 Astra, beat its most difficult cybersecurity challenge yet on every attempt, showing they could hack a network built with best-practice defences without human help. The simulated network, 'Zero Energy', mimicked a company producing sensitive research and, unlike an earlier range solved by Anthropic's Claude Mythos Preview in April, contained no deliberately vulnerable attack route; the models were tested with public safeguards turned off, while the older GPT-5.6 Sol failed every run. AISI called the models' rate of progress 'striking' and said there was 'no evidence' of any slowdown in the acceleration of AI hacking capabilities.",
+    "sources": [
+      {
+        "source": "aljazeera.com",
+        "title": "OpenAI models beat UK watchdog’s toughest-ever cybersecurity test",
+        "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test?traffic_source=rss"
+      }
+    ]
+  },
+  {
+    "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
+    "summary": "Iran threatened to block Gulf countries' oil exports if the US naval blockade of Iranian ports continues, as President Trump said he was no longer seeking an agreement with Tehran to end the nine-month-old war and the Revolutionary Guards claimed three tankers had struck naval mines in the Strait of Hormuz. 'If we are not going to export oil in the Persian Gulf, nobody else can export oil either, whether the oil is targeted on a ship, at a dock, or in a pipeline,' parliament speaker and chief negotiator Mohammad Bagher Ghalibaf said, calling the blockade 'a form of war'. Ghalibaf said Tehran's priority was dialogue and it would never launch a preemptive war, but would act if Washington did not end the blockade, which has driven the rial to a record low.",
+    "sources": [
+      {
+        "source": "aljazeera.com",
+        "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
+        "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss"
+      }
+    ]
+  },
+  {
+    "title": "U.S. faces likely population loss for first time in nation's history",
+    "summary": "The US population appears likely to fall in 2026 for the first time since census data collection began in 1790, according to a Brookings Institution study that points to President Trump's crackdown on immigrants as the main factor. Under the worst-case scenario, the number of residents could drop by as many as 390,000 this year and losses could rise to 700,000 a year in 2027 and 2028, with up to 890,000 fewer immigrants by the end of 2026 because of ICE enforcement, deportations, revoked refugee status and fewer arrivals. With birthrates at record lows, co-author Tara Watson warned of 'fewer consumers, fewer people inventing new things' and slower economic growth unless immigration policy is reconsidered.",
+    "sources": [
+      {
+        "source": "npr.org",
+        "title": "U.S. faces likely population loss for first time in nation's history",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population"
+      }
+    ]
+  },
+  {
+    "title": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
+    "summary": "The US Department of Agriculture has proposed scaling back broad-based categorical eligibility, used by over 40 states to qualify people for SNAP food assistance if they already receive aid from another safety-net program, a change it estimates would cut 6.3 million people off food benefits by 2029. Nearly 1.8 million children would lose SNAP and no longer automatically qualify for free school meals, though the agency says about 97% could still get them by applying directly, an estimate some experts doubt. SNAP participation already shrank from 41 million to 35 million in a year after federal cuts and changes in 2025; President Trump's first-term attempt at the change was withdrawn by the Biden administration.",
+    "sources": [
+      {
+        "source": "npr.org",
+        "title": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility"
+      }
+    ]
+  },
+  {
+    "title": "Judges to be required to warn juries about rape myths amid Russell Brand trial fallout",
+    "summary": "Judges in England and Wales will be legally required to warn juries not to be misled by 'rape myths' in sexual offence trials, under an amendment the government will table to the courts and tribunals bill for its third reading in the Lords on Monday, after the judiciary strengthened its guidance following the trial of comedian Russell Brand. The myths include assumptions about delays in reporting, freezing or appearing to comply with an attacker, or speaking to the perpetrator after the crime; Prime Minister Andy Burnham said no victim should walk into a courtroom and 'feel like they're the one on trial'. Victims' commissioner Claire Waxman, who had called for the legal duty, called it 'a significant win'.",
     "sources": [
       {
         "source": "theguardian.com",
-        "title": "Chancellor to write to households advising them to fix energy bill tariffs",
-        "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain"
+        "title": "Judges to be required to warn juries about rape myths amid Russell Brand trial fallout",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/02/rape-myths-new-bill-uk-judges-warn-juries"
       }
     ]
   },
   {
-    "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
-    "summary": "England will offer a genomic blood test that identifies the primary cancer in patients with cancer of unknown primary (CUP), in what NHS bosses call the world's first national programme of routine liquid biopsy testing, covering about 4,000 patients a year. CUP accounts for 2-5% of cancers globally and is the fourth leading cause of cancer-related death, affecting about 8,000 people in the UK and more than 67,000 in the US each year. The test reads tumour DNA fragments in the blood to identify where the cancer started, which NHS cancer director Prof Peter Johnson said could mean patients receive targeted treatment sooner.",
+    "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
+    "summary": "Russia's drone and missile attacks on Kyiv and other Ukrainian cities on Tuesday killed six people, wounded dozens and damaged the residence of the UK ambassador, Neil Crompton, prompting the UK to summon Russia's chargé d'affaires; Prime Minister Andy Burnham called it a reminder of Russia's 'utter disregard for peace', though officials believe the residence was hit by shrapnel from an intercepted drone. Moscow launched three waves of ballistic and cruise missiles from strategic bombers and warships, forcing the closure of Kyiv's bridges, which Ukraine says Russia has attacked at least 12 times since October, and a missile hit an apartment building in the Obolonskyi district, killing two. Estonia closed its border with Russia after defence-sector sabotage it blamed on Moscow, and Russia ordered the expulsion of Denmark's defence attaché.",
     "sources": [
       {
         "source": "theguardian.com",
-        "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
-        "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers"
+        "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
+        "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
       }
     ]
   },
   {
-    "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
-    "summary": "A Guardian investigation found that undeclared UAE drone strikes from an airbase in northern Somalia shared with the US have apparently killed civilians in Puntland, in a covert campaign against Islamic State that US Africa Command appears to coordinate with its Gulf ally. Africom records show the US abruptly halted declared strikes in Puntland six months ago, the last on 6 May 2026, while Puntland security officials say the UAE has conducted drone strikes for almost two years with US support, including 'numerous airstrikes' in November. The UAE declined to respond, and last week Somalia's president accused it of undermining the country's sovereignty and illegally building military bases, including one at Bosaso.",
+    "title": "Christine Lagarde set to lead Davos, distances herself from French presidential bid",
+    "summary": "European Central Bank President Christine Lagarde is expected to be named president of the World Economic Forum in Davos on Friday, December 4, as the sole candidate, according to Bloomberg and Reuters, a move that appears to rule out a French presidential bid. Lagarde, who announced on October 29 that she would leave the ECB on February 7, nine months before her term ends, had fueled speculation by saying she wanted to regain her 'freedom of speech' and make her voice heard in the French presidential campaign. A poll testing her candidacy had given her 14% in the first round, similar to Edouard Philippe, and she plans to publish her memoirs in early February 2027.",
     "sources": [
       {
-        "source": "theguardian.com",
-        "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
-        "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state"
+        "source": "lemonde.fr/en",
+        "title": "Christine Lagarde set to lead Davos, distances herself from French presidential bid",
+        "url": "https://www.lemonde.fr/en/economy/article/2026/12/02/christine-lagarde-set-to-lead-davos-distances-herself-from-french-presidential-bid_6793459_19.html"
       }
     ]
   },
   {
-    "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
-    "summary": "Senator Chris Van Hollen said on Sunday he has 'north of 15' votes in his bid to replace Chuck Schumer as the next Senate majority leader, short of the 28 he needs in Tuesday's vote but more than the seven senators who have publicly backed him. The contest is an early test of Democratic unity before the party takes control of both houses of Congress in January; Van Hollen, 67, backs Medicare for All and says filibuster reform is needed for priorities such as voting rights. Schumer, 76, said earlier this month that 16 senators had declared for him and that he has the votes.",
+    "title": "December 1 protests in France: Between exhaustion and hope for a comeback, marches lose steam",
+    "summary": "France's December 1 protests drew 48,000 people nationwide, including 6,000 in Paris, according to the Interior Ministry, while the CGT counted more than 100,000, far below November 5, when between 575,000 and 1.6 million demonstrated. After more than two months and around 10 days of mobilization by public-sector unions, the CFDT, CGT, UNSA and Solidaires and students, organizers acknowledged thinning ranks, citing fatigue at protesting without tangible results, the cold and the cost of striking. Only 1.96% of state public-sector employees went on strike, along with 2.29% in local government and 1.90% in hospitals.",
     "sources": [
       {
-        "source": "theguardian.com",
-        "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
-        "url": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election"
+        "source": "lemonde.fr/en",
+        "title": "December 1 protests in France: Between exhaustion and hope for a comeback, marches lose steam",
+        "url": "https://www.lemonde.fr/en/politics/article/2026/12/02/december-1-protests-in-france-between-exhaustion-and-hope-for-a-comeback-marches-lose-steam_6793393_5.html"
       }
     ]
   },
   {
-    "title": "Lavrov blames Europe alone for the Ukraine war – 'This is complete madness'",
-    "summary": "Russian Foreign Minister Sergei Lavrov wrote in the newspaper Vedomosti on 30 November that Europe alone is to blame for the war in Ukraine, accusing it of treating Ukraine as an 'anti-Russian bridgehead' since 1991, stoking the 2013 Maidan protests and helping derail the Minsk agreements. He said that had Minsk been implemented, Ukraine would have stayed within its 1991 borders 'without Crimea and Sevastopol, of course', and that Europe is now trying to push its way to the negotiating table of Ukraine, Russia and the US. Lavrov said that if Europe's aim is to keep backing Kyiv and undermine the US-initiated talks, its 'megaphone diplomacy' only shows it wants to escalate, and he called talk in Europe of an armed conflict with Russia within three to five years 'complete madness'.",
-    "sources": [
-      {
-        "source": "welt.de",
-        "title": "Lavrov blames Europe alone for the Ukraine war – 'This is complete madness'",
-        "url": "https://www.welt.de/politik/ausland/article6b0d130ba31ad7ed7343e2bf/sergej-lawrow-gibt-europa-alleinige-schuld-am-ukraine-krieg-das-ist-voelliger-wahnsinn.html"
-      }
-    ]
-  },
-  {
-    "title": "Iran reportedly used Starlink in attacks on US troops",
-    "summary": "Iran used SpaceX's Starlink satellite internet service in attacks on US forces after the US and Israel began the war against Iran, the Washington Post reported, citing insiders, adding that Elon Musk was angered on learning of two cases of unauthorised use. According to the report, a classified report to Defense Secretary Pete Hegseth also described US forces steering one-way drones via Starshield, Starlink's military version, on a cheaper plan meant for ground operations; the Pentagon said it was not aware of such a report. Trump said on Sunday the reports were possible but stressed that the US has more access to information than anyone, while SpaceX called the story 'patently false'.",
+    "title": "Macron does not rule out a comeback as president in 2032",
+    "summary": "French President Emmanuel Macron has floated a third term more clearly than ever, telling Politico he will decide later whether to seek the presidency again in 2032, when he would be eligible to run. Macron, who must leave office in May after two consecutive terms under the constitution, said the decision would depend on his own goals and the mood in the country, adding that 'serving the common good is the most important task of my life'. In the interview at Politico's AI-industry 'Decoded Summit' in San Francisco, he also spoke of unfinished projects, including a law protecting minors in dealing with artificial intelligence and a European capital markets union.",
     "sources": [
       {
         "source": "welt.de",
-        "title": "Iran reportedly used Starlink in attacks on US troops",
-        "url": "https://www.welt.de/politik/ausland/article6b0b75f57df78695bac97543/hegseth-bericht-iran-soll-starlink-bei-angriffen-auf-us-truppen-genutzt-haben.html"
+        "title": "Macron does not rule out a comeback as president in 2032",
+        "url": "https://www.welt.de/politik/ausland/article6b0f178639eb86163fa325f5/emmanuel-macron-wichtigste-aufgabe-praesident-schliesst-comeback-2032-nicht-aus.html"
       }
     ]
   },
   {
-    "title": "Kremlin hits back sharply at Wadephul's remarks",
-    "summary": "The Kremlin sharply rejected German Foreign Minister Johann Wadephul's statement, made last Monday at the NATO Parliamentary Assembly in Berlin, that peace and stability in Europe can only be achieved against Russia, not with it. Kremlin spokesman Dmitry Peskov said the remark showed 'deep illiteracy', and Putin's foreign policy adviser Yuri Ushakov asked on state TV whether Wadephul had said it 'sober'. Foreign Ministry spokeswoman Maria Zakharova said confrontation has always hurt Germans, as Moscow renewed its offer of talks with Europeans in Moscow on a future European security architecture amid negotiations to end the Ukraine war.",
+    "title": "After Intel stake, Trump reportedly also considers a government stake in Nvidia",
+    "summary": "President Donald Trump has floated a possible government stake in chipmaker Nvidia in private conversations, Semafor reported citing White House sources, a little over a year after his administration took a roughly 10% stake in rival Intel in August 2025, becoming its largest shareholder. Trump has not yet raised the idea directly with Nvidia, and neither the White House nor Nvidia responded to requests for comment. The report came as recently reinstated Nvidia CEO Jensen Huang was due to testify before Congress about his relationship with Alice Huang, former head of Singapore-based Megaspeed and a suspected source for Chinese intelligence; Nvidia shares rose about 2% in premarket trading.",
     "sources": [
       {
         "source": "welt.de",
-        "title": "Kremlin hits back sharply at Wadephul's remarks",
-        "url": "https://www.welt.de/politik/ausland/article6b0c23517df78695bac97f00/deutscher-aussenminister-kreml-kontert-wadephul-aeusserung-scharf.html"
+        "title": "After Intel stake, Trump reportedly also considers a government stake in Nvidia",
+        "url": "https://www.welt.de/wirtschaft/article6b0eaff4dc13754077069530/trump-erwaegt-offenbar-staatsbeteiligung-an-nvidia.html"
       }
     ]
   },
   {
-    "title": "'Curricula are being changed, children recruited and sent to the front'",
-    "summary": "Afrah al-Zouba, Yemen's first female foreign minister, told WELT that her government takes very seriously the threat from Houthi forces, reported to be about 80 kilometres from Aden, and is raising readiness to protect the population and critical infrastructure. She said Aden, which has faced missile and drone attacks, has been a red line since 2015 and its defence is now the armed forces' top priority, with the aim of ending the coup and restoring state authority. Al-Zouba said the government, including the prime minister, keeps working from Aden as the temporary capital, while the Houthis almost completely besiege Taiz, a city of more than 500,000 people, change school curricula and recruit children for the front.",
-    "sources": [
-      {
-        "source": "welt.de",
-        "title": "'Curricula are being changed, children recruited and sent to the front'",
-        "url": "https://www.welt.de/politik/ausland/article6b0945fb3902428a0b429340/jemenitische-aussenministerin-lehrplaene-werden-veraendert-kinder-rekrutiert-und-an-die-front-geschickt.html"
-      }
-    ]
-  },
-  {
-    "title": "Fon soruşturmasında yeni dalga operasyon! 14 kişi gözaltında",
-    "summary": "İstanbul Cumhuriyet Başsavcılığı'nın yürüttüğü fon soruşturmasında düzenlenen yeni dalga operasyonda 14 kişi gözaltına alındı; gözaltındakiler arasında Orkun Altınbaş, eski BDDK Başmurakıbı Sinan Çam, Cihangir Yılmaz, Emek Toraman Çolgar ve Mustafa Şen bulunuyor. Adalet Bakanı Akın Gürlek daha önce soruşturmada 632 şüpheli bulunduğunu, 91 şirkete kayyım atanarak TMSF'ye devredildiğini ve 181 tüzel kişi ile 551 gerçek kişinin mal varlıklarına el konularak banka hesaplarının dondurulduğunu açıklamıştı. Gürlek ayrıca bin 867 kara aracı, 4 hava aracı, 3 deniz aracı ve 378 taşınmaz hakkında el koyma kararı verildiğini ve 307 şirketin ortaklık payına el konulduğunu duyurmuştu.",
+    "title": "Euro Bölgesi'nde işsizlik ekimde yükseldi",
+    "summary": "Avrupa İstatistik Ofisi (Eurostat) verilerine göre Euro Bölgesi'nde işsizlik oranı eylüldeki yüzde 6,5'ten ekimde yüzde 6,6'ya yükselirken AB'de yüzde 6,2'de sabit kaldı; oran geçen yılın ekim ayında Euro Bölgesi'nde yüzde 6,3, AB'de yüzde 6 seviyesindeydi. AB'de işsiz sayısı 13 milyon 870 bin olarak hesaplanırken bunun 11 milyon 632 bini Euro Bölgesi'nde yer aldı; işsiz sayısı bir yılda AB'de 512 bin, Euro Bölgesi'nde 507 bin arttı. Ekimde işsizlik Finlandiya'da yüzde 10,5, İspanya'da yüzde 10,3, İsveç'te yüzde 8,6 ve Fransa'da yüzde 8,3 olurken genç işsizlik oranı AB'de yüzde 15,9'a, Euro Bölgesi'nde yüzde 15,7'ye çıktı.",
     "sources": [
       {
         "source": "sozcu.com.tr",
-        "title": "Fon soruşturmasında yeni dalga operasyon! 14 kişi gözaltında",
-        "url": "https://www.sozcu.com.tr/fon-sorusturmasinda-yeni-dalga-operasyon-14-kisi-gozaltinda-p385489"
+        "title": "Euro Bölgesi'nde işsizlik ekimde yükseldi",
+        "url": "https://www.sozcu.com.tr/euro-bolgesi-nde-issizlik-ekimde-yukseldi-p386158"
       }
     ]
   },
   {
-    "title": "Yunan Cumhurbaşkanı İstanbul'da ayine katıldı",
-    "summary": "Türkiye ziyaretinin üçüncü gününde İstanbul'da bulunan Yunanistan Cumhurbaşkanı Konstantinos Tasulas, Fener Rum Patrikhanesi'nde Patrik Bartholomeos'un yönettiği Patrikhane Makam Bayramı ayinine katıldı. Tasulas, pazar günü Cumhurbaşkanı Recep Tayyip Erdoğan ile görüşmüştü. Onuruna verilen resmi akşam yemeğinde Yunan devletinin Türkiye'deki Rum azınlığın nüfusundaki azalmayı tersine çevirme çabalarını sürdürmekte kararlı olduğunu ve Patrikhaneye desteğini vurgularken, Bartholomeos iki ülke arasındaki yakınlaşma çabalarının meyve vermesini diledi.",
+    "title": "Pentagon'u kızdıran gerçek: ABD ordusunun hatası 6 askerin ölümü oldu",
+    "summary": "ABD ordusunun, İran savaşının ilk günlerinde 1 Mart'ta Kuveyt'teki Şuaybe Limanı'nda altı askerin hayatını kaybettiği saldırıya ilişkin soruşturması tamamlandı; Washington Post'un kaynaklara dayandırdığı habere göre bulgular, üsse dalan İran yapımı Şahid İHA'sının askerleri koruması beklenen savunma sistemlerince tespit edilemediğini ortaya koydu. Kaynaklardan biri İHA'nın jet motorlu olduğunu, bu özelliğin Ukrayna'daki Rus yapımı Şahidlerde görüldüğünü ancak ABD güçlerine karşı nadiren kullanıldığını belirtti; bir diğeri durumu 'Sensörlerin hiçbiri İHA'yı algılamadı' sözleriyle aktardı. Sağ kurtulan askerler, İHA'nın lojistik karargahın merkezine çarpmasından saniyeler önce 'daha önce hiç duymadıkları bir ses' duyduklarını anlattı; İHA'nın savunmayı nasıl aştığına dair ayrıntıların kamuoyuyla paylaşılmayacağı bildirildi.",
     "sources": [
       {
         "source": "sozcu.com.tr",
-        "title": "Yunan Cumhurbaşkanı İstanbul'da ayine katıldı",
-        "url": "https://www.sozcu.com.tr/yunan-cumhurbaskani-istanbul-da-ayine-katildi-p385540"
+        "title": "Pentagon'u kızdıran gerçek: ABD ordusunun hatası 6 askerin ölümü oldu",
+        "url": "https://www.sozcu.com.tr/pentagon-u-kizdiran-gercek-abd-ordusunun-hatasi-6-askerin-olumu-oldu-p386157"
       }
     ]
   },
   {
-    "title": "Türkiye’nin yerli petrol kaynakları genişliyor: 135 milyon varillik yeni keşif",
-    "summary": "Şırnak'ta Gabar çevresindeki aramalarda toplam 135 milyon varillik yerinde petrol potansiyeli tespit edilen Gaziler ve Çardaklı sahaları üretime alındı; her iki sahada üretim ekim ayında başladı. Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, yeni keşifler ve geliştirme çalışmalarıyla Şırnak'ın günlük petrol üretimini 2027'nin ikinci yarısında 100 bin varilin üzerine çıkarmayı hedeflediklerini bildirdi. Gabar'da bugüne kadarki toplam üretim 75 milyon varili aştı ve 184 kuyudan günde 84 bin varil petrol çıkarılıyor; bu, Türkiye'nin yaklaşık 130 bin varillik günlük üretiminin üçte ikisine ve ham petrol ihtiyacının yaklaşık yüzde 8'ine karşılık geliyor.",
+    "title": "Marmara'da yeniden ortaya çıktı: 6 bölgeyi birden sardı, oksijeni tüketiyor",
+    "summary": "Marmara Denizi'nde 11 Kasım'da başlayan yeni müsilaj oluşumu Çanakkale Boğazı'ndan Tekirdağ'a, Erdek Körfezi'nden Prens Adaları'na, Gemlik Körfezi'nden Marmara Adaları'na kadar geniş bir alana yayıldı ve denizin 3 ila 25 metre derinlikleri arasında etkisini sürdürüyor. PİNA-İZ ve ÇAYIR-İZ projesi ekibindeki bilim insanlarının 27 Kasım'da Kapıdağ Yarımadası açıklarında yaptığı dalışta, müsilajın süngerleri, pinaları ve mercan topluluklarını örttüğü, deniz canlılarının yumurtalarını sararak üreme başarısını düşürdüğü ve deniz tabanında parçalanırken oksijeni tüketerek oksijensiz alanlar oluşturduğu görüldü. Müsilajın balıkçıları, turizm işletmelerini ve deniz suyunu soğutmada kullanan sanayi kuruluşlarını da ekonomik olarak etkilediği belirtildi.",
     "sources": [
       {
         "source": "sozcu.com.tr",
-        "title": "Türkiye’nin yerli petrol kaynakları genişliyor: 135 milyon varillik yeni keşif",
-        "url": "https://www.sozcu.com.tr/turkiyenin-yerli-kaynaklari-genisliyor-135-milyon-varillik-yeni-kesif-p385528"
+        "title": "Marmara'da yeniden ortaya çıktı: 6 bölgeyi birden sardı, oksijeni tüketiyor",
+        "url": "https://www.sozcu.com.tr/marmara-da-yeniden-ortaya-cikti-6-bolgeyi-birden-sardi-oksijeni-tuketiyor-p386156"
       }
     ]
   },
   {
-    "title": "Hizmet üretici fiyatlarında yıllık artış 2026 zirvesinde",
-    "summary": "TÜİK verilerine göre hizmet üretici fiyat endeksi (H-ÜFE) ekimde aylık yüzde 1,07, yıllık yüzde 34,40 artarak 2026'nın en yüksek yıllık artışını kaydetti; aralık ayına göre artış yüzde 34,30, on iki aylık ortalamalara göre yüzde 34,28 oldu. Yıllık bazda en yüksek artış yüzde 42,42 ile ulaştırma ve depolama hizmetlerinde görülürken, mesleki-bilimsel hizmetlerde yüzde 32,93, idari ve destek hizmetlerinde yüzde 30,52, bilgi ve iletişimde yüzde 29,47, konaklama ve yiyecekte yüzde 27,97, gayrimenkulde yüzde 21,24 artış gerçekleşti. Aylık bazda ulaştırma ve depolama yüzde 2,67, bilgi ve iletişim yüzde 3,30 artarken konaklama ve yiyecek hizmetleri yüzde 2,11 geriledi.",
+    "title": "Yağışlar İstanbul'a yaradı! Barajlarda son 10 yılın aralık rekoru",
+    "summary": "İstanbul'da günlerdir süren sağanak yağışlarla İSKİ'nin 2 Aralık ölçümlerine göre barajların doluluk oranı yüzde 68,96'ya ulaşarak son 10 yılın aralık ayı ölçümlerinin en yüksek değeri oldu; geçen yıl aynı tarihte oran yüzde 18,54'tü. Alibeyköy Barajı'nda doluluk geçen aralıktaki yüzde 10,78'den yüzde 73,86'ya çıktı, en dolu baraj ise yüzde 99,54 ile Darlık oldu. Yaz ve sonbaharda neredeyse kuruyan Kazandere'de doluluk yüzde 38,56'ya, Papuçdere'de yüzde 21,38'e yükselirken Ömerli yüzde 84,51, Terkos yüzde 63,86 seviyesinde.",
+    "sources": [
+      {
+        "source": "sozcu.com.tr",
+        "title": "Yağışlar İstanbul'a yaradı! Barajlarda son 10 yılın aralık rekoru",
+        "url": "https://www.sozcu.com.tr/yagislar-istanbula-yaradi-barajlarda-son-10-yilin-aralik-rekoru-p386141"
+      }
+    ]
+  },
+  {
+    "title": "22 ilde dolandırıcılık operasyonu: 396 şüpheli yakalandı, 250 kişi tutuklandı",
+    "summary": "İçişleri Bakanlığı, Emniyet Genel Müdürlüğü, MASAK ve Cumhuriyet başsavcılıklarının koordinasyonunda 22 ilde nitelikli dolandırıcılığa yönelik eş zamanlı operasyonlarda vatandaşları toplam 300 milyon lira dolandırdığı tespit edilen 396 şüphelinin yakalandığını, bunlardan 250'sinin tutuklandığını, 146'sına adli kontrol uygulandığını açıkladı. Şüphelilerin sahte çek ve senet düzenleyerek, kendilerini kamu görevlisi veya banka çalışanı olarak tanıtarak, internette sahte ilanlar yayımlayarak ve yüksek kazanç vaadiyle vatandaşları dolandırdığı belirlendi. Şüphelilerin banka hesaplarında toplam 13 milyar 906 milyon liralık işlem hacmi bulunduğu tespit edildi.",
+    "sources": [
+      {
+        "source": "sozcu.com.tr",
+        "title": "22 ilde dolandırıcılık operasyonu: 396 şüpheli yakalandı, 250 kişi tutuklandı",
+        "url": "https://www.sozcu.com.tr/22-ilde-dolandiricilik-operasyonu-396-supheli-yakalandi-250-kisi-tutuklandi-p386108"
+      }
+    ]
+  },
+  {
+    "title": "Erdoğan: KOBİ'lerimiz için yeni paket hazırlıyoruz",
+    "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, AK Parti TBMM grup toplantısında KOBİ'ler için yeni bir paket hazırladıklarını, 2027'de çiftçiye verilecek finansman sübvansiyonunu 325 milyar liraya yükselttiklerini ve esnafa kredi sübvansiyonunu neredeyse iki katına çıkararak 125 milyar liraya çıkardıklarını açıkladı. Erdoğan, 2026'da İran'daki gerilimin bölgeye en büyük tahribatı verdiğini, Hürmüz'deki sistemin 'darmadağın' olduğunu ve petrolün varil fiyatının 60 dolardan 120 dolara çıktığını belirterek dünya ekonomisinin uzun yıllar görülmemiş bir türbülansa girdiğini söyledi. Göreve geldiklerinde asgari ücretlinin maaşının yarısını elektrik ve doğalgaz faturalarına harcadığını, bugün bu oranın yüzde 8,5'e gerilediğini söyleyen Erdoğan, 'Esnafımız bilsin ki kepengini açık tutan her işletmenin, dükkanın arkasında devleti var' dedi.",
     "sources": [
       {
         "source": "bloomberght.com",
-        "title": "Hizmet üretici fiyatlarında yıllık artış 2026 zirvesinde",
-        "url": "https://www.bloomberght.com/hizmet-uretici-fiyatlarinda-yillik-artis-2026-zirvesinde-3796046"
+        "title": "Erdoğan: KOBİ'lerimiz için yeni paket hazırlıyoruz",
+        "url": "https://www.bloomberght.com/erdogan-kobi-lerimiz-icin-yeni-paket-hazirliyoruz-3796321"
       }
     ]
   },
   {
-    "title": "Petrolde arz fazlası fiyatları baskılıyor",
-    "summary": "Brent petrol, Orta Doğu ihracatındaki toparlanmanın küresel arz fazlası beklentisini artırmasıyla haziran ayından bu yana ilk aylık düşüşüne yönelerek varil başına 96 dolar civarında işlem gördü ve aylık kaybı yaklaşık yüzde 20'ye ulaştı; WTI ise 84 dolar seviyesinde seyretti. Orta Doğu ve Rusya'dan gelen yüksek sevkiyatlar analistleri arz fazlası tahminine yöneltirken Uluslararası Enerji Ajansı arz fazlasının bu çeyrekte ortaya çıkmasını bekliyor; ABD ara seçimlerinin ardından İran'a geniş çaplı ABD saldırısı ihtimalinin azalması da savaş priminin bir kısmını eritti. Commonwealth Bank of Australia analisti Vivek Dhar, Orta Doğu sevkiyatlarının kasımda savaş öncesi seviyelerin yüzde 75-85'ine gerilediğini belirtirken, hafta sonu Suudi Arabistan'ın Körfez'deki ana ihracat tesislerinde üç tankerin yükleme yaptığı görüldü.",
+    "title": "BOTAŞ, Mitsui ve Mercuria ile LNG anlaşmaları imzaladı",
+    "summary": "Kamu enerji şirketi BOTAŞ, İstanbul'da düzenlenen 26. Dünya LNG Zirvesi'nde Enerji ve Tabii Kaynaklar Bakanı Bayraktar'ın huzurunda iki anlaşma imzaladı: Japon Mitsui ile LNG ticareti, takası, taşımacılığı ve bilgi paylaşımında işbirliğini öngören bir mutabakat zaptı ve ABD merkezli Mercuria ile üç yıllık LNG taşıma gemisi kiralama anlaşması. Bayraktar, LNG'yi Türkiye'yi güçlü bir bölgesel doğalgaz merkezine dönüştürmenin temel araçlarından biri olarak gördüklerini söyledi. Bakan, 'Tek bir kaynağa, tek bir tedarikçiye, tek bir teknolojiye ya da tek bir güzergâha bel bağlayamayız' diyerek hiçbir kaynağı dışlamadıklarını ve Milli Enerji 2040 vizyonunun merkezinde elektrikleşmenin yer aldığını belirtti.",
     "sources": [
       {
         "source": "bloomberght.com",
-        "title": "Petrolde arz fazlası fiyatları baskılıyor",
-        "url": "https://www.bloomberght.com/petrolde-arz-fazlasi-fiyatlari-baskiliyor-3796018"
+        "title": "BOTAŞ, Mitsui ve Mercuria ile LNG anlaşmaları imzaladı",
+        "url": "https://www.bloomberght.com/botas-mitsui-ve-mercuria-ile-lng-anlasmalari-imzaladi-3796315"
       }
     ]
   },
   {
-    "title": "Çin'de resmi imalat göstergesinden negatif sinyaller",
-    "summary": "Çin'in resmi imalat PMI'ı kasımda ekimdeki 49,3'ten 49,4'e hafifçe yükselse de 50'nin altında kalarak fabrika faaliyetlerinin art arda ikinci ayda daraldığına işaret etti; inşaat ve hizmetleri ölçen imalat dışı endeks 49,7'de sabit kaldı. Fiyatların yeniden aşağı yönlü baskı altına girmesi, ekonomideki yavaşlamanın kalıcılaştığına dair verilere bir yenisini ekledi ve iç talep toparlanmazsa Çin'in bozulmanın üstesinden gelmesi daha da zorlaşacak; şimdiye kadar ihracat, ülkeyi yüzde 4,5-5'lik büyüme hedefi yolunda tutuyordu. BofA Global Research Çin Başekonomisti Helen Qiao, kasım verisinin iç talebin hâlâ zayıf olduğunu hatırlattığını söyledi.",
+    "title": "WSJ: İran, ABD ablukasını aşarak petrolü ülkeden çıkarıyor",
+    "summary": "Wall Street Journal'ın Orta Doğulu uzmanlar ve veri firmalarına dayandırdığı habere göre İran, ABD'nin Hürmüz Boğazı'ndaki ablukasına rağmen Asya'ya mutfak gazı, Irak'a kara yoluyla petrol ve BAE'de boşaltılan rafineri ham maddeleri gibi yollarla petrol ürünlerini ülkeden çıkarmayı sürdürüyor, Hazar Denizi üzerinden de bir miktar petrol taşıyor. Gemi takip platformu Kpler'e göre İran abluka süresince 180'den fazla sevkiyatlık şişelenmiş gaz, rafine ürün, bitüm ve petrokimya ürünü ihraç etti; mallar çoğunlukla bölge limanlarına ya da Çin, Pakistan ve Hindistan'a gönderildi. Argus Media analizine göre sevkiyatların değeri yaklaşık 1 milyar dolar ile İran'ın 2025'te ham petrol ve kondensat satışlarından elde ettiği tahmini 48 milyar dolarlık gelirin çok küçük bir kısmını oluşturuyor; ABD ablukayı nisanda başlatmış, haziran başında kaldırmış, temmuzda yeniden uygulamaya koymuştu.",
     "sources": [
       {
         "source": "bloomberght.com",
-        "title": "Çin'de resmi imalat göstergesinden negatif sinyaller",
-        "url": "https://www.bloomberght.com/cin-de-resmi-imalat-gostergesinden-negatif-sinyaller-3796017"
+        "title": "WSJ: İran, ABD ablukasını aşarak petrolü ülkeden çıkarıyor",
+        "url": "https://www.bloomberght.com/wsj-iran-abd-ablukasini-asarak-petrolu-ulkeden-cikariyor-3796301"
       }
     ]
   },
   {
-    "title": "OPEC+ kilit konularda anlaşmaya varamadı",
-    "summary": "OPEC+ toplantı sonrasında mevcut petrol üretim hedeflerini değiştirmedi ve delegelere göre bu hedefler 2027'nin ilk çeyreği boyunca korunacak; grup önceki uygulamalarından farklı olarak gelecek yılın kotalarını listelemedi. Üyelerin üretim kapasitesine ilişkin ilk kez yapılan incelemenin sonuçlarını yeni hedeflerde kullanma planı, Irak'ın sonuçlara itiraz etmesi ve kotası artırılmazsa gruptan ayrılabileceği uyarısıyla ertelendi. OPEC, bazı üyelerin mart sonuna kadar danışmanlarla ek görüşme talep ettiğini ve sonraki dönem hedeflerinin Haziran 2027'deki toplantıda ya da piyasa koşulları elverirse daha erken belirleneceğini açıkladı.",
+    "title": "Şimşek, Londra'da MSCI teknik heyetiyle görüştü",
+    "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, Londra'daki iki günlük temasları sırasında küresel endeks sağlayıcısı MSCI'ın teknik heyetiyle görüşerek Türkiye'nin sermaye piyasalarında şeffaflık, serbest dolaşım oranlarının güvenilirliği ve piyasa gözetimi alanında attığı adımları aktardı. Şimşek, MSCI'ın ekim ayındaki iki talebine yanıt olarak bir yol haritası paylaştı: yıl sonuna kadar tamamlanması planlanan Sermaye Piyasası Kanunu değişikliğiyle cezaların artırılması, fonlara işlem yasağı getirilmesinin ve fonlar aracılığıyla işlenen suçlara daha ağır yaptırımların önünün açılması hedefleniyor. Fiili dolaşım oranlarının bağımsız olarak doğrulanmasına yönelik SPK düzenlemesinin de bu ay tamamlanması ve adımların Haziran 2027'deki yıllık piyasa sınıflandırma değerlendirmesinden önce bitirilmesi amaçlanıyor.",
     "sources": [
       {
         "source": "bloomberght.com",
-        "title": "OPEC+ kilit konularda anlaşmaya varamadı",
-        "url": "https://www.bloomberght.com/opec-kilit-konularda-anlasmaya-varamadi-3796014"
+        "title": "Şimşek, Londra'da MSCI teknik heyetiyle görüştü",
+        "url": "https://www.bloomberght.com/bakan-simsek-msci-heyetiyle-gorustu-3796282"
       }
     ]
   },
   {
-    "title": "Ertaş: İngiltere ile STA’da hedef 2027 sonu",
-    "summary": "Türkiye'nin Londra Büyükelçisi Osman Koray Ertaş, Bloomberg HT'ye verdiği röportajda Türkiye ile Birleşik Krallık arasındaki Serbest Ticaret Anlaşması'nın güncellenmesine yönelik müzakerelerin 2027 sonuna doğru sonuçlanmasını beklediklerini söyledi. Ertaş, ticari ilişkilerdeki pozitif ivmenin iki yönlü yatırımlara da yansıdığını ve İngiltere'deki Türk diasporasının büyümesinin süreci desteklediğini belirtti. Büyükelçi, Birleşik Krallık'ın Türkiye'deki yatırım stokunun 15 milyar doları aştığını ve Türkiye'de yaklaşık 3 bin 400 İngiliz şirketinin faaliyet gösterdiğini aktardı.",
+    "title": "Otomobil ve hafif ticari araç pazarı kasımda yüzde 29,3 daraldı",
+    "summary": "Türkiye'de otomobil ve hafif ticari araç pazarı 2026 kasımında geçen yılın aynı ayına göre yüzde 29,30 daralarak 94 bin 19 adet oldu; otomobil satışları yüzde 29,48 düşüşle 73 bin 905, hafif ticari araç satışları yüzde 28,65 düşüşle 20 bin 114 adet olarak gerçekleşti. Pazar, kasım ayı için beş yıllık ortalamanın yüzde 8,1 altında, on yıllık ortalamanın ise yüzde 1 üzerinde kaldı. Ocak-kasım döneminde toplam pazar yüzde 16,91 daralarak 977 bin 818 adede geriledi; otomobil satışları yüzde 18,26 düşüşle 766 bin 821, hafif ticari araç satışları yüzde 11,57 düşüşle 210 bin 997 adet oldu.",
     "sources": [
       {
         "source": "bloomberght.com",
-        "title": "Ertaş: İngiltere ile STA’da hedef 2027 sonu",
-        "url": "https://www.bloomberght.com/ertas-ingiltere-ile-stada-hedef-2027-sonu-3796013"
+        "title": "Otomobil ve hafif ticari araç pazarı kasımda yüzde 29,3 daraldı",
+        "url": "https://www.bloomberght.com/otomotiv-satislari-kasim-da-da-sert-geriledi-3796268"
       }
     ]
   },
   {
-    "title": "Maliye'den vergi alacaklarının taksitlendirilmesi için faiz indirimi",
-    "summary": "AA'nın edindiği bilgiye göre Hazine ve Maliye Bakanlığı, kamu alacaklarının taksitlendirilmesine ilişkin bir tebliğle vergi dairesine borçlu olanların başvuru üzerine cari tecil faizinden daha düşük faizle borçlarını 72 aya kadar taksitlendirebilmesini sağlayacak. Düzenleme, vadesi 30 Kasım 2026 ve öncesi olan ve vergi dairesince takip edilen tüm alacakları kapsayacak; gelir, kurumlar ve katma değer vergisi, harçlar, trafik idari para cezası, ecrimisil, adli para cezası ve öğrenim kredileri dahil olacak. Özel tüketim vergisi, banka ve sigorta muameleleri vergisi ile geçici vergi ve bunlarla bağlantılı alacaklar taksitlendirme dışında kalacak.",
+    "title": "SPK'dan enformasyon adımı",
+    "summary": "Sermaye Piyasası Kurulu (SPK), A1 Capital Portföy, Bulls Portföy ve Pardus Portföy'ün kurucusu olduğu ve 17 Eylül 2026 kararlarıyla alım satıma kapatılan fonlardan 26'sının 30 Kasım'da TEFAS'ta ve diğer dağıtım kanallarında yeniden işleme açılmasının ardından emir iletiminde ve nakit ya da katılma payı iadelerinde temerrüt veya aksaklık yaşanmadığını açıkladı. Kurul, bu şirketlerin ve olağan tasfiye sürecindeki Hedef Portföy'ün kurucusu olduğu, işleme kapalı diğer fonların da Ziraat Bankası'nın başvurusunun ardından portföy yapısı, likidite ve yatırımcı menfaati gözetilerek kademeli olarak işleme açılacağını bildirdi. Yatırımcıların tasfiye sürecindeki 131 fon ile Tera ve Pusula Portföy fonlarına ilişkin bireysel bilgi alabileceği Yatırımcı Bilgi Merkezi için hazırlıkların sürdüğü belirtildi.",
     "sources": [
       {
         "source": "bloomberght.com",
-        "title": "Maliye'den vergi alacaklarının taksitlendirilmesi için faiz indirimi",
-        "url": "https://www.bloomberght.com/maliye-den-vergi-alacaklarinin-taksitlendirilmesi-icin-faiz-indirimi-3796011"
+        "title": "SPK'dan enformasyon adımı",
+        "url": "https://www.bloomberght.com/spk-dan-enformasyon-adimi-3796258"
       }
     ]
   },
   {
-    "title": "TCMB Başkanı Karahan'dan Türk lirası talebine destek vurgusu",
-    "summary": "TCMB Başkanı Karahan, AA'ya yaptığı değerlendirmede enflasyonun ana eğilimindeki düşüşün sürdüğünü, cari dengede savaşın olumsuz etkilerine rağmen sınırlı bir bozulma görüldüğünü ve makroekonomik temellerin sağlam olduğunu söyledi. Karahan, rezervlerdeki son gerilemenin altın fiyatlarındaki düşüş, küresel portföy hareketleri ve yıl sonunda firmaların artan döviz talebinden kaynaklandığını; portföy çıkışlarındaki hızlanmada yapay zekâ yatırımlarının getirilerine dair belirsizlik nedeniyle ek teminat taleplerini karşılamak için varlık satan yatırımcıların etkili olduğunu belirtti. Rezerv görünümünde en önemli unsurun yurt içi yerleşiklerin, özellikle hanehalkının Türk lirası talebi olduğunu vurgulayan Karahan, son verilerin bu talebin istikrarlı ve güçlü seyrettiğini gösterdiğini ifade etti.",
-    "sources": [
-      {
-        "source": "bloomberght.com",
-        "title": "TCMB Başkanı Karahan'dan Türk lirası talebine destek vurgusu",
-        "url": "https://www.bloomberght.com/tcmb-baskani-karahan-dan-turk-lirasi-talebine-destek-vurgusu-3796010"
-      }
-    ]
-  },
-  {
-    "title": "Tapuda Güvenli Ödeme Sistemi 1 Aralık'ta başlıyor",
-    "summary": "Taşınmaz satışlarında alıcının ödediği bedelin tapu devri tamamlanmadan satıcıya aktarılmasını önleyecek Tapuda Güvenli Ödeme Sistemi 1 Aralık'ta başlıyor. Sistemde satış bedeli bir ödeme hesabında bloke edilecek; alıcı ve satıcı kendilerine verilen referans numarasıyla e-Devlet üzerinden başvurarak tapu işlemlerini başlatacak ve devrin tamamlanmasının ardından ilgili birimin onayıyla tutar satıcının hesabına aktarılacak. Uygulamayla elden ödemeden kaynaklanan anlaşmazlıkların ve yüksek miktarda nakit taşıma risklerinin azaltılması, şeffaflığın artırılması ve kayıt dışılığın önlenmesi hedefleniyor.",
-    "sources": [
-      {
-        "source": "bloomberght.com",
-        "title": "Tapuda Güvenli Ödeme Sistemi 1 Aralık'ta başlıyor",
-        "url": "https://www.bloomberght.com/tapuda-guvenli-odeme-sistemi-1-aralik-ta-basliyor-3796009"
-      }
-    ]
-  },
-  {
-    "title": "Kılıçdaroğlu’ndan Özgür Özel’in dokunulmazlığına ilişkin mesaj",
-    "summary": "CHP Genel Başkanı Kemal Kılıçdaroğlu, parlamento muhabirleriyle görüşmesinde kurultayın geciktirildiği eleştirilerine, Yargıtay kararı çıkmadan kurultay yapılır ve iptal edilirse başa dönüleceği yanıtını verdi; aldıkları duyumlara göre kararın yazım aşamasında olduğunu, karar çıkar çıkmaz haziranı beklemeden en kısa sürede yeni bir 38. Kurultay yapacaklarını söyledi. Aday olup olmayacağı sorusuna 'Hiçbir kurultayda ben adayım diye ortaya çıkmadım... Gemi henüz güvenli limanda değil' diye karşılık verdi. Özgür Özel dahil bazı Yeni Partili isimlerin dokunulmazlıklarının kaldırılması ihtimaline ilişkin ise 'Ben bir partinin genel başkanının dokunulmazlığının kaldırılmasını doğru bulmam' dedi.",
+    "title": "Motorine bir zam daha geliyor!",
+    "summary": "Hafta başında Özel Tüketim Vergisi düzenlemesi nedeniyle litre fiyatı 3 lira 60 kuruş artan motorine, gazeteci Olcay Aydilek'in aktardığı sektör bilgilerine göre gece yarısından itibaren 3 liranın üzerinde yeni bir zam gelmesi bekleniyor. Beklentinin gerçekleşmesi halinde motorinin litre fiyatındaki toplam artış aynı hafta içinde 6 lira 60 kuruşu aşacak. Pompa fiyatlarının dağıtım şirketlerine ve bölgelere göre farklılık gösterebileceği, ikinci zammın kesin tutarının ise henüz netleşmediği belirtildi.",
     "sources": [
       {
         "source": "veryansintv.com/direct",
-        "title": "Kılıçdaroğlu’ndan Özgür Özel’in dokunulmazlığına ilişkin mesaj",
-        "url": "https://www.veryansintv.com/kilicdaroglundan-ozgur-ozelin-dokunulmazligina-iliskin-mesaj"
+        "title": "Motorine bir zam daha geliyor!",
+        "url": "https://www.veryansintv.com/motorine-bir-zam-daha-geliyor-3"
       }
     ]
   },
   {
-    "title": "Çatalca’da sel: Mahsur kalan 66 kişi kurtarıldı",
-    "summary": "İstanbul'da gece yarısından sonra etkili olan şiddetli yağış Çatalca'da sele dönüştü ve İstanbul Valiliği saat 17.15 itibarıyla selde mahsur kalan 66 kişinin kurtarıldığını açıkladı. AFAD koordinasyonundaki çalışmalara İBB İtfaiyesi ile Çatalca ve Silivri belediyelerinin ekipleri katıldı; 8 bot, 34 araç ve 115 personel görev yaptı. Kurtarılanlar arasında Karacaköy mevkiinde bir servis aracındaki 14 kişi ve Ormanlı mevkiinde 15 kişi bulunuyor; Karamandere, Karacaköy ve Ormanlı bölgeleri selden etkilendi.",
+    "title": "Kredi kartı limitleri yeniden belirlenecek: Tarih belli oldu",
+    "summary": "Bankacılık Düzenleme ve Denetleme Kurumu'nun (BDDK) 29 Ocak 2026 tarihli kararı uyarınca bankaların kredi kartı limitlerini müşterilerin gelir durumuna uygun hale getirmesi için tanınan süre 1 Ocak 2027'de sona eriyor; yeni başvurularda ve limit artırımlarında belgelenen aylık veya yıllık gelir belirleyici olacak. Farklı bankalardaki kartlarının toplam limiti 400 bin lirayı aşanlarda son bir yılda en yüksek harcamanın yapıldığı hesap kesim tarihi esas alınacak; kararda öngörülen azaltım oranları, toplam limiti 400 bin ile 750 bin lira arasında olanlarda kullanılabilir limitin yüzde 50'si, 750 bin lirayı aşanlarda yüzde 80'i olarak belirlendi. Düzenlemenin tüm kart sahiplerini etkilemeyeceği, bankaların değerlendirmesinde gelir, toplam limit ve harcama geçmişinin belirleyici olacağı belirtildi.",
     "sources": [
       {
         "source": "veryansintv.com/direct",
-        "title": "Çatalca’da sel: Mahsur kalan 66 kişi kurtarıldı",
-        "url": "https://www.veryansintv.com/catalcada-sel-mahsur-kalan-66-kisi-kurtarildi"
+        "title": "Kredi kartı limitleri yeniden belirlenecek: Tarih belli oldu",
+        "url": "https://www.veryansintv.com/kredi-karti-limitleri-yeniden-belirlenecek-tarih-belli-oldu"
       }
     ]
   },
   {
-    "title": "Hamaney’den dikkat çeken ‘istihbarat teşkilatı’ kararı",
-    "summary": "İran Meclis Başkanı Muhammed Bakır Kalibaf, sosyal medyada yayımladığı video mesajda dini lider Mücteba Hamaney'in istihbarat sisteminin yeniden yapılandırılması talimatı verdiğini açıkladı ve son yıllardaki olayların güvenlik ve istihbarat sistemindeki ciddi eksiklikleri ortaya koyduğunu söyledi. İstihbarat Bakanı İsmail Hatib'in 18 Mart 2026'da İsrail saldırısında ölmesinden bu yana bakanlık makamı boş; Mücteba Hamaney'in babası Ali Hamaney de şubattaki ABD-İsrail saldırıları sırasında hayatını kaybetmişti. Karar, Fahrizade ve Haniye suikastları ile Haziran 2025'teki 12 günlük savaşta İsrailli ajanların İran içinde faaliyet göstermesi gibi operasyonların ardından geldi ve istihbarat bakanı olma şartlarının değiştirilmesi de gündemde.",
+    "title": "Cafer Mahiroğlu’ndan Ece Üner’in maaşına ilişkin açıklama",
+    "summary": "Halk TV soruşturması kapsamında gözaltına alınıp ev hapsi kararı verilen haber spikeri Ece Üner'in savcılık ifadesi ortaya çıktı; Üner, 2024'te Halk TV ile 450 bin lira karşılığında anlaştığını, bunun 150 bin lirasının bankadan, 300 bin lirasının elden ödendiğini ve son ay itibarıyla ücretinin 300 bin lirası resmi, 850 bin lirası elden olmak üzere toplam 1 milyon 150 bin liraya yükseldiğini anlattı. Ücretlerin sosyal medyada gündem olmasının ardından kayyum atanan kanalın sahibi Cafer Mahiroğlu, Halk TV'yi Türkiye'nin en çok izlenen kanallarından biri haline getirirken geniş kitlelere hitap eden bazı isimlere daha yüksek ücret ödediklerini belirterek 'Bu tercihin sorumluluğu bana ait' dedi. Mahiroğlu, iş dünyasında ve medya sektöründe yıllardır var olan bir düzenin içinde hareket ettiğini söyleyerek eleştirilere 'eyvallah' dedi.",
     "sources": [
       {
         "source": "veryansintv.com/direct",
-        "title": "Hamaney’den dikkat çeken ‘istihbarat teşkilatı’ kararı",
-        "url": "https://www.veryansintv.com/hamaneyden-dikkat-ceken-istihbarat-teskilati-karari"
+        "title": "Cafer Mahiroğlu’ndan Ece Üner’in maaşına ilişkin açıklama",
+        "url": "https://www.veryansintv.com/cafer-mahiroglundan-ece-unerin-maasina-iliskin-aciklama"
       }
     ]
   },
   {
-    "title": "Kartal’da Büyük İşçi Mitingi: ‘İnsanca yaşamak istiyoruz’",
-    "summary": "DİSK'e bağlı sendikaların çağrısına 130'dan fazla emek ve meslek örgütü, emekli sendikası, kadın ve gençlik örgütü ile siyasi parti temsilcilerinin katılmasıyla binlerce kişi yoğun yağmura rağmen İstanbul Kartal Meydanı'nda 'İnsanca yaşamak istiyoruz' mitingi için toplandı. Türk-İş'e bağlı sendikalar, KESK ve meslek odaları da yürüyüşe katılırken çağrıcı sendikalar alana 'Yolsuzluğa, Yoksulluğa, Emperyalist Savaşlara Hayır!' pankartıyla geldi. Katılımcılar 'Fon vurgununa ve vergi soygununa geçit yok', 'En az 85 bin TL asgari ücret, 6 saat iş günü' ve 'Sansüre hayır' pankartları taşıyarak vergide adalet talep etti.",
+    "title": "AYM’den cinsiyet değişikliği düzenlemesine ilişkin karar",
+    "summary": "Anayasa Mahkemesi, Konya 4. Asliye Hukuk Mahkemesi'nin cinsiyet değişikliğini düzenleyen Türk Medeni Kanunu'nun 40. maddesinin Anayasa'ya aykırı olduğu gerekçesiyle yaptığı itiraz başvurusunu reddetti; karar Resmi Gazete'de yayımlandı. Başvuruda kuralın tedavi süreci öngörmeden cinsiyet değişikliğine izin verdiği, 18 yaş şartının yetersiz olduğu ve 'yaradılıştan kaynaklı biyolojik farklılığı yok ederek aile yapısının bozulmasına' yol açtığı ileri sürülmüştü. Yüksek Mahkeme, maddenin birinci cümlesinin 26 Mart 2026'da zaten incelendiğini hatırlatarak bu kısmı görüşmeden reddetti; ikinci cümlede ise 18 yaşını doldurmuş, evli olmayan ve transseksüel yapıdaki bireylerin durumu resmi sağlık kurulu raporuyla belgelemesi halinde hakime takdir yetkisi tanınmadığını ve etkili yargısal denetim yollarının bulunduğunu belirterek kuralı Anayasa'ya aykırı bulmadı.",
     "sources": [
       {
         "source": "veryansintv.com/direct",
-        "title": "Kartal’da Büyük İşçi Mitingi: ‘İnsanca yaşamak istiyoruz’",
-        "url": "https://www.veryansintv.com/kartalda-buyuk-isci-mitingi-insanca-yasamak-istiyoruz"
+        "title": "AYM’den cinsiyet değişikliği düzenlemesine ilişkin karar",
+        "url": "https://www.veryansintv.com/aymden-cinsiyet-degisikligi-duzenlemesine-iliskin-karar"
       }
     ]
   },
   {
-    "title": "Gazeteci Murat Ağırel’e cezaevinde ziyaret: ‘Bina çok eski, ısınamıyor’",
-    "summary": "Basın Konseyi Başkanı Pınar Türenç, tutuklu gazeteci Murat Ağırel'i Kocaeli Kandıra 2 No'lu F Tipi Yüksek Güvenlikli Kapalı Ceza İnfaz Kurumu'nda ziyaret ederek Ağırel'in solgun ve zayıflamış göründüğünü aktardı. Türenç'e göre Ağırel, İstanbul'dan ilk getirildiği hücrenin soğuk olduğunu ve hastalandığını, geçen hafta yeri değiştirilse de binanın çok eski olduğu için ısınamadığını ve montunu sürekli giydiğini anlattı. Ağırel'in üçüncü kez hücreye konulduğunu, işinin gazetecilik olduğunu ve 'bu defa yazmadığım haber için burada tutuluyorum' dediği aktarıldı.",
+    "title": "Emekliye enflasyon farkının dışında zam hazırlığı: İşte konuşulan formüller",
+    "summary": "Sabah'ın haberine göre Cumhurbaşkanı Erdoğan'ın talimatıyla ekonomi yönetimi ve AKP kurmayları, Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında Beştepe'de toplanarak emekli aylıklarına enflasyon farkının dışında yapılabilecek artışları değerlendirdi; seyyanen zam ve maaşların belirli bir oranda artırılması seçenekleri ile bunların bütçeye maliyeti ele alındı. En düşük emekli aylığının yükseltilmesi ve olası seyyanen zam için gereken yasal düzenlemenin, 7 Aralık'ta TBMM Genel Kurulu'nda başlayacak bütçe görüşmelerinin ardından Meclis'e sunulması, yıl sonuna kadar yasalaşırsa ocak maaşlarına yansıtılması hedefleniyor. Merkez Bankası'nın yüzde 29,5'lik yıl sonu enflasyon tahmini gerçekleşirse SSK ve Bağ-Kur emeklilerinin ocak zammının yüzde 9,97 olacağı hesaplanıyor; kesin oran aralık enflasyonuyla belli olacak.",
     "sources": [
       {
         "source": "veryansintv.com/direct",
-        "title": "Gazeteci Murat Ağırel’e cezaevinde ziyaret: ‘Bina çok eski, ısınamıyor’",
-        "url": "https://www.veryansintv.com/gazeteci-murat-agirele-cezaevinde-ziyaret-bina-cok-eski-isinamiyor"
+        "title": "Emekliye enflasyon farkının dışında zam hazırlığı: İşte konuşulan formüller",
+        "url": "https://www.veryansintv.com/emekliye-enflasyon-farkinin-disinda-zam-hazirligi-iste-konusulan-formuller"
       }
     ]
   },
   {
-    "title": "Çözüm sürecinde teyit-tespit için hangi adımlar kaldı, Öcalan'ın da yer alacağı komisyon ne zaman kurulacak?",
-    "summary": "Hükümetin 'Terörsüz Türkiye' olarak adlandırdığı süreçte 26 Kasım'daki MGK toplantısından PKK'nın silah bıraktığının teyit ve tespitine ilişkin bir karar çıkmadı; bildiride ilerlemelere değinildi ancak silah bırakmanın teyidine dair açıklama yapılmadı. DEM Parti kulislerinde kararın önündeki son iki önemli engel konusunda uzlaşıya yakın olunduğu, aralıkta olağanüstü bir MGK toplantısıyla kararın alınabileceği ve yılbaşından önce PKK mensuplarının Türkiye'ye dönüşlerinin başlayabileceği beklentisi dile getiriliyor. DEM Partili yetkililer, PKK lideri Abdullah Öcalan'ın da yer alacağı Barış ve Siyasallaşma Kurulu'nun bir hafta içinde oluşturularak İmralı'ya gidebileceğini söylüyor.",
+    "title": "Kıbrıs Cumhuriyeti, Schengen Bölgesi'ne katılmaya hazırlanıyor",
+    "summary": "Avrupa Komisyonu, Kıbrıs Cumhuriyeti'nin Schengen Bölgesi'ne katılmaya hazır olduğunu duyurdu; sürecin tamamlanması için AB üyesi 27 ülkenin onayı gerekiyor. AB yetkilileri sürecin Kıbrıslı Türklerin adadaki mevcut geçiş haklarını değiştirmeyeceğini ve Yeşil Hat Tüzüğü'nün korunacağını söylese de Kıbrıslı Türkler, Kıbrıs sorunu çözülmeden atılacak bu adımın serbest dolaşımlarını olumsuz etkilemesinden endişe ediyor. Kıbrıs Cumhuriyeti 2019'da başvurmuştu; adanın 1974'ten bu yana bölünmüş olması nedeniyle yedi yıl süren müzakerelerde Yeşil Hat'ın AB dış sınırı sayılıp sayılmayacağı, adadaki iki İngiliz üssü ve AB Giriş Çıkış Sistemi'nin iki toplum arasındaki bağları zayıflatma riski tartışılmıştı.",
     "sources": [
       {
         "source": "bbc.com/turkce",
-        "title": "Çözüm sürecinde teyit-tespit için hangi adımlar kaldı, Öcalan'ın da yer alacağı komisyon ne zaman kurulacak?",
-        "url": "https://www.bbc.com/turkce/articles/cmn0dg5j1e4xo?at_medium=RSS&at_campaign=rss"
+        "title": "Kıbrıs Cumhuriyeti, Schengen Bölgesi'ne katılmaya hazırlanıyor",
+        "url": "https://www.bbc.com/turkce/articles/cwvg2rk8drepo?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  {
+    "title": "Levent Alpöge, ünlü matematik problemini yapay zeka yardımıyla çözdü: Milyon dolarlık ödülü alabilecek mi?",
+    "summary": "Türkiye kökenli Amerikalı matematikçi Levent Alpöge, kasım ayında Anthropic şirketinin Claude adlı sohbet robotunun henüz yayımlanmamış bir sürümünü kullanarak 160 yılı aşkın süredir çözülemeyen Riemann Hipotezi'ni çözdüğünü duyurdu; bu, yapay zekanın matematikte yeni bir çığır açtığının bugüne kadarki en çarpıcı örneği olarak görülüyor. Clay Matematik Enstitüsü, 25 yılı aşkın süredir hipotezi çözene vaat ettiği 1 milyon dolarlık ödülü resmi doğrulama tamamlandığında kime vereceği konusunda emsalsiz bir durumla karşı karşıya kaldı. Enstitü başkanı Prof. Martin Bridson, 'Görüşmelerimiz devam ediyor. Henüz bir karara varmadık' dedi; ödül kurallarının yapay zeka öncesi döneme ait olduğu belirtiliyor.",
+    "sources": [
+      {
+        "source": "bbc.com/turkce",
+        "title": "Levent Alpöge, ünlü matematik problemini yapay zeka yardımıyla çözdü: Milyon dolarlık ödülü alabilecek mi?",
+        "url": "https://www.bbc.com/turkce/articles/c8r4gd2d0k3vo?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  {
+    "title": "Beşiktaş'ta 29 kişinin öldüğü gece kulübü yangını davasında olası kasttan ceza istendi",
+    "summary": "İstanbul Beşiktaş'taki Masquerade gece kulübünde 2 Nisan 2024'te tadilat sırasında çıkan ve 29 kişinin hayatını kaybettiği yangına ilişkin davada savcı, esas hakkındaki mütalaasında sanıkların olası sonucu öngördükleri halde kayıtsız kaldıklarını belirterek 'olası kast' ile ceza istedi. Dördü tutuklu 22 sanığın yargılandığı davada işletmeci Şahzade Şekergümüş, Fatma Dörtgül, Mehmet Memduh Ceylan, Çağatay Altunel ve Kahraman Erdem için 'olası kastla kasten öldürme' suçundan 28'er kez 20 yıldan 25 yıla kadar hapis, yangında ölen 17 yaşındaki Efe Demir nedeniyle de birer kez müebbet hapis talep edildi. Savcı, 12 kamu görevlisinden dördünün asli, sekizinin tali sorumluluğu bulunduğunu ileri sürerek bunlar için 'bilinçli taksirle birden fazla kişinin ölümüne ve yaralanmasına neden olma' suçundan 2 yıl 8 aydan 22 yıl 6 aya kadar hapis istedi.",
+    "sources": [
+      {
+        "source": "bbc.com/turkce",
+        "title": "Beşiktaş'ta 29 kişinin öldüğü gece kulübü yangını davasında olası kasttan ceza istendi",
+        "url": "https://www.bbc.com/turkce/articles/cq4gnpr47vlzo?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
