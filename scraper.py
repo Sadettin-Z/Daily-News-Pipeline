@@ -28,7 +28,6 @@ except ImportError:
 # Add new sources to the matching dict below — RSS_FEEDS, TURKISH_SOURCES, and
 # NON_ENGLISH_INTERNATIONAL_SOURCES are derived from these.
 _INTERNATIONAL_FEEDS_EN = {
-    "nytimes.com": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
     # CNN's classic RSS feeds (rss.cnn.com/...) stopped updating years ago, so the 24h filter
     # never matched anything. The Google News sitemap is the index CNN still maintains
     # (listed in cnn.com/robots.txt). It covers every section, so it is path-filtered below.
@@ -81,7 +80,7 @@ MAX_ARTICLES_PER_SOURCE = {
     "bloomberght.com": 25,
 }
 
-# Optional reader proxy for publishers that block direct fetches with 401/403 (nytimes.com does).
+# Optional reader proxy for publishers that block direct fetches with 401/403.
 # Off by default: r.jina.ai answers GitHub-runner requests with a Cloudflare challenge (403),
 # so it never helped and cost ~4s per blocked article. Set READER_PROXY="https://r.jina.ai/"
 # (or another reader) in the environment to try one.
