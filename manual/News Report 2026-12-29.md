@@ -6,7 +6,27 @@
 
 ## Common News
 
-### 1. Çin, Rusya, Brezilya, Meksika ve Fransa ABD'nin Küba saldırısına karşı çıktı, Arjantin ve Kolombiya destekledi; BM Güvenlik Konseyi salı günü özel oturumla toplanıyor
+### 1. US F-35s bomb four warehouses at a Havana naval shipyard to destroy Cuba's drones and missiles, and Trump warns Washington 'may go all the way'
+
+Four US F-35 jets struck four warehouses at a military facility and naval shipyard in the port of Havana shortly before 2 a.m. on Monday, firing from outside Cuban airspace after Donald Trump gave the final order at 1:25 a.m. Trump said the 'precision strike' had destroyed Cuba's 'offensive drone and missile program', which he called 'a direct threat to our homeland', but admitted there was no sign Cuba was about to attack: 'Did we find a statement somewhere along that they will be attacking? No.' Cuban President Miguel Díaz-Canel said one person was hurt in a 'limited, yet entirely unjustified' attack and that Cuba had never acquired weapons to strike US territory. US officials said no more strikes were planned unless Cuba retaliates, yet Trump warned that if Havana does not 'come up with the right answers, we're not finished' and 'we may go all the way', adding that 'Cuba will be free'. CNN reported that advisers saw the strike as a 'warning shot' after months of talks, sanctions and an oil blockade failed to move Cuba's leaders, who had been pressed to go into exile in Türkiye. It was the most direct clash between the two countries since the Bay of Pigs invasion of 1961.
+
+**Sources:**
+- [cnn.com — ‘Warning shot’: Inside Trump’s decision to attack Cuba, and what might come next](https://www.cnn.com/2026/12/28/politics/trump-cuba-us-attack)
+- [cnn.com — What we know about the US strikes on Cuba](https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk)
+- [bbc.com — Why has the US struck Cuba and what do we know so far?](https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss)
+- [aljazeera.com — Five key takeaways from Donald Trump’s speech about the US strikes in Cuba](https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss)
+- [theguardian.com — US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba](https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike)
+- [theguardian.com — Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes](https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference)
+- [welt.de — 'It is a corrupt and communist dictatorship' – Trump justifies the attack](https://www.welt.de/politik/ausland/video6b327c46d4ca574e749cc7a9/us-militaerschlag-gegen-kuba-es-ist-eine-korrupte-und-kommunistische-diktatur-trump-rechtfertigt-den-angriff.html)
+- [welt.de — Trump announces attack on Cuba – weapons and naval shipyard destroyed](https://www.welt.de/politik/ausland/video6b323356c4219ced89dc7747/im-hafen-von-havanna-trump-meldet-angriff-auf-kuba-waffen-und-marinewerft-zerstoert.html)
+- [welt.de — Trump announces 'precision strike' on Cuba – weapons and naval shipyard said to be destroyed](https://www.welt.de/politik/ausland/article6b320c6bd4ca574e749cbab4/kuba-trump-meldet-praezisionsangriff-auf-inselstaat-waffen-und-marinewerft-zerstoert.html)
+- [bloomberght.com — Trump: Küba misilleme yaparsa cevap vermeye hazırız](https://www.bloomberght.com/trump-kuba-misilleme-yaparsa-cevap-vermeye-haziriz-3799073)
+- [veryansintv.com/direct — ABD, Küba’ya saldırdı: Trump’ın yeni bahanesi ne oldu?](https://www.veryansintv.com/abd-kubaya-saldiri-baslatti-trumpin-yeni-bahanesi-ne-oldu)
+- [bbc.com/turkce — ABD'den Küba'ya saldırı: Trump 'devamı gelebilir' dedi](https://www.bbc.com/turkce/articles/cr4gg75nxpyeo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 2. Çin, Rusya, Brezilya, Meksika ve Fransa ABD'nin Küba saldırısına karşı çıktı, Arjantin ve Kolombiya destekledi; BM Güvenlik Konseyi salı günü özel oturumla toplanıyor
 
 Çin ve Rusya, ABD'nin Küba saldırısını uluslararası hukukun ihlali sayarak kınadı ve BM Güvenlik Konseyinin salı günü özel oturumla toplanmasını sağladı; İran Dışişleri Bakanı Arakçi, ABD'yi uluslararası barış için "ciddi ve acil bir tehdit" diye niteledi. Brezilya saldırıyı "en sert ifadelerle" kınadı, Lula Güvenlik Konseyine açık mektup yazdı; Meksika Devlet Başkanı Sheinbaum ise ülkesini "diyalog köprüsü" olarak önerdi. Fransa Cumhurbaşkanı Macron harekâtın uluslararası hukuku ihlal ettiğini söyledi; Trump ona "Küba'yla değil, şu anda yaşanıyor gibi görünen Fransız Devrimi'yle ilgilenmeli" diye karşılık verdi. AB itidal çağrısı yaptı ve saldırının hukuki dayanağının ciddi sorular doğurduğunu belirtti; Almanya elinde müdahaleyi haklı gösterecek yeterli bilgi olmadığını, İngiltere endişeli olduğunu açıkladı, ancak İngiltere kınamadan kaçındı ve 43 parlamenter hükümetten açık kınama istedi. Avustralya Başbakanı Albanese saldırıyı desteklemediklerini söyledi, ülkede protesto gösterileri planlandı. Arjantin ve Kolombiya hükümetleri Washington'u destekledi; Kolombiya lideri De la Espriella harekâtı alkışladığını belirtti.
 
@@ -24,26 +44,6 @@
 - [bloomberght.com — ABD’nin Küba saldırısına dünyadan sert tepkiler](https://www.bloomberght.com/abdnin-kuba-saldirisina-dunyadan-sert-tepkiler-3799064)
 - [veryansintv.com/direct — İran’dan ‘Küba’ mesajı](https://www.veryansintv.com/irandan-kuba-mesaji)
 - [veryansintv.com/direct — Rusya’dan ABD’nin Küba saldırısına kınama](https://www.veryansintv.com/rusyadan-abdnin-kuba-saldirisina-kinama)
-
----
-
-### 2. US F-35s bomb four warehouses at a Havana naval shipyard to destroy Cuba's drones and missiles, and Trump warns Washington 'may go all the way'
-
-Four US F-35 jets struck four warehouses at a military facility and naval shipyard in the port of Havana shortly before 2 a.m. on Monday, firing from outside Cuban airspace after Donald Trump gave the final order at 1:25 a.m. Trump said the 'precision strike' had destroyed Cuba's 'offensive drone and missile program', which he called 'a direct threat to our homeland', but admitted there was no sign Cuba was about to attack: 'Did we find a statement somewhere along that they will be attacking? No.' Cuban President Miguel Díaz-Canel said one person was hurt in a 'limited, yet entirely unjustified' attack and that Cuba had never acquired weapons to strike US territory. US officials said no more strikes were planned unless Cuba retaliates, yet Trump warned that if Havana does not 'come up with the right answers, we're not finished' and 'we may go all the way', adding that 'Cuba will be free'. CNN reported that advisers saw the strike as a 'warning shot' after months of talks, sanctions and an oil blockade failed to move Cuba's leaders, who had been pressed to go into exile in Türkiye. It was the most direct clash between the two countries since the Bay of Pigs invasion of 1961.
-
-**Sources:**
-- [cnn.com — ‘Warning shot’: Inside Trump’s decision to attack Cuba, and what might come next](https://www.cnn.com/2026/12/28/politics/trump-cuba-us-attack)
-- [cnn.com — What we know about the US strikes on Cuba](https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk)
-- [bbc.com — Why has the US struck Cuba and what do we know so far?](https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss)
-- [aljazeera.com — Five key takeaways from Donald Trump’s speech about the US strikes in Cuba](https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss)
-- [theguardian.com — US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba](https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike)
-- [theguardian.com — Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes](https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference)
-- [welt.de — 'It is a corrupt and communist dictatorship' – Trump justifies the attack](https://www.welt.de/politik/ausland/video6b327c46d4ca574e749cc7a9/us-militaerschlag-gegen-kuba-es-ist-eine-korrupte-und-kommunistische-diktatur-trump-rechtfertigt-den-angriff.html)
-- [welt.de — Trump announces attack on Cuba – weapons and naval shipyard destroyed](https://www.welt.de/politik/ausland/video6b323356c4219ced89dc7747/im-hafen-von-havanna-trump-meldet-angriff-auf-kuba-waffen-und-marinewerft-zerstoert.html)
-- [welt.de — Trump announces 'precision strike' on Cuba – weapons and naval shipyard said to be destroyed](https://www.welt.de/politik/ausland/article6b320c6bd4ca574e749cbab4/kuba-trump-meldet-praezisionsangriff-auf-inselstaat-waffen-und-marinewerft-zerstoert.html)
-- [bloomberght.com — Trump: Küba misilleme yaparsa cevap vermeye hazırız](https://www.bloomberght.com/trump-kuba-misilleme-yaparsa-cevap-vermeye-haziriz-3799073)
-- [veryansintv.com/direct — ABD, Küba’ya saldırdı: Trump’ın yeni bahanesi ne oldu?](https://www.veryansintv.com/abd-kubaya-saldiri-baslatti-trumpin-yeni-bahanesi-ne-oldu)
-- [bbc.com/turkce — ABD'den Küba'ya saldırı: Trump 'devamı gelebilir' dedi](https://www.bbc.com/turkce/articles/cr4gg75nxpyeo?at_medium=RSS&at_campaign=rss)
 
 ---
 
