@@ -1,888 +1,821 @@
 [
  {
-  "title": "MSB: S-400'ler Türkiye'den ayrıldı, nereye gittiği açıklanmadı; ABD kararı F-35 işbirliğinin önünü açan adım saydı, yaptırım ve uçaklar için Kongre süreci başlıyor",
-  "summary": "Milli Savunma Bakanlığı, Rus yapımı S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını ve Bakan Yaşar Güler'in konuyla ilgili ABD'li mevkidaşı Pete Hegseth'e mektup gönderdiğini açıkladı; sistemlerin hangi ülkeye gittiği bilgisi verilmedi. Reuters 24 Aralık'ta sistemlerin Endonezya'ya gideceğini yazmış, Endonezya Savunma Bakanlığı iki gün sonra bunu yalanlamıştı; devir için Rusya'nın onayı gerekiyor ve Moskova \"dost bir üçüncü ülkeye\" teslime itiraz etmeyeceğini söylemişti. Kremlin Sözcüsü Dimitri Peskov, bunların Rusya'ya ait değil, Rus yapımı ve Türkiye'ye ait sistemler olduğunu söyledi. ABD Dışişleri Bakanlığı kararı \"önemli bir ilerleme\" olarak karşıladı ve adımın F-35 konusunda yeniden işbirliğinin önünü açacağını belirtti. ABD Büyükelçisi Tom Barrack ise sırada ABD'nin doğrulamasının olduğunu, CAATSA muafiyeti ile F-35 programına uygunluğun ayrı yollardan ilerlediğini ve ikisinin de Kongre'yi ilgilendirdiğini söyledi. Türkiye 2019'da S-400'leri teslim aldığı için F-35 programından çıkarılmış, Aralık 2020'den beri yaptırım altında kalmıştı; bedeli ödenen altı F-35 hâlâ ABD'de tutuluyor.",
+  "title": "Trump says no strike on Iran is 'imminent' but keeps it open; Tehran says it is ready for war and oil jumps to $90",
+  "summary": "Arriving at his New Year's Eve party at Mar-a-Lago, Trump said there was nothing imminent planned against Iran, but that the country was \"misbehaving\" and that he would not announce a strike in advance. A day earlier he had met his top security officials there to weigh new strikes meant to push Tehran back to the negotiating table; one option is Pickaxe Mountain, a suspected underground nuclear site that has not been hit so far. Foreign Minister Abbas Araghchi, speaking at the school in Minab where 120 children were killed on the first day of the war, said Iran was more ready for war than ever and that the whole region should be careful, while the army spokesman promised an immediate and unlimited response to any attack. Israel's security cabinet met on Thursday and its forces are on alert for a US decision. Iran has stepped up its attacks on shipping: the consultancy Marisks counted 44 vessels struck and seven people killed in December, the worst month since the war began. Brent crude rose more than 6% to about $90 a barrel, and according to Axios the foreign ministers of Qatar, Türkiye, Saudi Arabia, Egypt and Pakistan plan to go to Tehran on Sunday.",
   "sources": [
    {
-    "source": "sozcu.com.tr",
-    "title": "Tom Barrack'tan S-400 açıklaması: 'Şimdi sırada bu adım var'",
-    "url": "https://www.sozcu.com.tr/tom-barrack-tan-s-400-aciklamasi-simdi-sirada-bu-adim-var-p395085"
+    "source": "cnn.com",
+    "title": "Trump warns that Iran is ‘misbehaving’ as he mulls renewed military action",
+    "url": "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike"
    },
    {
-    "source": "sozcu.com.tr",
-    "title": "ABD'den Türkiye'nin S-400 kararına ilişkin açıklama",
-    "url": "https://www.sozcu.com.tr/turkiye-nin-s-400-hamlesine-abd-den-ilk-mesaj-p395031"
+    "source": "cnn.com",
+    "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
+    "url": "https://www.cnn.com/2026/12/31/middleeast/trump-iran-strikes-latam-intl"
    },
    {
-    "source": "bloomberght.com",
-    "title": "ABD: Türkiye'nin S-400 kararı F-35 işbirliğinin önünü açacak",
-    "url": "https://www.bloomberght.com/abd-turkiye-nin-s-400-karari-f-35-isbirliginin-onunu-acacak-3799283"
+    "source": "bbc.com",
+    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
    },
    {
-    "source": "veryansintv.com/direct",
-    "title": "MSB duyurdu: S-400 hava savunma sistemleri Türkiye’den ayrıldı",
-    "url": "https://www.veryansintv.com/msb-duyurdu-s-400-hava-savunma-sistemleri-turkiyeden-ayrildi"
+    "source": "aljazeera.com",
+    "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+    "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
    },
    {
-    "source": "bbc.com/turkce",
-    "title": "MSB: S-400 sistemleri ülkemizden ayrıldı",
-    "url": "https://www.bbc.com/turkce/articles/c64gg01pv700o?at_medium=RSS&at_campaign=rss"
+    "source": "aljazeera.com",
+    "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
+    "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
+   },
+   {
+    "source": "theguardian.com",
+    "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+    "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+   },
+   {
+    "source": "welt.de",
+    "title": "Trump considers new attacks on Iran – Tehran warns: 'We are ready for war'",
+    "url": "https://www.welt.de/politik/ausland/article6b3655bd4c0bb151399da1fa/krisentreffen-trump-erwaegt-neue-angriffe-auf-iran-teheran-warnt-wir-sind-bereit-fuer-krieg.html"
    }
   ]
  },
  {
-  "title": "Second 48-hour ceasefire between Russia and Ukraine begins after deadly strikes and a 700-man prisoner swap; Trump says Putin wants peace, Zelensky rejects it",
-  "summary": "A US-brokered New Year truce took effect at 21:00 GMT on Wednesday and is due to last until the evening of 1 January; it is the second of three, with the last set for Orthodox Christmas on 6 and 7 January. In the hours before it, Russia fired more than 50 missiles and about 350 drones at Ukraine's energy, heating and water networks, killing at least eight people according to preliminary reports and trapping 223 miners underground in Kryvyi Rih until they were rescued. A Ukrainian strike on the town of Lgov in Russia's Kursk region killed 18 people, including a four-year-old child, and injured 40, the regional governor said. The two sides also exchanged 350 prisoners each in Belarus, with the same number due on Thursday and 500 more agreed for early January. After a phone call initiated by Moscow, Trump said he had 'the strong feeling' that Putin would like to end the war, and the Kremlin said envoys Steve Witkoff and Jared Kushner would prepare a new round of talks in Abu Dhabi as early as January. Zelensky answered that 'all he actually wants is to inflict pain on Ukraine and Ukrainians'.",
+  "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, below the 50% he threatened; Carney calls it unjustified and warns of retaliation",
+  "summary": "Trump signed a proclamation on 31 December raising the duty on Canadian passenger cars and core auto parts from 25% to 35%; it takes effect within a week of publication in the Federal Register. For vehicles and parts that qualify under the US-Mexico-Canada trade agreement, it applies only to the value of the non-US content. The White House said the step protects national security and answers Canada's own tariffs on the American car industry. Prime Minister Mark Carney said it directly violates the trade agreement and would harm an industry that employs 125,000 people in Canada, 800,000 in Mexico and 1 million in the United States. Talks between the two countries collapsed in August, though Trump still says they will probably make a deal. Toyota and Honda, which export popular SUVs from Canadian plants, are the most exposed, and analysts expect higher prices for American buyers; a second proclamation offers companies that expand car production in the US a reduced import duty of 10%.",
   "sources": [
    {
     "source": "cnn.com",
-    "title": "New Year ceasefire takes effect hours after deadly Russia-Ukraine strikes",
-    "url": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+    "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
+    "url": "https://www.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead"
    },
    {
     "source": "bbc.com",
-    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "aljazeera.com",
+    "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+    "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+   },
+   {
+    "source": "npr.org",
+    "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
    },
    {
     "source": "theguardian.com",
-    "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-    "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+    "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+    "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
    },
    {
     "source": "lemonde.fr/en",
-    "title": "New Year ceasefire between Russia and Ukraine begins just hours after an exchange of deadly strikes",
-    "url": "https://www.lemonde.fr/en/international/article/2026/12/30/russia-fires-missiles-on-kyiv-hours-before-new-year-truce_6816130_4.html"
+    "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
+    "url": "https://www.lemonde.fr/en/economy/article/2027/01/01/us-says-tariffs-on-canadian-vehicles-and-auto-parts-to-rise-to-35_6816849_19.html"
    },
    {
     "source": "welt.de",
-    "title": "Second of three ceasefires in the Ukraine war under way – after heavy mutual attacks",
-    "url": "https://www.welt.de/politik/ausland/article6b35922ea11b8fcd3184fbf7/silvester-waffenruhe-zweite-von-drei-feuerpausen-im-ukraine-krieg-laeuft-nach-heftigen-gegenseitigen-angriffen.html"
+    "title": "Trade dispute escalates – US raises tariffs on Canadian cars",
+    "url": "https://www.welt.de/politik/ausland/article6b36f3e35a25007e0a3732cf/donald-trump-handelsstreit-spitzt-sich-zu-usa-erhoehen-zoelle-auf-kanadische-autos.html"
+   },
+   {
+    "source": "sozcu.com.tr",
+    "title": "ABD ile Kanada arasında otomobil vergisi gerilimi",
+    "url": "https://www.sozcu.com.tr/abd-ile-kanada-arasinda-otomobil-vergisi-gerilimi-p395326"
+   }
+  ]
+ },
+ {
+  "title": "Erzurum'da yılbaşı turuna giden otobüs şarampole devrildi: 23 ölü, 26 yaralı; direksiyonda takografta adı görünen şirket sahibinin değil, yaralı kurtulan ikinci sürücünün olduğu belirlendi",
+  "summary": "Diyarbakır'dan Gürcistan'a yılbaşı turuna giden otobüs, 31 Aralık'ta saat 02.25 sıralarında Erzurum-Tortum yolunda buzlanma nedeniyle kontrolden çıkıp yaklaşık 50 metre aşağı yuvarlandı. Vali Aydın Baruş, aracın yol ve hava koşullarına uygun kullanılmadığını söyledi. İçişleri Bakanı Mustafa Çiftçi kazada ihmaller zinciri bulunduğunu, görgü tanıklarının aşırı hızdan ve yolcuyla şoför arasındaki bir tartışmadan söz ettiğini açıkladı. Takografta, kazada ölen tur şirketi sahibi Ahmet Aslan'ın ehliyeti takılıydı ve oğlu da ilk ifadesinde aracı babasının kullandığını söylemişti; plaka tanıma kayıtları ise direksiyonda yaralı sürücü Ö.A.'nın olduğunu gösterdi. Sürücü hakkında tedavisi tamamlanınca gözaltına alınması kararı verildi, soruşturma için yedi savcı ve beş müfettiş görevlendirildi. Kaza, Türkiye'de son 10 yılda en çok can kaybının yaşandığı otobüs kazalarından biri.",
+  "sources": [
+   {
+    "source": "bbc.com",
+    "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+    "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "source": "theguardian.com",
+    "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+    "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
+   },
+   {
+    "source": "welt.de",
+    "title": "23 dead in bus crash in eastern Türkiye",
+    "url": "https://www.welt.de/politik/ausland/article6b35f2c25a25007e0a3723f0/provinz-erzurum-23-tote-bei-busunglueck-im-osten-der-tuerkei.html"
+   },
+   {
+    "source": "sozcu.com.tr",
+    "title": "Erzurum’daki kazada direksiyon başındaki isim değişti: Suçu ölen babasına atmış",
+    "url": "https://www.sozcu.com.tr/erzurum-daki-kazada-direksiyon-basindaki-isim-degisti-sucu-olen-babasina-atmis-p395336"
    },
    {
     "source": "veryansintv.com/direct",
-    "title": "Rusya ile Ukrayna arasında 700 savaş esiri takas edildi",
-    "url": "https://www.veryansintv.com/rusya-ile-ukrayna-arasinda-700-savas-esiri-takas-edildi"
+    "title": "Otobüs faciasından kurtulan yolcu yaşananları anlattı",
+    "url": "https://www.veryansintv.com/otobus-faciasindan-kurtulan-yolcu-yasananlari-anlatti"
+   },
+   {
+    "source": "veryansintv.com/direct",
+    "title": "Erzurum’daki otobüs faciasında ‘takograf’ ayrıntısı: Kayıtlardaki şoför başka, direksiyondaki başka…",
+    "url": "https://www.veryansintv.com/erzurumdaki-otobus-faciasinda-takograf-ayrintisi-kayitlardaki-sofor-baska-direksiyondaki-baska"
+   },
+   {
+    "source": "veryansintv.com/direct",
+    "title": "Erzurum’da otobüs şarampole yuvarlandı: 23 ölü, 26 yaralı",
+    "url": "https://www.veryansintv.com/erzurumda-otobus-sarampole-yuvarlandi-23-olu-26-yarali"
    },
    {
     "source": "bbc.com/turkce",
-    "title": "Ukrayna-Rusya 700 savaş esirini takas etti, ikinci ateşkes başladı",
-    "url": "https://www.bbc.com/turkce/articles/c6x2208lxlygo?at_medium=RSS&at_campaign=rss"
+    "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasında yaralı sürücü için gözaltı kararı",
+    "url": "https://www.bbc.com/turkce/articles/c8kgg2l4k6dxo?at_medium=RSS&at_campaign=rss"
    }
   ]
  },
  {
-  "title": "Trump gathers his security team at Mar-a-Lago to weigh new strikes on Iran, including the Pickaxe Mountain nuclear site, days after bombing Cuba",
-  "summary": "Donald Trump met his top security officials at Mar-a-Lago on Wednesday to discuss renewed military action against Iran, and has not yet decided, US media reported. Officials told CNN the options include Pickaxe Mountain, a suspected underground nuclear site where Israel believes Iran has stored part of its enriched uranium. One US official told Axios that Trump is weighing strikes 'to try and get the Iranians back to the negotiating table', and Israeli forces are on alert for his decision. Washington is frustrated by continuing Iranian attacks in the Strait of Hormuz, where an Indian sailor was killed on Monday and where the Iranian navy says a sixth tanker caught fire within 24 hours, as well as by the lack of progress in talks; a framework agreement collapsed in July. Democrats take control of Congress on January 3, and Hakeem Jeffries has promised a vote next week to restrict further military action.",
+  "title": "Trump refuses to rule out sending troops to Cuba and expects the Castros to leave; Díaz-Canel calls for dialogue without preconditions as Americans remain stranded",
+  "summary": "Asked on Thursday whether he could \"free Cuba\" without troops on the ground, Trump said all options were open and that he expected the Castro family to leave the island. Cuban President Miguel Díaz-Canel said differences with Washington could be settled through dialogue, but only on an equal footing and without interference or preconditions; in his New Year message he said the threats and dangers were not over. Havana says no negotiations are under way and has cut diplomatic ties. Trump told NBC his administration was working to get stranded Americans out after commercial flights were disrupted; estimates of US citizens in Cuba range from 5,000 to 12,000. He also confirmed being briefed on Israeli intelligence that drones from Cuba could target Mar-a-Lago, something former Israeli prime minister Benjamin Netanyahu denies knowing about. US media report that a CIA assessment found Cuba's own drones could not reach the American mainland.",
   "sources": [
    {
     "source": "cnn.com",
-    "title": "Fresh off Cuba attack, Trump convenes Cabinet officials as he seriously mulls new Iran strikes",
-    "url": "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump"
+    "title": "Trump declines to rule out sending troops into Cuba",
+    "url": "https://www.cnn.com/2026/12/31/politics/trump-troops-cuba-attack"
    },
    {
-    "source": "aljazeera.com",
-    "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
+    "source": "bbc.com",
+    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
    },
    {
     "source": "theguardian.com",
-    "title": "Trump reportedly mulling new attacks on Iran",
-    "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
    },
    {
-    "source": "welt.de",
-    "title": "Trump administration apparently weighing new attacks on Iran",
-    "url": "https://www.welt.de/politik/ausland/article6b35af06a11b8fcd3184fc47/medienberichte-trump-regierung-erwaegt-offenbar-neue-angriffe-gegen-den-iran.html"
+    "source": "sozcu.com.tr",
+    "title": "Küba liderinden Washington'a dikkat çeken sözler",
+    "url": "https://www.sozcu.com.tr/kuba-liderinden-washington-a-dikkat-ceken-sozler-p395303"
    }
   ]
  },
  {
-  "title": "Díaz-Canel says Cuba 'will not kneel before the empire' and Germany questions the strike's legality, while the US embassy urges Americans to consider leaving",
-  "summary": "Two days after the US bombed a shipyard in Havana, President Miguel Díaz-Canel told state radio that Cuba 'will not kneel before the empire' and called Washington's drone claims 'ridiculous'. He said some of the bombed sites were assembly plants for kitchen appliances and other household goods, which could not be verified, and called Argentina and Colombia, which backed the attack, 'lackey states'. Germany joined the critics on Wednesday, saying that on the information presented so far it does not conclude the strike complied with international law, while ten independent UN experts called it an act of aggression. Pope Leo urged both sides to hold a 'sincere and constructive dialogue'. The US embassy in Havana advised Americans to limit their visibility in public and to consider departing Cuba.",
+  "title": "Vergi, harç ve cezalar yeni yılda yüzde 27,83 arttı: Yurt dışı çıkış harcı 1.590 lira, telefon kayıt ücreti 69.358 lira, 10 yıllık pasaport 17.142 lira",
+  "summary": "Artış, her yıl üretici fiyatlarından hesaplanan yeniden değerleme oranından kaynaklanıyor; Cumhurbaşkanı bu oranı düşürebiliyor, geçen yıl yüzde 25,49 yerine yüzde 18,95 uygulanmıştı, bu yıl yetkisini henüz kullanmadı. Yurt dışına çıkış harcı 1.250 liradan 1.590 liraya çıktı. Yurt dışından getirilen telefonların kayıt ücreti 54.258 liradan 69.358 liraya, B sınıfı ehliyet harcı 6.754 liradan 8.634 liraya yükseldi. Kırmızı ışık cezası ilk ihlalde 6.391 lira, alkollü araç kullanmanın cezası ilk ihlalde 32.196 lira oldu. Motorlu Taşıtlar Vergisi 1.300 santimetreküpe kadar olan araçlarda örnek olarak 7.350 liraya ulaştı. Akaryakıtta ise ocak-haziran döneminde otomatik ÖTV artışı uygulanmayacak.",
   "sources": [
    {
-    "source": "bbc.com",
-    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-    "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+    "source": "sozcu.com.tr",
+    "title": "Resmi Gazete'de yayınlandı: Yurt dışı çıkış harcı, imei kayıt ücreti, Özel İletişim Vergisine yeni zam",
+    "url": "https://www.sozcu.com.tr/yurtdisi-cikis-harcina-zam-geldi-p395287"
    },
    {
-    "source": "aljazeera.com",
-    "title": "How are Cubans reacting to the US attack on Havana?",
-    "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss"
+    "source": "bloomberght.com",
+    "title": "Trafik cezaları, MTV ve harçlara yeni yıl zammı",
+    "url": "https://www.bloomberght.com/trafik-cezalari-mtv-ve-harclara-yeni-yil-zammi-3799404"
    },
    {
-    "source": "theguardian.com",
-    "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-    "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+    "source": "bloomberght.com",
+    "title": "Yurt dışına çıkış harcına zam",
+    "url": "https://www.bloomberght.com/yurt-disina-cikis-harcina-zam-3799397"
    },
    {
     "source": "bbc.com/turkce",
-    "title": "Küba lideri Diaz-Canel: Küba, imparatorluğun önünde diz çökmeyecek",
-    "url": "https://www.bbc.com/turkce/articles/cjx225y3kzkgo?at_medium=RSS&at_campaign=rss"
+    "title": "Yeni yıl zamları: 2027'de vergi, ceza ve harçlar ne kadar artacak?",
+    "url": "https://www.bbc.com/turkce/articles/c83vvw50l744o?at_medium=RSS&at_campaign=rss"
    }
   ]
  },
  {
-  "title": "Trump says Rubio holds 'extremely good talks' with Cuban officials hourly, but Havana denies any negotiation; Rubio phoned Raúl Castro's grandson after the strikes",
-  "summary": "At a dinner for the Shield of the Americas, a group of Trump-aligned Latin American governments, Trump promised 'a free Cuba' and said Secretary of State Marco Rubio was speaking to Cuban officials 'on a daily basis, an hourly basis' to deliver Washington's terms. Deputy Foreign Minister Carlos Fernández de Cossío denied it, saying there is no negotiation or structured dialogue, only the communication that has always existed. Rubio refused to say whom he is talking to. Reports say he phoned Raúl Guillermo Rodríguez Castro, the 41-year-old grandson and security chief of former president Raúl Castro, shortly after Monday's strikes; the message was that Washington wants a deal and more military action could follow without one. Rubio said the US seeks no 'dominion' over Cuba, while Argentina's Javier Milei gave Trump his full support.",
-  "sources": [
-   {
-    "source": "npr.org",
-    "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-    "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
-   },
-   {
-    "source": "theguardian.com",
-    "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-    "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out"
-   },
-   {
-    "source": "theguardian.com",
-    "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
-    "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks"
-   },
-   {
-    "source": "welt.de",
-    "title": "Cuba denies formal dialogue with Washington – fate of government critic unclear",
-    "url": "https://www.welt.de/politik/ausland/article6b35a06ea11b8fcd3184fc2e/nach-us-militaerschlag-kuba-bestreitet-formellen-dialog-mit-washington-schicksal-von-regierungskritiker-unklar.html"
-   }
-  ]
- },
- {
-  "title": "New Mexico's Truth Commission says institutional failures at every level let Jeffrey Epstein abuse women and girls at Zorro Ranch for decades without being prosecuted",
-  "summary": "The first state-level commission of its kind in the US published its final report on Jeffrey Epstein's Zorro Ranch on Wednesday, based on documents, subpoenas, depositions and survivors' accounts. It says Epstein sexually abused and trafficked women and girls there over several decades and used his wealth, connections and donations to politicians to escape scrutiny. The crimes were never investigated or prosecuted in New Mexico: in 2019 state officials stopped their work after federal prosecutors in New York said they would take over, and the ranch was then left out. A gap in state law also let him avoid staying on the sex offender register. Commission chair Andrea Romero said the warning signs were 'obvious' and 'in plain sight' across many institutions. The report recommends changing several laws on sexual assault.",
+  "title": "Trump seeks to use a 1954 anti-communist law against supporters of Cuba's government, while his claim that Havana funds US protests rests on thin evidence",
+  "summary": "Trump ordered the attorney general to determine whether the Communist Control Act, signed by Eisenhower in 1954, can be used against people and organizations involved with Cuba's government, and to give its enforcement priority. He said he wanted to stop extremist or seditious organizations in the US from conspiring with Havana. The law has rarely been used and courts have repeatedly limited it; the free-speech group Fire calls it \"unconstitutional on its face\". The order came days after the US strikes, which groups such as the Democratic Socialists of America had criticized. Trump also claims Cuba spent a lot of money to stir up trouble in Minnesota and on Black Lives Matter, but CNN found that the State Department report cited as proof does not accuse Cuba of funding the movement. An official told CNN the FBI is not investigating any Cuban funding of US organizations.",
   "sources": [
    {
     "source": "cnn.com",
-    "title": "New Mexico commission says Epstein used ‘powerful connections’ to get away with abuse at Zorro Ranch",
-    "url": "https://www.cnn.com/2026/12/30/politics/epstein-new-mexico-truth-commission-report"
+    "title": "Trump's claim of Cuban funding for US protests rests on thin evidence",
+    "url": "https://www.cnn.com/2026/12/31/politics/trumps-claim-cuban-funding-us-protests"
    },
    {
     "source": "aljazeera.com",
-    "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
-    "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss"
-   },
-   {
-    "source": "npr.org",
-    "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-    "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+    "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+    "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
    },
    {
     "source": "theguardian.com",
-    "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
-    "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch"
+    "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+    "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
    }
   ]
  },
  {
-  "title": "Drones hit a hotel in Sudan's Gadarif and kill an Al Jazeera cameraman, as Khartoum tells the UN such attacks are launched from Ethiopia",
-  "summary": "Al Jazeera cameraman Eltayib Hassan was killed early on Thursday when a series of drones struck the Al-Rabwa hotel in Gadarif, an eastern Sudanese city near the Ethiopian border. Colleagues said the first drone hit his room and the attack did not appear accidental; the hotel had no military presence, and Sudanese military sources blamed the paramilitary Rapid Support Forces, which have not commented. He is the 25th Al Jazeera journalist killed on duty since 1996. Sudan's foreign minister Mohieddin Salem says his government has given the UN Security Council evidence that drones used by the RSF came from Ethiopia, which denies letting its territory be used. Gadarif holds a large part of Sudan's strategic grain reserves and links the east to the Red Sea coast, and the fighting there has raised fears of a new front.",
+  "title": "China vows countermeasures after Trump bans its cars from the US until 2042; his 15% copper tariff sends US copper prices up to 19% higher",
+  "summary": "China's Ministry of Commerce said on Friday that it would announce countermeasures \"in due course\" and called the US law unilateralist and protectionist. The act, passed almost unanimously by Congress, bans the import, production and sale of vehicles and related technology linked to China, Russia, Iran or North Korea, and the Commerce Department can extend it after 2042. Very high tariffs already kept Chinese cars out, but the ban threatens to sharpen the trade dispute weeks after Trump praised Xi Jinping at the G20 summit in Miami. On the same day Trump imposed a 15% tariff on refined copper from 1 January, rising to 30% in 2028. US copper prices jumped as much as 19% on Thursday before easing, and prices in London and Shanghai rose by up to 9%; analysts expect tighter supply outside the United States.",
   "sources": [
    {
-    "source": "bbc.com",
-    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-    "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+    "source": "cnn.com",
+    "title": "Trump signs law banning Chinese cars from US for 15 years",
+    "url": "https://www.cnn.com/2026/12/31/business/trump-china-car-ban-hnk"
    },
    {
     "source": "aljazeera.com",
-    "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
-    "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss"
+    "title": "Trump announces 15 percent tariff on copper imports to US",
+    "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
+   },
+   {
+    "source": "theguardian.com",
+    "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+    "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+   }
+  ]
+ },
+ {
+  "title": "Trump names environment chief Lee Zeldin acting UN ambassador alongside his EPA job, a route that avoids a confirmation vote in the incoming Democratic Senate",
+  "summary": "Zeldin, who has rolled back dozens of environmental protections as head of the Environmental Protection Agency, will keep that post while representing the US at the United Nations. He replaces Mike Waltz, who becomes White House press secretary on 1 January. The ambassador's job normally needs Senate confirmation, but Zeldin can serve in an acting role because the Senate has already confirmed him for the EPA. Democrats take control of the Senate on 3 January and have promised closer scrutiny of Trump's nominees. The change comes days after the US strike on Cuba was criticized at the UN Security Council, including by American allies. Zeldin said he would hold the UN accountable for every cent of US taxpayer money.",
+  "sources": [
+   {
+    "source": "cnn.com",
+    "title": "EPA administrator picks up a second job: acting US ambassador to the UN",
+    "url": "https://www.cnn.com/2026/12/31/politics/lee-zeldin-named-un-ambassador"
    },
    {
     "source": "aljazeera.com",
-    "title": "Why does Gadarif matter in Sudan’s war?",
-    "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss"
+    "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+    "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss"
    },
    {
-    "source": "aljazeera.com",
-    "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss"
+    "source": "theguardian.com",
+    "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+    "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations"
    }
   ]
  },
  {
-  "title": "Google says a hacker stole code of its most advanced AI models, Gemini 4 Hydrogen and Carbon, over Christmas using an employee's credentials",
-  "summary": "Google announced on Tuesday that an attacker broke into an internal test platform on 24 and 25 December and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon, models released in November that carry out tasks on their own. The intruder used an employee's credential. The company says it blocked the access, found no sign of tampering with the models or access to customer data, and is working with the FBI to identify the attacker. A cyber-security executive told the BBC it is believed to be the first publicly disclosed theft of code from a major AI company, and another expert said it could show rivals how Google builds its models. The heads of the largest US AI firms have been called to testify in Congress in February.",
-  "sources": [
-   {
-    "source": "bbc.com",
-    "title": "Google says cutting-edge AI code stolen in Christmas hack",
-    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "source": "npr.org",
-    "title": "Hacker steals Google's powerful AI code, feds search for attacker",
-    "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
-   },
-   {
-    "source": "bbc.com/turkce",
-    "title": "Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı",
-    "url": "https://www.bbc.com/turkce/articles/cqj992krpry4o?at_medium=RSS&at_campaign=rss"
-   }
-  ]
- },
- {
-  "title": "Akaryakıtta ocak-haziran döneminde otomatik ÖTV artışı yapılmayacak; sigara ve bazı tütün ürünlerinde ÖTV oranı yüzde 40, maktu vergi 28,05 lira olarak belirlendi",
-  "summary": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı'na göre benzin, motorin ve LPG'nin maktu ÖTV'si 2027'nin ilk altı ayında üretici fiyatlarına bağlı olarak otomatik artırılmayacak. Bu artış normalde her ocak ve temmuzda yapılıyor. Karar ÖTV'yi kaldırmıyor; petrol fiyatı, kur ve diğer maliyetlerdeki değişiklikler pompaya zam ya da indirim olarak yansımayı sürdürecek. Karar 4 Ocak'ta yürürlüğe girecek. Ayrı bir kararla sigara, diğer mamul tütün ürünleri ve enfiye ile çiğnemelik tütünde ÖTV oranı yüzde 40, maktu vergi tutarı 28,05 lira oldu; bu ürünlerin asgari maktu ve maktu vergilerine de yılın ilk yarısında otomatik artış uygulanmayacak.",
-  "sources": [
-   {
-    "source": "sozcu.com.tr",
-    "title": "Akaryakıtta ÖTV artışına 6 aylık fren!",
-    "url": "https://www.sozcu.com.tr/akaryakitta-otv-artisina-6-aylik-fren-p395059"
-   },
-   {
-    "source": "sozcu.com.tr",
-    "title": "Tütün ürünlerinde ÖTV düzenlemesi: Yeni tutarlar belirlendi",
-    "url": "https://www.sozcu.com.tr/tutun-urunlerinde-otv-duzenlemesi-yeni-tutarlar-belirlendi-p395057"
-   },
-   {
-    "source": "bloomberght.com",
-    "title": "Akaryakıtta ÖTV  ilk 6 ayda otomatik değişmeyecek",
-    "url": "https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288"
-   }
-  ]
- },
- {
-  "title": "NYT: SpaceX, Grok'u eğitmek için Anthropic'in modellerini gizlice kullandı; Musk haberi yalanladı, Tesla'nın geçen hafta Anthropic ile uzun vadeli anlaşma imzaladığını açıkladı",
-  "summary": "New York Times'ın eski ve mevcut çalışanlara dayandırdığı habere göre SpaceX mühendisleri, yapay zekâ sohbet robotu Grok'u geliştirmek için Anthropic'in modellerinin yanıtlarından \"damıtma\" yöntemiyle gizlice yararlandı. Kaynaklar, Anthropic'in şikâyeti üzerine SpaceX'in çalışanlarının erişimini kestiğini ve yüzlerce kişinin çalıştığı projelerin durdurulduğunu, bazı mühendislerin ise kısıtlamayı kişisel hesaplarla aşmaya çalıştığını öne sürdü. Elon Musk gazeteyi \"yarı gerçekler ve apaçık yalanlarla\" yayın yapmakla suçladı. Musk'a göre Grok yaklaşık 130 trilyon tokenle eğitildi ve Anthropic'in kodlama örneklerinden gelen veri önemsiz miktarda; erişimi bir anlaşmazlık yüzünden kısa süreliğine kesen de Anthropic değil kendisiydi. Anthropic ve OpenAI yorum yapmadı.",
-  "sources": [
-   {
-    "source": "sozcu.com.tr",
-    "title": "Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladı",
-    "url": "https://www.sozcu.com.tr/tesla-nin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladi-p395033"
-   },
-   {
-    "source": "bloomberght.com",
-    "title": "Tesla, Anthropic ile uzun vadeli anlaşma imzaladı",
-    "url": "https://www.bloomberght.com/tesla-anthropic-ile-uzun-vadeli-anlasma-imzaladi-3799284"
-   },
-   {
-    "source": "bloomberght.com",
-    "title": "SpaceX'in Anthropic modellerini gizlice kullandığı iddiası",
-    "url": "https://www.bloomberght.com/spacex-in-anthropic-modellerini-gizlice-kullandigi-iddiasi-3799275"
-   }
-  ]
- },
- {
-  "title": "The United States leaves UNESCO for the third time, owing $757.1 million; the agency says the door stays open, and Nicaragua is leaving too",
-  "summary": "The US withdrawal from UNESCO, announced in July 2025, takes effect at the end of 31 December, three years after Joe Biden brought the country back. UNESCO says Washington leaves $757.1 million unpaid. The Trump administration accused the agency of pushing 'divisive social and cultural causes' and called its admission of Palestine as a member state 'highly problematic'. The US had already left in 1984 under Reagan and in 2018 under Trump. Nicaragua is also leaving after UNESCO gave a press freedom award to an opposition newspaper. The agency regrets the move but says it planned its budget for it, will keep working with American universities and civil society, and that 'the door remains open to the United States' return'.",
+  "title": "In New Year addresses Zelensky calls Ukraine a 'wounded lioness' that will win, Putin promises victory, and Macron admits failing to convince France on pensions",
+  "summary": "Zelensky said Ukraine was wounded but biting back, and indirectly criticized Washington by attacking those who wear the mask of a dove of peace while cutting off Starlink or withholding intelligence. An AFP analysis of Institute for the Study of War data shows Russia's advance almost stopped in 2026, with a net gain of less than 70 square kilometres after more than 4,800 the year before. Putin told his troops that together they would win. Macron, in his last New Year address before the April election, called voting an act of resistance as polls put the far right's Marine Le Pen in front, and admitted he had failed to persuade the French that they needed to work longer. German Chancellor Friedrich Merz defended his pension and health reforms as the only way to keep the welfare system affordable. Italian President Sergio Mattarella warned of a return to \"gunboat diplomacy\" and new forms of colonialism.",
   "sources": [
    {
     "source": "aljazeera.com",
-    "title": "Inside the US exit from UNESCO and the $757m left unpaid",
-    "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss"
-   },
-   {
-    "source": "welt.de",
-    "title": "'The door remains open for a return' – US withdrawal from UNESCO takes effect",
-    "url": "https://www.welt.de/politik/ausland/article6b35ce635a25007e0a3722e1/un-organisation-die-tuer-fuer-eine-rueckkehr-bleibt-offen-austritt-der-usa-aus-unesco-wird-wirksam.html"
-   }
-  ]
- },
- {
-  "title": "Cuba detains opposition figures after the US strikes; a UN committee demands urgent action to find Manuel Cuesta Morua, held incommunicado since Monday",
-  "summary": "Several Cuban dissidents were arrested or intimidated in the hours after the US bombing, rights groups say. Manuel Cuesta Morua, head of the Council for the Democratic Transition in Cuba, was taken from his Havana home on Monday after telling The Wall Street Journal that the bombing takes Cuba 'farther away' from democracy, and has not been heard from since. The UN Committee on Enforced Disappearances asked Cuba to search for and protect him, with a reply due by 13 January. Justicia 11J has counted seven detentions since the eve of the strikes, and Cubalex logged 73 incidents of repression in ten provinces. Le Monde notes that the attack has not softened the regime, whose centralised structure leaves little room for a transitional figure of the kind Washington found in Venezuela.",
-  "sources": [
-   {
-    "source": "aljazeera.com",
-    "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
-    "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss"
+    "title": "European leaders address war, economic challenges in New Year messages",
+    "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss"
    },
    {
     "source": "lemonde.fr/en",
-    "title": "Cuba's centralized power structure leaves little room for a transitional figure to emerge",
-    "url": "https://www.lemonde.fr/en/international/article/2026/12/30/cuba-s-centralized-power-structure-leaves-little-room-for-a-transitional-figure-to-emerge_6816493_4.html"
-   }
-  ]
- },
- {
-  "title": "Herzog condemns racism against Israel's Palestinian citizens, as Arab lawmakers complain to FIFA over Beitar Jerusalem fans chanting for villages to burn",
-  "summary": "Israeli President Isaac Herzog met about 30 Palestinian citizens of Israel on Wednesday and pledged zero tolerance for racism, after weeks of attacks on the community that followed Benjamin Netanyahu's election defeat. The new government of Gadi Eisenkot, which took office with the backing of an Arab party, accuses Netanyahu of incitement for claiming that Arab representatives support terrorism. The same day the Arab-led Joint List asked FIFA to open an investigation into Tuesday's match in Jerusalem, where Beitar supporters chanted 'we hate all Arabs', called for Palestinian villages to burn and sang that its leader Ahmad Tibi is dead. Far-right former minister Itamar Ben-Gvir attended the match, while the sports minister and the football association condemned the chants.",
-  "sources": [
-   {
-    "source": "aljazeera.com",
-    "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-    "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss"
-   },
-   {
-    "source": "theguardian.com",
-    "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
-    "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint"
-   }
-  ]
- },
- {
-  "title": "Schumer gives pro-Israel senator John Fetterman a Foreign Relations seat and leaves out Gaza war critic Abdul El-Sayed, angering progressives before Democrats take the Senate",
-  "summary": "Incoming Senate Majority Leader Chuck Schumer announced committee assignments on Tuesday, days before Democrats take control of the chamber on January 3. He put John Fetterman, one of Israel's strongest supporters in the party and an opponent of limits on Trump's use of force against Iran, on the Senate Foreign Relations Committee. Senator-elect Abdul El-Sayed of Michigan, a critic of US support for Israel who had asked for the panel, was left out. The committee will help shape decisions on arms sales to Israel. Progressives called the choice 'a sad, sick joke' and out of step with Democratic voters, while El-Sayed's office said he would push for an end to 'endless war' from any committee. Fetterman, Schumer and El-Sayed's spokespeople did not answer Al Jazeera's questions.",
-  "sources": [
-   {
-    "source": "aljazeera.com",
-    "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-    "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss"
-   },
-   {
-    "source": "theintercept.com",
-    "title": "“Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer",
-    "url": "https://theintercept.com/2026/12/30/fetterman-schumer-senate-foreign-relations-israel-iran-war/"
-   }
-  ]
- },
- {
-  "title": "US investigates a Chinese lawyer who worked in Beijing for the American firm WilmerHale, suspected of seducing US officials on behalf of Chinese intelligence",
-  "summary": "The US Justice Department is investigating Tingting Liu, a Chinese national who worked at the Beijing office of the law firm WilmerHale, on suspicion that she built sexual relationships with American officials for Chinese intelligence. The New York Times, which first reported the case, says she attended US embassy events and began an affair with at least one diplomat. It is unclear who else was targeted or whether she obtained secrets. WilmerHale fired her in 2024 after a warning from the authorities and closed its Beijing office. US officials tracked her in recent days to Thailand, where Singapore told her that her visa was cancelled; they believe she is now back in China. The Chinese embassy said it was not aware of the case.",
-  "sources": [
-   {
-    "source": "cnn.com",
-    "title": "DOJ investigating former attorney at US firm for possible Chinese intelligence ties",
-    "url": "https://www.cnn.com/2026/12/30/politics/justice-department-wilmerhale-chinese-intelligence-ties"
+    "title": "'Voting is an act of resistance,' says France's Macron in final New Year address",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/31/voting-is-an-act-of-resistance-says-france-s-macron-in-final-new-year-address_6816847_4.html"
    },
    {
     "source": "welt.de",
-    "title": "At least one affair – lawyer said to have charmed US diplomats for China",
-    "url": "https://www.welt.de/politik/ausland/article6b35d9d75a25007e0a37231f/medienberichte-mindestens-eine-affaere-anwaeltin-soll-fuer-china-us-diplomaten-umgarnt-haben.html"
+    "title": "'The lioness is wounded, but she bites back' – Zelensky calls for resistance against Russia",
+    "url": "https://www.welt.de/politik/ausland/article6b3731295a25007e0a373517/ukraine-krieg-die-loewin-ist-verwundet-aber-sie-beisst-zurueck-selenskyj-ruft-zu-widerstand-gegen-russland-auf.html"
    }
   ]
  },
  {
-  "title": "Trump Çin otomobillerini ABD'de en az 2042'ye kadar yasaklayan yasayı imzaladı, bakıra da yüzde 15 gümrük vergisi getirdi; Şanghay'da bakır fiyatı fırladı",
-  "summary": "ABD Başkanı Donald Trump, Çin yapımı otomobillerin ithalatını, üretimini ve satışını en az 2042'ye kadar yasaklayan yasayı çarşamba günü imzaladı; Ticaret Bakanlığı yasağı süresiz uzatabilecek. Çin kamyon ve otobüslerine yönelik yasak 2032'ye uzatıldı, yasa Kuzey Kore, İran ve Rusya araçlarını da kapsıyor. Destekleyenler Çin araçlarının sürücülerden veri toplayabileceğini ve fabrikaların kapanmasına yol açabileceğini savunuyor; eleştirenler düşük maliyetli elektrikli araçların pazar dışında kalacağını söylüyor. Çin'in Washington Büyükelçiliği düzenlemeyi \"korumacılık ve ekonomik zorlama\" olarak nitelemişti. Trump aynı gün rafine bakır ithalatına 1 Ocak'tan itibaren yüzde 15, bir yıl sonra yüzde 30 gümrük vergisi getiren kararı da imzaladı; Şanghay'da bakır yaklaşık yüzde 9 yükseldi.",
+  "title": "Britain permanently bans tobacco sales to anyone born after 2008, the first generational ban in Europe and the second in the world after the Maldives",
+  "summary": "Since 1 January it has been illegal in all four parts of the UK to sell cigarettes, rolling tobacco, herbal smoking products or cigarette papers to anyone born on or after 1 January 2009, in shops or online. Because the cut-off is a birth date, the legal buying age will keep rising and that generation will never be allowed to buy tobacco; smoking itself is not punished. Shops that break the rule and adults who buy for others face fines. About 5 million adults in Britain still smoke and about 75,000 people die from it every year. Health Secretary Yvette Cooper called it a historic milestone. The government also plans to ban advertising and sponsorship by tobacco and vaping brands in June.",
   "sources": [
    {
-    "source": "bbc.com",
-    "title": "Trump signs legislation to ban Chinese cars from US market",
-    "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    "source": "theguardian.com",
+    "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+    "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008"
+   },
+   {
+    "source": "lemonde.fr/en",
+    "title": "Law creating 'smoke-free generation' enters force in UK",
+    "url": "https://www.lemonde.fr/en/health/article/2027/01/01/law-creating-smoke-free-generation-enters-force-in-uk_6816851_14.html"
    },
    {
     "source": "sozcu.com.tr",
-    "title": "Artık hepsi yasak: Trump Çin'i kızdıracak imzayı attı",
-    "url": "https://www.sozcu.com.tr/tum-araclara-yasak-geldi-trump-cin-i-kizdiracak-imzayi-atti-p395071"
+    "title": "Avrupa ülkesinde tarihi yasak başladı",
+    "url": "https://www.sozcu.com.tr/avrupa-ulkesinde-tarihi-yasak-p395310"
    }
   ]
  },
  {
-  "title": "Fed tutanakları: Yetkililerin neredeyse tamamı 2027'de yeni faiz artışlarını gerekli görüyor, enflasyonda ilerleme durdu; iki üye 50 baz puanlık artışı bile değerlendirdi",
-  "summary": "Fed'in faizi oy birliğiyle yüzde 4-4,25 aralığına çıkardığı 8-9 Aralık toplantısının tutanaklarına göre katılımcıların neredeyse tamamı ek faiz artışlarının uygun olacağını düşünüyor. Çoğu, enflasyonu yüzde 2 hedefine indirmede ilerlemenin durduğu görüşünde; gıda ve enerji hariç kişisel tüketim enflasyonu kasımda yıllık yüzde 3,4'tü. Yetkililer fiyat baskısını giderek geçici petrol ve gümrük vergisi şoklarından çok ekonominin gücüne, özellikle büyük yapay zekâ yatırımlarına bağlıyor. İki katılımcı 50 baz puanlık artışı da değerlendirdi ama 25 baz puanda karar kıldı. Yatırımcılar 26-27 Ocak'ta yeni bir artış bekliyor; tutanakların ardından S&P 500 yüzde 1'e yakın ekside kaldı. Tutanaklarda siber güvenlik risklerine de birçok kez dikkat çekildi.",
+  "title": "Cuba frees opposition leader Manuel Cuesta Morúa after 57 hours in custody but puts him under indefinite house arrest; rights groups count 73 repression cases",
+  "summary": "Security forces detained the 64-year-old dissident on Monday, shortly after the US strikes on Havana and after he had told The Wall Street Journal that a precision bombing would not bring Cuba closer to democracy. He was held incommunicado at a police station, fined and released on Wednesday, the opposition council he chairs said. He is accused of incitement to commit a crime, based on the testimony of a police officer who said he had heard him encourage people to protest. A UN committee had demanded that Cuba reveal where he was. Of seven dissidents reportedly detained since Monday, two have been released, according to human rights groups.",
+  "sources": [
+   {
+    "source": "aljazeera.com",
+    "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+    "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss"
+   },
+   {
+    "source": "theguardian.com",
+    "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+    "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
+   }
+  ]
+ },
+ {
+  "title": "Russia and Ukraine accuse each other of breaking the New Year truce but complete a 1,400-prisoner exchange; a drone kills a child in Kharkiv",
+  "summary": "Ukraine said Russian drones struck Kharkiv twice during the 48-hour ceasefire, killing one child in a car and wounding the child's sibling and father. Russia's Defence Ministry counted 420 Ukrainian violations but said the intensity of fire had fallen along the whole front. On Thursday the two sides swapped 350 soldiers each, as they had the day before; more than 3,400 prisoners have returned home since the series of exchanges began in December, and another swap of 500 from each side is planned for about 7 January. The truce ends on the evening of 1 January and the next one is planned for 6 to 8 January. The Institute for the Study of War says Russia deliberately launches massive strikes just before and after the truces, and Ukraine is entering the year with widespread power cuts. The death toll from Wednesday's Ukrainian drone attack in Russia's Kursk region rose to 21.",
   "sources": [
    {
     "source": "theguardian.com",
-    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-    "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
+    "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+    "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
    },
    {
-    "source": "bloomberght.com",
-    "title": "Fed tutanakları: Neredeyse tüm üyelerden ilave faiz artışı sinyali",
-    "url": "https://www.bloomberght.com/fed-tutanaklari-3799276"
+    "source": "welt.de",
+    "title": "Russia accuses Ukraine of 420 violations of the ceasefire",
+    "url": "https://www.welt.de/politik/ausland/article6b363669b4dce2e65c89e129/krieg-russland-wirft-ukraine-420-verstoesse-gegen-waffenruhe-vor.html"
    }
   ]
  },
  {
-  "title": "Şirketlerin iştirak hissesi satış kazancındaki kurumlar vergisi istisnası sıfırlandı; devlet tahvili, Hazine bonosu ve kira sertifikalarında yüzde 0 stopaj 2027 sonuna uzatıldı",
-  "summary": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı'yla, şirketlerin en az iki tam yıl elinde tuttuğu iştirak hisseleri, kurucu ve intifa senetleri, rüçhan hakları ile ilgili girişim sermayesi fonu paylarının satışından doğan kazançlara uygulanan kurumlar vergisi istisnası yüzde 0'a indirildi; yani istisna fiilen kalktı. Aynı gün çıkan ikinci kararla devlet tahvili, Hazine bonosu ve Hazine'nin varlık kiralama şirketlerinin çıkardığı kira sertifikalarındaki yüzde 0 stopaj uygulamasının süresi 31 Aralık 2027'ye uzatıldı. Stopaj kararı 1 Ocak 2027'den itibaren alınan kâğıtların gelir ve kazançlarında geçerli olacak.",
+  "title": "MSB S-400'lerin hangi ülkeye verildiğini güvenlik gerekçesiyle açıklamıyor; F-35 için ABD'nin Kongre'ye tasdiki, 90 günlük bekleme ve yaptırımların kaldırılması gerekiyor",
+  "summary": "Milli Savunma Bakanlığı, 24 Aralık'ta sevkine başlanan S-400'lerin Türkiye'den gönderildiğini, devredildikleri ülkenin güvenlik hassasiyetleri nedeniyle şu aşamada açıklanmayacağını bildirdi. Bakanlığa göre yaptırımların kaldırılması ile F-35 tedarikinin önündeki hukuki engellerin aşılması artık eş zamanlı yürütülebilecek; F-35 programına ve üretimine geri dönüş öncelikli hedefler arasında. ABD yönetiminin, Türkiye'nin sistemlere artık sahip olmadığını ve Rusya'dan yenisini almayacağını Kongre'ye tasdik etmesi gerekiyor; F-35 kısıtlamasından ancak 90 günlük bekleme süresinin ardından feragat edilebiliyor. CAATSA yaptırımlarının kaldırılması ve uçakların satışı Kongre'de ayrıca ele alınacak. Demokratların çoğunlukta olduğu yeni Kongre 3 Ocak'ta göreve başlıyor. Yetkililere göre Türkiye'nin planı 40 F-35, 40 yeni F-16 ve 40 Eurofighter'dan oluşuyor.",
+  "sources": [
+   {
+    "source": "veryansintv.com/direct",
+    "title": "MSB’den S-400 yanıtı: Devredilen ülke açıklanmayacak",
+    "url": "https://www.veryansintv.com/msbden-s-400-yaniti-devredilen-ulke-aciklanmayacak"
+   },
+   {
+    "source": "bbc.com/turkce",
+    "title": "S-400'lerin Türkiye'den çıkışı sonrası takvim nasıl işleyecek, F-35 programına dönüş nasıl olacak?",
+    "url": "https://www.bbc.com/turkce/articles/cj755dqn1kvlo?at_medium=RSS&at_campaign=rss"
+   }
+  ]
+ },
+ {
+  "title": "AKP emekli maaşı teklifini 4 veya 5 Ocak'ta Meclis'e sunuyor: Ek zam prim gününe ve yaşa göre değişecek, kademeli emeklilik gündemde yok",
+  "summary": "AKP Grup Başkanı Abdullah Güler, kanun teklifinin metninin genel hatlarıyla hazır olduğunu, rakamların pazartesi günü açıklanacak enflasyon verisiyle netleşeceğini söyledi. Enflasyon farkına ek olarak prim gününü ve ödenen prim miktarını esas alan, 60-65 yaş üstündeki emeklileri de gözeten bir ek zam üzerinde çalışılıyor. Güler, kademeli emeklilikle ilgili bir çalışmanın gündemlerinde olmadığını belirtti ve EYT kapsamında 39-40 yaşlarında yaklaşık 550 bin emekli bulunduğunu söyledi. Oranların salı günkü Kabine toplantısında ya da çarşamba günkü AKP grup toplantısında açıklanması bekleniyor. Beş aylık verilere göre birikmiş zam SSK ve Bağ-Kur emeklileri için yüzde 9,49, memur emeklileri için yüzde 7,44. Düzenleme Aralık ayında bekleniyordu; Türkiye'de yaklaşık 17 milyon emekli ve hak sahibi var.",
   "sources": [
    {
     "source": "sozcu.com.tr",
-    "title": "Şirketlerin vergi istisnası sıfırlandı, stopaj süresi uzatıldı",
-    "url": "https://www.sozcu.com.tr/sirketlerin-vergi-istisnasi-sifirlandi-stopaj-suresi-uzatildi-p395055"
+    "title": "Emekli maaş düzenlemesi için tarih belli oldu: Kademeli emekliliğe kapı kapandı",
+    "url": "https://www.sozcu.com.tr/emekli-maas-duzenlemesi-icin-tarih-belli-oldu-kademeli-emeklilige-kapi-kapandi-p395308"
    },
    {
-    "source": "bloomberght.com",
-    "title": "Devlet tahvili ve kira sertifikalarında %0 stopaj 1 yıl uzatıldı",
-    "url": "https://www.bloomberght.com/devlet-tahvili-ve-kira-sertifikalarinda-0-stopaj-1-yil-uzatildi-3799287"
+    "source": "bbc.com/turkce",
+    "title": "AKP: Emekli maaşlarıyla ilgili düzenleme yeni yılda TBMM'ye sunulacak",
+    "url": "https://www.bbc.com/turkce/articles/c6rrrz8xvevxo?at_medium=RSS&at_campaign=rss"
    }
   ]
  },
  {
-  "title": "Fransa'da Ulusal Meclis ve seçim siteleri hacklendi, korsan 35 milyon satır veri çaldığını iddia etti; Başbakan Lecornu eşi görülmemiş bir saldırı dalgasından söz etti",
-  "summary": "Fransa Ulusal Meclisi ile seçim portalının ana sayfaları gece ele geçirildi, siteler geçici olarak kapatıldı. Saldırıyı üstlenen 0xRuby adlı korsan, 8 binden fazla eski ve mevcut milletvekiline ve 12 binden fazla eski adaya ait bilgilerin de bulunduğu 35 milyon satır veriyi ele geçirdiğini öne sürdü; yetkililer milletvekillerine ait kişisel verilerin çalındığına dair henüz bulgu olmadığını belirtti. Meclis Başkanı Yael Braun-Pivet saldırıyı doğruladı, Paris Savcılığı soruşturma başlattı. Başbakan Sebastien Lecornu, ülkenin \"eşi benzeri görülmemiş boyut ve yoğunlukta\" bir siber saldırı dalgasıyla karşı karşıya olduğunu, yapay zekânın saldırıları sanayileştirdiğini söyledi. Bazı dijital hizmetler tedbir olarak durduruluyor; ocaktan itibaren her bakanlığın uyması gereken siber güvenlik öncelikleri belirlenecek.",
+  "title": "Dolar 2026'nın en çok kazandıran yatırım aracı oldu: Yüzde 21,09 yükselirken borsa yüzde 4,45, gram altın yüzde 0,88 arttı, Cumhuriyet altını değer kaybetti",
+  "summary": "Dolar 2025'i 42,81 liradan tamamlamıştı, 2026'yı 51,84 liradan kapattı. Euro yüzde 9,24 artışla 50,23 liradan 54,87 liraya çıktı. BIST 100 endeksi yıl boyunca yalnızca 500,87 puan kazanarak 11.762,39 puanda kapandı. Kapalıçarşı'da gram altın 6.002 liradan 6.055 liraya yükseldi; Cumhuriyet altını yüzde 1,73 kayıpla 39.764 liraya indi.",
   "sources": [
    {
     "source": "sozcu.com.tr",
-    "title": "Meclis ve seçim siteleri hacklendi: Avrupa ülkesinin 35 milyon satır verisi çalındı",
-    "url": "https://www.sozcu.com.tr/meclis-ve-secim-siteleri-hacklendi-avrupa-ulkesinin-35-milyon-satir-verisi-calindi-p395036"
+    "title": "2026'nın en çok kazandıran yatırım aracı belli oldu",
+    "url": "https://www.sozcu.com.tr/2026-nin-en-cok-kazandiran-yatirim-araci-belli-oldu-p395292"
    },
    {
     "source": "bloomberght.com",
-    "title": "Fransa Başbakanı Lecornu: Siber saldırılar eşi benzeri görülmemiş boyutta",
-    "url": "https://www.bloomberght.com/fransa-basbakani-lecornu-siber-saldirilar-esi-benzeri-gorulmemis-boyutta-3799261"
+    "title": "2026'nın en çok kazandıran yatırım aracı dolar oldu",
+    "url": "https://www.bloomberght.com/2026-nin-en-cok-kazandiran-yatirim-araci-dolar-oldu-3799396"
    }
   ]
  },
  {
-  "title": "Snapchat'in sahibi Snap, gençleri bağımlı kıldığı iddiaları için ABD eyaletleriyle uzlaştı: 350 milyon dolar ödeyecek, 18 yaş altına günlük süre ve gece sınırı koyacak",
-  "summary": "Snap, platformunu genç kullanıcıları bağımlı kılacak şekilde tasarladığı iddialarını, ABD'de 40'a yakın başsavcıyla anlaşarak kapatıyor. Şirket sekiz yılda yaklaşık 350 milyon dolar ödeyecek; diğer eyaletler de katılırsa tutar 500 milyon dolara çıkacak. Anlaşmaya katılan eyaletlerdeki 18 yaş altı kullanıcılara günlük 90 dakika sınırı, gece kısıtlaması, yaş doğrulama ve daha güçlü ebeveyn denetimi gelecek; TikTok gibi rakipler benzer şartları kabul ederse sınır bir saate inecek. Uzlaşma mahkeme onayına bağlı ve 1 Şubat 2027'de yürürlüğe girecek. Meta da ağustosta benzer iddialar için eyaletlerle 18 milyar dolara varan bir uzlaşmaya gitmişti.",
+  "title": "Trump yıl bitmeden 168 yasayı imzaladı, üç tasarıyı veto etti: Doğu Akdeniz'de enerji ve savunma işbirliği ile Tayvan'a hızlı silah satışı da listede",
+  "summary": "Beyaz Saray'ın açıklamasına göre yasalardan biri, ABD Dışişleri Bakanı'nın Doğu Akdeniz ülkeleriyle enerji güvenliği ve savunma alanlarındaki işbirliğini geliştirmesini hedefleyen Doğu Akdeniz Geçit Yasası. Bir diğeri, Kongre'nin inceleme sürelerini kısaltarak Tayvan'a belirli savunma malzemelerinin satışını ve transferini hızlandırıyor. Trump önüne gelen üç tasarıyı ise reddetti.",
   "sources": [
    {
-    "source": "bbc.com",
-    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-    "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+    "source": "sozcu.com.tr",
+    "title": "Trump'tan dikkat çeken Doğu Akdeniz hamlesi",
+    "url": "https://www.sozcu.com.tr/trump-tan-dikkat-ceken-dogu-akdeniz-hamlesi-p395299"
    },
    {
     "source": "bloomberght.com",
-    "title": "Snap'ten gençlerin güvenliği için 350 milyon dolarlık uzlaşma",
-    "url": "https://www.bloomberght.com/snap-ten-genclerin-guvenligi-icin-350-milyon-dolarlik-uzlasma-3799263"
+    "title": "Trump yeni yıla girmeden bir dizi yasayı onayladı",
+    "url": "https://www.bloomberght.com/trump-yeni-yila-girmeden-bir-dizi-yasayi-onayladi-3799363"
    }
   ]
  },
  {
-  "title": "2027 should be the year the war in Ukraine ends. But it is very far from a done deal",
-  "summary": "CNN's analysis says time is running out for all three sides in the Ukraine war. Trump faces a Democrat-controlled Congress from 3 January that is expected to press for more military aid to Kyiv and tougher sanctions on Moscow, while Russia refuses to move on territory and let Washington's year-end deadline for new talks pass. Russia's war economy is under strain, with the key interest rate at 14%, inflation estimated at 7.8% in mid-December, defence spending at about 8% of GDP and the state's cash reserve roughly halved since the war began, but the Kremlin can still pay for the war; Western intelligence puts Russian casualties at 1.6 million, including more than 600,000 dead, figures Moscow disputes.",
+  "title": "Erdoğan ve Bahçeli yeni yıl mesajlarında 'Terörsüz Türkiye' sürecinde kararlılık bildirdi; Erdoğan 467 oyla geçen yasayı tarihi fırsat saydı, ekonominin sınavı geçtiğini savundu",
+  "summary": "Erdoğan, süreci bir devlet projesi olarak yürüttüklerini, 18 Ağustos'ta yürürlüğe giren yasanın Meclis'te 467 kabul oyu aldığını söyledi ve başta Devlet Bahçeli ile MHP olmak üzere destek veren milletvekillerine teşekkür etti. Bahçeli de bu fırsatın heder edilmesine, şahsi ve siyasi hesapların kurbanı olmasına göz yummayacaklarını belirtti. Erdoğan, ekonominin yılın ilk üç çeyreğinde yüzde 2,6 büyüyerek yıllık 1,8 trilyon dolara ulaştığını, ihracatın kasım itibarıyla 288 milyar dolara, turizm gelirinin 66,4 milyar dolara çıktığını açıkladı. 2027'de küresel enerji fiyatlarının düşmesini beklediklerini söyledi. Türkiye'nin çatışmaların içine çekilmesine izin vermediklerini savundu ve cephe siyasetinin terk edilmesini istedi.",
+  "sources": [
+   {
+    "source": "veryansintv.com/direct",
+    "title": "Bahçeli’den yılın son gününde açılım mesajı: Göz yummayacağız",
+    "url": "https://www.veryansintv.com/bahceliden-yilin-son-gununde-acilim-mesaji-goz-yummayacagiz"
+   },
+   {
+    "source": "veryansintv.com/direct",
+    "title": "Erdoğan yılı açılım mesajıyla kapattı: Bahçeli’ye teşekkür etti",
+    "url": "https://www.veryansintv.com/erdogan-yili-acilim-mesajiyla-kapatti-bahceliye-tesekkur-etti"
+   }
+  ]
+ },
+ {
+  "title": "Inside Netanyahu’s plan to bring down the Israeli government that just ousted him",
+  "summary": "Netanyahu, who lost power less than a month ago, is leading street protests against Prime Minister Gadi Eisenkot's government and has pledged that they will continue until it falls. Eisenkot's coalition holds only 52 of 120 seats and depends on outside support from two Arab parties, which Netanyahu portrays as supporters of terror. Sources close to him say his plan is to stop the budget from passing, which would trigger new elections; Eisenkot wants to pass a two-year budget by April. Police data show 149 officers and 193 civilians were injured in three weeks of protests, and ministers call the unrest \"the Netanyahu intifada\". Netanyahu condemns the violence but accuses the police of excessive force. He is also refusing to leave the official residence, so the new prime minister is living in a hotel.",
   "sources": [
    {
     "source": "cnn.com",
-    "title": "2027 should be the year the war in Ukraine ends. But it is very far from a done deal",
-    "url": "https://www.cnn.com/2026/12/31/europe/ukraine-russia-2027-peace-prospects-analysis"
+    "title": "Inside Netanyahu’s plan to bring down the Israeli government that just ousted him",
+    "url": "https://www.cnn.com/2027/01/01/middleeast/netanyahu-protests-eisenkot-israel-government"
    }
   ]
  },
  {
-  "title": "AI advances could weaken internet encryption, US agencies warn",
-  "summary": "US agencies including the National Security Agency and the White House cyber office warned on Wednesday that advances in artificial intelligence could weaken the encryption that protects internet users, naming for the first time four categories of algorithms at risk. One of them, elliptic curve cryptography, protects connections to websites and encrypted messages, and the agencies said it 'should be quickly transitioned' to stronger methods. Officials said there is no immediate or widespread risk, but that AI labs such as Anthropic and OpenAI had shown them mathematical ways to speed up the discovery of private keys, which makes the move to 'post-quantum' encryption more urgent.",
+  "title": "On New Year’s Eve, Chief Justice John Roberts praises a president who held his tongue",
+  "summary": "In his year-end report, the chief justice reminded Trump and Congress, without naming the president, that disagreement with Supreme Court rulings does not justify threats. He held up Harry Truman, who was furious when the court blocked his seizure of steel mills in 1952 but complied and never sent the angry letter he had drafted. The message follows a year in which the court limited Trump's tariff powers, blocked his attempt to end automatic birthright citizenship and hampered his changes to mail-in voting; Trump attacked three conservative justices he had nominated himself. Roberts said Congress had increased funding for the security of judges, who face repeated threats. A poll this month showed the country split almost evenly over the court's performance.",
   "sources": [
    {
     "source": "cnn.com",
-    "title": "AI advances could weaken internet encryption, US agencies warn",
-    "url": "https://www.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography"
+    "title": "On New Year’s Eve, Chief Justice John Roberts praises a president who held his tongue",
+    "url": "https://www.cnn.com/2026/12/31/politics/chief-justice-john-roberts-year-end-report"
    }
   ]
  },
  {
-  "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
-  "summary": "A CIA assessment from the last two months found that Cuba's homemade drones could not reach the continental United States, three sources told CNN, which calls into question Trump's claim that they were 'a direct threat to our homeland'. The drones were meant to defend the island against a US incursion, not for a first strike, and some Cuban officials feared the programme would give Washington an excuse to attack. The sources said some of those officials gave the US the drone photos the White House has published, and that China and Russia have grown reluctant to send drone technology to the island for fear of upsetting relations with Washington.",
+  "title": "The ‘fragile Jenga tower’ keeping oil prices below $100 a barrel",
+  "summary": "Brent is entering 2027 below $90 a barrel, even though the Iran war has shattered confidence in the Strait of Hormuz, which carried about a fifth of the world's oil before the war. Exports from the Gulf had almost returned to pre-war levels by the end of September but have fallen again as Iran attacks more tankers. Oil still gets out through pipelines and covert shipping under US military protection, a system one expert compares to a fragile Jenga tower. The International Energy Agency expects supply to exceed demand by 2.5 million barrels a day in 2027, a third less than it previously forecast. Global stocks are low after this year's record drawdowns, so analysts see a serious risk of higher prices if the conflict escalates. Ukrainian strikes have also cut Russian refining to post-Soviet lows.",
   "sources": [
    {
     "source": "cnn.com",
-    "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
-    "url": "https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump"
+    "title": "The ‘fragile Jenga tower’ keeping oil prices below $100 a barrel",
+    "url": "https://www.cnn.com/2026/12/31/business/2027-oil-prices-iran-war"
    }
   ]
  },
  {
-  "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
-  "summary": "US intelligence agencies assess that Cuba's leadership remains deeply entrenched and shows no sign of collapse despite more than a year of American pressure, five sources told CNN. They say this week's strikes, and even a longer bombing campaign or the capture of top leaders, would be unlikely to bring the change Trump wants, because the regime has a deep bench of loyal administrators and officers, unlike Venezuela. Marco Rubio told lawmakers this week that there is no alternative power structure on the island but that there are elements of the regime Washington can deal with, while some US officials doubt the intelligence and say 'the regime is moving'.",
-  "sources": [
-   {
-    "source": "cnn.com",
-    "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
-    "url": "https://www.cnn.com/2026/12/30/politics/us-intel-cuban-govt-remains-deeply-entrenched"
-   }
-  ]
- },
- {
-  "title": "Israel’s new PM is living in a hotel because Netanyahu won’t leave the apartment serving as the premier’s residence: sources",
-  "summary": "Three weeks after taking office, Israeli Prime Minister Gadi Eisenkot is living in a hotel because Benjamin Netanyahu has not left the state-provided apartment in Jerusalem that serves as the premier's residence, two Israeli sources told CNN. The two sides had agreed that he would leave by 10 January, but Netanyahu now wants to stay until security work at his private home is finished. His adviser denies that he is refusing to go and says he will pay the rent himself, and his Likud party accuses the new government of inventing a scandal; a similar standoff took place when Netanyahu lost power in 2021.",
-  "sources": [
-   {
-    "source": "cnn.com",
-    "title": "Israel’s new PM is living in a hotel because Netanyahu won’t leave the apartment serving as the premier’s residence: sources",
-    "url": "https://www.cnn.com/2026/12/30/middleeast/netanyahu-israel-prime-minister-residence-intl"
-   }
-  ]
- },
- {
-  "title": "‘It’s been a whirlwind’: Thousands of Americans feared stranded in Cuba after US strikes",
-  "summary": "Between 5,000 and 12,000 Americans may be stranded in Cuba after Monday's strikes, according to an estimate by the rescue organisation Project Dynamo; the State Department says it cannot track the number. The US aviation authority banned American airlines from Cuban airspace after the attack and extended the restriction to eastern Cuba on Tuesday, while international carriers also suspended flights, though some regional flights resumed late on Tuesday. American diplomats whom Havana ordered to leave after cutting ties were also stuck, and the embassy told US citizens to shelter in place and keep a low profile.",
-  "sources": [
-   {
-    "source": "cnn.com",
-    "title": "‘It’s been a whirlwind’: Thousands of Americans feared stranded in Cuba after US strikes",
-    "url": "https://www.cnn.com/2026/12/30/americas/americans-stranded-in-cuba-latam-hk-intl"
-   }
-  ]
- },
- {
-  "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-  "summary": "Two Catholic bishops say 34 men were found beheaded after gunmen attacked churches in a remote village in Mozambique's northern Niassa province during prayers on 20 December. The attackers shot two people dead in front of the congregation, took around 50 men and released the women, Archbishop-elect António Juliasse said; the fate of the others is unknown and more than 1,800 people have fled. The region has suffered an insurgency linked to the Islamic State group since 2017, which has spread from Cabo Delgado to neighbouring provinces, and the UN secretary general, the United States and South Africa condemned the attack.",
+  "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+  "summary": "Fishermen in the port of Havana, a few hundred metres from the site hit by the US, told the BBC that the strike changed nothing and that the system itself would have to go. One of them said he supported neither the Americans nor the Cuban government and wanted to emigrate; about a fifth of the population has left in recent years. People describe 2026 as an exhausting year of oil embargo and poverty, and many fear more bloodshed. A self-employed woman said the country needed a change of government, but without deaths, wars or conflicts. Few seem moved by President Díaz-Canel's calls for revolutionary resolve.",
   "sources": [
    {
     "source": "bbc.com",
-    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-    "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+    "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
    }
   ]
  },
  {
-  "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
-  "summary": "The mandate of the UN peacekeeping force in Lebanon, UNIFIL, expires on Thursday after 48 years, while Israeli forces again occupy parts of the south following an invasion in March. The force's roughly 7,500 members will carry out limited tasks during a year-long withdrawal, such as clearing mines and reporting to the Security Council, which must decide by 31 March on future support for Lebanon; no agreement exists on what will replace the mission. António Guterres, whose own ten-year term also ends on Thursday, said the force had 'saved countless lives' and called for an Israeli withdrawal and the disarmament of all armed groups, while the US and Israel had pushed for the mission to end, accusing it of failing to restrain Hezbollah.",
+  "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+  "summary": "In a letter marking the 68th anniversary of the Cuban revolution, the North Korean leader told President Miguel Díaz-Canel that he hoped Cuba would firmly protect its sovereignty against threats from hostile forces. On Tuesday Kim had called the US strikes an aggressive and barbaric violation of sovereignty and argued that they show how vulnerable countries without military strength are. He nevertheless said he still had \"good feelings\" towards Trump and was ready to improve relations if Washington accepted North Korea as a nuclear-armed state. State media also reported that he visited a munitions factory and claimed a new air defence system had shot down several ballistic missiles in a test on 16 December.",
   "sources": [
    {
     "source": "aljazeera.com",
-    "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
-    "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss"
+    "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+    "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss"
    }
   ]
  },
  {
-  "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
-  "summary": "Brazilian Supreme Court justice Alexandre de Moraes rejected Jair Bolsonaro's request to reduce his 27-year sentence for plotting a coup after his 2022 election defeat. A new law, enacted over most of President Lula's veto, lets courts combine penalties for related crimes and has already cut sentences for about a third of the 1,500 people convicted over the January 2023 riot in Brasília, but de Moraes ruled that Bolsonaro does not qualify, in part because he led the attempt. The former president, 71, is serving his sentence under house arrest for health reasons, and his lawyers had asked for it to be cut to 22 years.",
+  "title": "Nigeria recalls UN ambassador over Cuba remarks",
+  "summary": "President Bola Tinubu ordered Jimoh Ibrahim back to Abuja after Nigerian media quoted him as saying the country would not support military actions that redefine the internal affairs of another state. The government said the remarks were not authorised and do not represent its position. Nigeria had reacted to the US strikes by expressing deep concern and calling for restraint, without condemning them. Its relations with Washington have warmed since late 2025, and the US supplies it with intelligence and satellite support against armed groups ahead of the presidential election on 16 January.",
   "sources": [
    {
     "source": "aljazeera.com",
-    "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
-    "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss"
+    "title": "Nigeria recalls UN ambassador over Cuba remarks",
+    "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss"
    }
   ]
  },
  {
-  "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-  "summary": "Three Colombian soldiers were killed in separate drone attacks in Amalfi and Ocaña that the government blames on the left-wing National Liberation Army (ELN). President Abelardo de la Espriella, who launched a crackdown on armed groups after taking office in August, vowed to hunt down those responsible. He backs Washington's actions against Cuba, accuses Havana of protecting ELN commanders and has asked for their extradition; Cuba denies hosting them, and Colombia cut ties with Cuba and Nicaragua in December over the dispute.",
+  "title": "Betting on the Cuba strike: What we know",
+  "summary": "Sixty-one Polymarket accounts created in the week of the attack bet $17,000 that the US would strike Cuba by 31 December and together earned $143,000 within minutes, according to the research firm Betting Intelligence. One account was opened about 90 minutes before the strike and made a single bet when the odds were around 11%; another bet $5,000 and netted $51,670. The firm says the pattern is consistent with trading on national security secrets but stresses that this is not proven. On the day of the attack Trump signed the Death Bets Act, which bans betting in the US on wars, military operations, assassinations and deaths. The law does not cover Polymarket's international site, where these bets were placed.",
   "sources": [
    {
     "source": "aljazeera.com",
-    "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-    "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss"
+    "title": "Betting on the Cuba strike: What we know",
+    "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss"
    }
   ]
  },
  {
-  "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-  "summary": "An Israeli drone fired three missiles at a Syrian-registered passenger bus in Tripoli, Lebanon's second-largest city, in the first Israeli attack on the north of the country since the US-brokered ceasefire of last June. The missiles did not hit the bus directly and nobody was injured. Israel said it had struck a weapons shipment on its way from Syria to Hezbollah, but the Lebanese army found no weapons or ammunition on board and detained two Syrians who had fled the vehicle, and Hezbollah called the claim 'false and baseless'; the strike came days after Israel killed the group's top military commander south of Beirut.",
+  "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+  "summary": "In his New Year address the Chinese president asked more people in Taiwan to support peaceful development of cross-strait ties and reunification, a softer tone than a year earlier, when he called reunification unstoppable. Days before, Trump had written that almost all chips are made in \"China (Taiwan!)\", which raised concern in Taipei about Washington's position. Taiwan's President William Lai answered that Taiwan is Taiwan, offered dialogue on the basis of equality and pointed to a new US law that speeds up arms sales. In a November survey commissioned by Taiwan's government, 83.2% of respondents opposed Beijing's \"one country, two systems\" model. Xi also praised November's three-way meeting with Trump and Putin in Shenzhen and said the Communist Party would hold its congress in 2027, where he is expected to secure a fourth term as leader.",
   "sources": [
    {
     "source": "aljazeera.com",
-    "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-    "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
+    "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+    "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss"
    }
   ]
  },
  {
-  "title": "Chinese engines are powering new wave of Russian drones, experts say",
-  "summary": "Most engines in Russia's new jet-powered attack drones come from China, according to experts cited by the Guardian. The drones reach up to 600 km/h, which makes them very hard to shoot down, and one Ukrainian analyst said they have probably had the biggest technological impact on the war this year because Ukraine has no effective way to counter them. Engines traced to the Chinese companies Telefly and Swiwin have been found in Russian weapons; Beijing says it is neutral, supplies no lethal arms to Russia and controls exports of drone technology, and Swiwin says its products are only for recreational and civil use.",
+  "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+  "summary": "The government in Kinshasa and a rebel alliance that includes the Rwanda-backed M23 agreed in Qatar to stop fighting in eastern Congo for a month so that aid can reach civilians. The pause could help contain the country's fastest-growing Ebola outbreak on record, with 14,001 confirmed cases and 7,066 deaths since May, but it does not cover Ituri, the worst-hit province. The Red Cross says 82% of hospitals in North and South Kivu lack medical supplies. More than 665,000 people have fled fighting in South Kivu since November, according to the UN. The alliance is led by former president Joseph Kabila, who was sentenced to death in absentia last year; earlier efforts to stop the fighting have brought no lasting peace.",
+  "sources": [
+   {
+    "source": "aljazeera.com",
+    "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+    "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss"
+   }
+  ]
+ },
+ {
+  "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+  "summary": "Eighteen of the soldiers died when fighters with armed quadcopters attacked a security post near the Afghan border in Balochistan; five were killed in South Waziristan. The separatist Baloch Liberation Army said it had attacked two military positions, while the fighters in the north-west belonged to the Pakistan Taliban, according to the army. President Asif Ali Zardari said those behind the border attack had foreign sponsorship. This has been Pakistan's deadliest year in more than a decade, with 724 civilians and 759 security personnel killed. Islamabad accuses Kabul of sheltering the fighters and India of backing armed groups; both deny it.",
+  "sources": [
+   {
+    "source": "aljazeera.com",
+    "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+    "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss"
+   }
+  ]
+ },
+ {
+  "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+  "summary": "Two soldiers were killed in the north by explosives dropped from drones, a day after three others died in attacks blamed on the ELN rebel group. President Abelardo de la Espriella blamed a splinter group of the former FARC and ordered an intensified offensive. Half of the 46 soldiers killed between 7 August and 23 December died in drone attacks, and there have been more than 400 such attacks in Colombia in 2026. De la Espriella, who ended his predecessor's peace efforts, supported the US strikes on Cuba and has ordered an investigation into whether Havana helped supply the rebels' drones.",
+  "sources": [
+   {
+    "source": "aljazeera.com",
+    "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+    "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss"
+   }
+  ]
+ },
+ {
+  "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+  "summary": "In his first New Year message as prime minister, Andy Burnham said his government had done the talking and would now act on the cost of living. He pointed to a £100 payment towards the energy bills of 20 million households but did not mention that the energy price cap rose 26% on 1 January, which takes a typical yearly bill from £1,723 to £2,166. He also promised to almost halve the cost of some long-distance train tickets from October, brought back the £2 bus fare cap in England and repeated his pledge to take failing water companies into public or not-for-profit ownership. Reform UK leader Nigel Farage said the chances of a general election in May had diminished but called that month's local elections a building block towards power.",
   "sources": [
    {
     "source": "theguardian.com",
-    "title": "Chinese engines are powering new wave of Russian drones, experts say",
-    "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine"
+    "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+    "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message"
    }
   ]
  },
  {
-  "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-  "summary": "Tens of thousands of Mahamid Arabs have left Niger before a 31 December deadline set by the ruling junta, which accuses some of them of supporting jihadists around Lake Chad. About 27,000 have crossed into north-eastern Nigeria on foot and by camel and another 10,000 have gone to Chad, officials say, while Nigeria has closed some crossings and set up a taskforce. The community denies the accusation, and rights groups say the expulsion punishes everyone for the actions of a few and could leave thousands stateless; the Mahamid, nomadic herders originally from Chad and Sudan, came to Niger in the 1970s and some hold citizenship.",
+  "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+  "summary": "More than 50 farmers in Maharashtra wrote to the state's chief minister asking for permission for euthanasia, saying their soya, cotton and black gram crops had dried up while banks keep demanding loan repayments. India is going through its worst drought in more than a decade, with 12.6% less rain than average in 2026 and 19% less in Maharashtra. The record El Niño behind it is expected to peak in about January and has pushed global temperatures more than 2C above pre-industrial levels. It is cutting harvests from the Philippines to the UK, and the UN food agency says the worst effects on food supply are still to come.",
   "sources": [
    {
     "source": "theguardian.com",
-    "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-    "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+    "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+    "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops"
    }
   ]
  },
  {
-  "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
-  "summary": "A federal judge refused to block a California law that bars social media platforms from offering children addictive features such as personalised recommendations and autoplay, and requires children's accounts with those features to be deleted. Google, Meta and TikTok had argued that the law violates free speech and other federal protections, but Judge Edward Davila said they were unlikely to win, so the rules take effect on 1 January. Google said it will appeal; many US states now regulate children's access to social media, and Australia bans it for under-16s.",
+  "title": "China accused of crackdown on unofficial Christian groups in 2026",
+  "summary": "Reports by rights groups reviewed by the Guardian point to at least 30 raids in 2026 in which about 160 members of unregistered churches were initially detained; more than a dozen have been formally arrested. The groups say the real number is higher because many cases are never reported. Early Rain church in Sichuan was targeted repeatedly, the last time three days before Christmas. On 8 December a pastor in Zhejiang was sentenced to six and a half years for distributing audio Bibles, and other leaders face fraud charges over church offerings. Human Rights Watch says more than a dozen cities now reward people for reporting religious activities the government calls illegal. Beijing says it manages religious affairs in accordance with the law.",
   "sources": [
    {
     "source": "theguardian.com",
-    "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
-    "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok"
+    "title": "China accused of crackdown on unofficial Christian groups in 2026",
+    "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests"
    }
   ]
  },
  {
-  "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
-  "summary": "From Friday almost 6 million more workers in Great Britain will be able to challenge an unfair dismissal, because the qualifying period falls from two years to six months under Labour's Employment Rights Act. The cap on compensation, set at £123,543 or 52 weeks' pay, will also go, and about one worker in five benefits, including 48% of those aged 16 to 24. Labour had promised the right from the first day but moved to six months after business opposition; employers say the change will raise costs and discourage hiring, while the TUC says it brings the country closer to the rest of the developed world.",
+  "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+  "summary": "Prime Minister Kyriakos Mitsotakis's cabinet banned ministers from giving evidence in the trial over the Predator spyware, citing national security; ministers were due to testify from 15 January. The court is hearing the appeal of Tal Dilian, the former Israeli intelligence officer who founded the spyware firm Intellexa, and three others sentenced to eight years in prison. Traces of the spyware were found on the phones of politicians, ministers, military officials and business leaders. This month Dilian's lawyers presented documents that they say prove Greece's intelligence service had bought and used Predator since 2019, which the government denies. The opposition party Pasok, whose leader was among the targets, called the ban a \"coup-like departure from constitutional order\". Parliamentary elections are due in the first half of the year.",
   "sources": [
    {
     "source": "theguardian.com",
-    "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
-    "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
+    "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+    "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance"
    }
   ]
  },
  {
-  "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
-  "summary": "Yemen's Houthis said on Wednesday that they had attacked four targets in Saudi Arabia: two ports, Abha airport and a power station in Riyadh. Saudi Arabia did not immediately confirm this, but a British maritime agency reported that a tanker was hit by a projectile at the Aramco refinery in Jazan, which can process 400,000 barrels a day, and an explosion was heard in Riyadh on Thursday morning after the Houthis threatened a 54-storey tower. Fighting between the two sides resumed in July after four years of relative calm, as a spillover of the Iran war, and the attacks threaten the investment plans at the centre of Crown Prince Mohammed bin Salman's economic programme.",
+  "title": "Gaza's deadly 'ceasefire' drags on despite new Israeli leader Gadi Eisenkot",
+  "summary": "Since the day after Netanyahu left office, Israeli fire has killed around 100 Palestinians in Gaza, including 15 children, and injured 320, and operations have intensified under the new prime minister, Gadi Eisenkot. A nurse shot by the Israeli army in the north on 28 December became the 75,000th Palestinian killed in the war. Gaza's health ministry says 1,850 people have died in Israeli violations since the ceasefire began in October 2025, a fifth of them children.",
   "sources": [
    {
-    "source": "theguardian.com",
-    "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
-    "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
+    "source": "lemonde.fr/en",
+    "title": "Gaza's deadly 'ceasefire' drags on despite new Israeli leader Gadi Eisenkot",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/31/gaza-s-deadly-ceasefire-drags-on-despite-new-israeli-leader-gadi-eisenkot_6816842_4.html"
    }
   ]
  },
  {
-  "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-  "summary": "Global temperatures are again more than 2C above preindustrial levels as a record-breaking El Niño shows no sign of fading. Floods and mudslides linked to it have killed at least 108 people in Ecuador since August, and recently 73 in Peru and 19 in Bolivia, while drought has forced Pacific island states to ship in drinking water and hurt rice and corn harvests in the Philippines, which adds to inflation pressure on world markets. The World Meteorological Organization expects the key Pacific region to stay 3.7C above average until January, and many meteorologists predict that 2027 will be the hottest year on record.",
-  "sources": [
-   {
-    "source": "theguardian.com",
-    "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-    "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific"
-   }
-  ]
- },
- {
-  "title": "Russia names the first two countries it would attack in a war with NATO",
-  "summary": "Russia's foreign intelligence service SVR named Poland and Romania as the first territory it would strike if NATO attacked Russia, because Germany plans to place early-warning radars there. The Financial Times reported on 11 December that Berlin is negotiating with both countries over four to ten radars to make Europe less dependent on the US for missile warnings; the SVR accused Germany of using its allies as a 'human shield'. Poland's foreign ministry called the threat 'unacceptable' and part of Russia's information war, and it is still open whether the radars will be built.",
+  "title": "Israel gives Trump's Board of Peace a deadline to disarm Hamas – and then claims a 'free hand'",
+  "summary": "Israel's new defence minister, Avigdor Liberman, gave Trump's \"Board of Peace\" until mid-April to disarm Hamas in Gaza. He said he had no problem if the board did it itself, but that from 15 April Israel would have a \"free hand\" and the right to act in any way it considers necessary. That does not mean Israel would then invade and occupy the territory, he added. The ceasefire that began in October 2025 provides for the disarmament of Hamas, an Israeli withdrawal and reconstruction; Prime Minister Gadi Eisenkot has repeatedly said he wants to carry out the plan.",
   "sources": [
    {
     "source": "welt.de",
-    "title": "Russia names the first two countries it would attack in a war with NATO",
-    "url": "https://www.welt.de/politik/ausland/article6b34b06ba11b8fcd3184e81a/russland-nennt-die-ersten-beiden-laender-die-es-nach-einem-nato-angriff-attackieren-wuerde.html"
+    "title": "Israel gives Trump's Board of Peace a deadline to disarm Hamas – and then claims a 'free hand'",
+    "url": "https://www.welt.de/politik/ausland/article6b36c5cf5a25007e0a373114/gaza-streifen-israel-setzt-trumps-friedensrat-frist-um-hamas-zu-entwaffnen-und-beansprucht-danach-freie-hand.html"
    }
   ]
  },
  {
-  "title": "Yeni yılda zorunlu hale geliyor: Yaptırmayan trafiğe çıkamayacak",
-  "summary": "50 cc ve altındaki benzinli motorlu bisikletler ile azami sürekli gücü 4 kilovatı aşmayan elektrikli modellerde trafik sigortası 1 Ocak 2027'den itibaren zorunlu olacak. Primler, motosikletlerin azami sigorta primi üzerinden yüzde 40 indirimle hesaplanacak, tamamen elektrikli olanlara ek yüzde 20 indirim yapılacak. Poliçe için aracın tescilli olması gerekiyor; geçerli sigortası olmayan motorlar muayeneye de giremeyecek.",
+  "title": "Iran reports 13 ships that hit sea mines – seven said to be on fire",
+  "summary": "Iran's army said 13 ships had struck sea mines over two nights in an area near the Strait of Hormuz that it has declared off-limits, and that seven of them had caught fire since Wednesday evening. It said they had passed through without coordinating with the Iranian military. Experts assume Iran is actually attacking ships with drones and missiles, while the US says the strait is again largely free of mines. Iran announced the restricted zone in September; it stretches from the Arabian Sea through the Gulf of Oman to the Persian Gulf.",
+  "sources": [
+   {
+    "source": "welt.de",
+    "title": "Iran reports 13 ships that hit sea mines – seven said to be on fire",
+    "url": "https://www.welt.de/politik/ausland/article6b362fcfe383b776c4d3b8de/strasse-von-hormus-iran-meldet-13-schiffe-die-auf-seeminen-gelaufen-sind-sieben-sollen-in-flammen-stehen.html"
+   }
+  ]
+ },
+ {
+  "title": "Gazze için Türkiye tek yürek! Vatandaşlar Galata Köprüsü'ne akın ediyor",
+  "summary": "TÜGVA öncülüğünde Milli İrade Platformu'nun düzenlediği Gazze yürüyüşü için binlerce kişi yılın ilk sabahında Ayasofya, Sultanahmet, Fatih, Süleymaniye ve Eminönü'ndeki camilerde sabah namazında buluştu. Katılımcılar namazın ardından Türk ve Filistin bayraklarıyla Galata Köprüsü'ne yöneldi. Adalet Bakanı Akın Gürlek ile Gençlik ve Spor Bakanı Osman Aşkın Bak da yürüyüşe katıldı. Eylem \"Herkes sussa biz susmayız, Filistin için Galata'dayız!\" sloganıyla yapıldı.",
   "sources": [
    {
     "source": "sozcu.com.tr",
-    "title": "Yeni yılda zorunlu hale geliyor: Yaptırmayan trafiğe çıkamayacak",
-    "url": "https://www.sozcu.com.tr/yeni-yilda-zorunlu-hale-geliyor-yaptirmayan-trafige-cikamayacak-p395087"
+    "title": "Gazze için Türkiye tek yürek! Vatandaşlar Galata Köprüsü'ne akın ediyor",
+    "url": "https://www.sozcu.com.tr/gazze-icin-turkiye-tek-yurek-vatandaslar-galata-koprusu-ne-akin-ediyor-p395331"
    }
   ]
  },
  {
-  "title": "Son Dakika: Erzurum-Artvin kara yolunda otobüs şarampole devrildi! 23 ölü 26 yaralı",
-  "summary": "Diyarbakır'dan Gürcistan'a giden yedi otobüslük tur konvoyundaki bir otobüs, Erzurum'un Tortum ilçesinde gece 02.30 sıralarında yoğun buzlanma nedeniyle kontrolden çıkarak yaklaşık 50 metrelik uçuruma yuvarlandı; 23 kişi öldü. İçişleri Bakanı Mustafa Çiftçi 25 kişinin yaralandığını açıkladı, Erzurum Valisi Aydın Baruş üç yaralının durumunun kritik olduğunu, üç kişinin de ameliyata alındığını söyledi. Baruş, kesin nedenin yol incelemesi ve yolcu ifadelerinden sonra ortaya çıkacağını belirtti; konvoydaki üç otobüs, kazada yakınları bulunan yolcular nedeniyle geri döndü.",
+  "title": "Otoyol ve köprü geçiş ücretlerine yeni yıl düzenlemesi",
+  "summary": "1 Ocak'tan itibaren 15 Temmuz Şehitler ve Fatih Sultan Mehmet köprülerinde otomobil geçişi 75 lira, Yavuz Sultan Selim Köprüsü'nde 125 lira oldu. Osmangazi ve 1915 Çanakkale köprülerinde ücretler yüzde 10 artırıldı; iki köprüde de otomobiller 1.290 lira ödeyecek. Karayolları Genel Müdürlüğü, devletin ve özel şirketlerin işlettiği otoyolların ücretlerini de yeniden düzenledi.",
   "sources": [
    {
     "source": "sozcu.com.tr",
-    "title": "Son Dakika: Erzurum-Artvin kara yolunda otobüs şarampole devrildi! 23 ölü 26 yaralı",
-    "url": "https://www.sozcu.com.tr/son-dakika-erzurum-artvin-kara-yolunda-otobus-sarampole-devrildi-23-olu-25-yarali-p395060"
+    "title": "Otoyol ve köprü geçiş ücretlerine yeni yıl düzenlemesi",
+    "url": "https://www.sozcu.com.tr/otoyol-ve-kopru-gecis-ucretlerine-yeni-yil-duzenlemesi-p395320"
    }
   ]
  },
  {
-  "title": "Altın ve gümüşte 2013’ten bu yana böylesi görülmedi",
-  "summary": "Altın ve gümüş 2026'yı 2013'ten bu yana en sert yıllık düşüşle kapatıyor: Ons altın yılbaşından beri yaklaşık yüzde 17 değer kaybederek 3.577 dolara indi ve ocaktaki 5.594,82 dolarlık rekorunun yüzde 36 altında kaldı. Düşüşte, İran savaşının yükselttiği petrol fiyatları ve enflasyon karşısında merkez bankalarının faiz artırması ile doların son 22 ayın zirvesine çıkması etkili oldu. Gram altın 5.950 liradan, ons gümüş 42,06 dolardan işlem görüyor; platin ve paladyum da 2008'den bu yana en sert yıllık düşüşüne gidiyor.",
+  "title": "İran, Küba'ya İHA ve silah sevkiyatı iddiasını yalanladı",
+  "summary": "İran Dışişleri Sözcüsü İsmail Bekayi, Küba'nın İran'dan İHA ve saldırı silahları aldığı iddiasının tamamen yalan olduğunu söyledi. Hiçbir ülkenin başka bir ülkenin savunma araçlarına sahip olmasını engellememesi gerektiğini savundu. Trump bir gün önce, Küba'nın silah stoklarındaki yeni teknolojilerin kaynağını araştırdıklarını ve bunların İran'dan gelmiş olabileceğini öne sürmüştü. Reuters'a göre İsrail istihbaratı geçen yıl Trump'a, Küba'daki İHA'ların İran'dan geldiğini ve Mar-a-Lago ile diğer ABD hedeflerine yönelik saldırılarda kullanılmasının amaçlandığını bildirmişti.",
   "sources": [
    {
     "source": "sozcu.com.tr",
-    "title": "Altın ve gümüşte 2013’ten bu yana böylesi görülmedi",
-    "url": "https://www.sozcu.com.tr/altin-ve-gumuste-2013-ten-bu-yana-boylesi-gorulmedi-p395083"
+    "title": "İran, Küba'ya İHA ve silah sevkiyatı iddiasını yalanladı",
+    "url": "https://www.sozcu.com.tr/iran-kuba-ya-iha-ve-silah-sevkiyati-iddiasini-yalanladi-p395316"
    }
   ]
  },
  {
-  "title": "Küba'ya Pazartesi saldıran Trump, Kongre'yi bugün haberdar etti",
-  "summary": "Trump, pazartesi günkü Küba saldırılarını iki sayfalık bir mektupla Kongre'ye bildirdi; Savaş Yetkileri Kararı bunun 48 saat içinde yapılmasını şart koşuyor. Mektupta anayasal yetkisine dayandığını, saldırıya kara birliği katılmadığını ve Küba gerilimi tırmandırırsa ordunun yanıt vermeye hazır olduğunu yazdı, ancak askeri eylem için gereken Kongre onayından söz etmedi. NBC News'e konuşan bir yetkiliye göre Pentagon, Küba'nın Guantanamo'ya ya da bölgedeki ABD varlıklarına misilleme yapmasına ve rejimin çökmesine karşı acil durum planlarını güncelliyor; saldırıdan önce bilgilendirilmediklerini söyleyen Demokratlar 3 Ocak'ta Kongre'nin iki kanadının da kontrolünü devralacak.",
+  "title": "Siber saldırı alarmı: ABD’nin bir eyaletinde olağanüstü hal ilan edildi",
+  "summary": "Virginia Valisi Spanberger, kamu kurumlarını hedef alan siber saldırılar üzerine eyalette olağanüstü hal ilan etti. Valilik, yapay zekânın saldırıların hızını ve etkisini önemli ölçüde artırdığını, dünya genelinde siber olaylara müdahale taleplerinin 1 Aralık'tan bu yana yüzde 3 bin yükseldiğini bildirdi. Kararname, eyaletin kaynaklarını hızla seferber etmesini ve temel hizmetleri aksatmaya çalışan saldırganlara ve yapay zekâ ajanlarına karşı savunmasını güçlendirmesini sağlayacak.",
   "sources": [
    {
     "source": "sozcu.com.tr",
-    "title": "Küba'ya Pazartesi saldıran Trump, Kongre'yi bugün haberdar etti",
-    "url": "https://www.sozcu.com.tr/kuba-ya-pazartesi-saldiran-trump-kongre-yi-bugun-haberdar-etti-p395082"
+    "title": "Siber saldırı alarmı: ABD’nin bir eyaletinde olağanüstü hal ilan edildi",
+    "url": "https://www.sozcu.com.tr/siber-saldiri-alarmi-abd-nin-bir-eyaletinde-olaganustu-hal-ilan-edildi-p395306"
    }
   ]
  },
  {
-  "title": "Sosyal medyaya girişte e-Devlet'ten kod alma dönemi başlıyor: Bakan Akın Gürlek tek tek anlattı",
-  "summary": "Adalet Bakanı Akın Gürlek, 15 yaş üstündekilerin sosyal medya hesaplarına e-Devlet'ten alacakları özel bir kodla gireceği \"anahtar modelinin\" 13. Yargı Paketi'yle geleceğini açıkladı. Gürlek'e göre kimlik bilgileri şirketlere verilmeyecek, devlette tutulacak ve kullanıcılar takma isimle paylaşım yapmayı sürdürebilecek; ancak belirlenen katalog suçlardan biri iddia edildiğinde savcılık ya da mahkeme hesabın kime ait olduğunu sorabilecek. Bakan, yabancı sosyal medya şirketlerinin modeli kabul ettiğini söyledi; 15 yaş altına yönelik düzenleme üzerinde ise Aile ve Sosyal Hizmetler Bakanlığı çalışıyor.",
+  "title": "Avrupa kapıyı kapattı, Rusya rotasını kuzeye çevirdi: Buzlu sularda kritik sevkiyat başladı",
+  "summary": "Christophe de Margerie adlı buz kıran tanker, Arctic LNG 2 tesisinden yüklediği sıvılaştırılmış doğal gazı Kuzey Deniz Rotası üzerinden Asya'ya taşıyor. Rotanın doğu kesimi yoğun buz nedeniyle genellikle kasımdan sonra ticari gemilere kapanıyor; gemi iki metre kalınlığındaki buzu tek başına kırabiliyor. Avrupa Birliği'nin Rus gazına kısıtlamaları artırmasıyla Asya'ya yönelen Rusya, rotayı yıl boyunca kullanmak istiyor. Tahmini varış tarihi 10 Ocak, yükün hangi limana teslim edileceği ise belli değil.",
   "sources": [
    {
     "source": "sozcu.com.tr",
-    "title": "Sosyal medyaya girişte e-Devlet'ten kod alma dönemi başlıyor: Bakan Akın Gürlek tek tek anlattı",
-    "url": "https://www.sozcu.com.tr/sosyal-medyaya-giriste-e-devlet-ten-kod-alma-donemi-basliyor-bakan-akin-gurlek-tek-tek-anlatti-p395075"
+    "title": "Avrupa kapıyı kapattı, Rusya rotasını kuzeye çevirdi: Buzlu sularda kritik sevkiyat başladı",
+    "url": "https://www.sozcu.com.tr/avrupa-kapiyi-kapatti-rusya-rotasini-kuzeye-cevirdi-buzlu-sularda-kritik-sevkiyat-basladi-p395304"
    }
   ]
  },
  {
-  "title": "Emekli maaşlarında yeni hesap: Zam oranları ve yaş sınırı değişiyor! EYT’liler zararlı çıkacak",
-  "summary": "Türkiye gazetesinin haberine göre emekliye enflasyon farkının dışında verilecek ek zam için ekonomi yönetimi teknik çalışmasını tamamladı; 800 milyar lira olarak açıklanan kaynak hesaplamada 640 milyar lira civarında kalınca bütçenin yedi kaleminde kesintiye gidildi. Kaynağın yaklaşık yüzde 70'i 17 milyondan fazla emekliye eşit tutarda seyyanen zam olarak, kalanı prim günü ve yaşa göre dağıtılacak. 23 bin 552 lira olan en düşük aylığın 28 bin 500 liraya, 60 yaş üstünde 30 bin liraya çıkarılması planlanıyor; 39-42 yaşında emekli olan 560 bin EYT'li iyileştirmeden daha az yararlanabilir, torba teklifin 4 Ocak'ta Meclis'e sunulması bekleniyor.",
+  "title": "Bakan Bayraktar: Gabar’da üretim rekor seviyeye çıktı",
+  "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Şırnak'taki Gabar sahasında günlük petrol üretiminin 31 Aralık itibarıyla 86 bin 600 varile ulaştığını açıkladı. Bu, bölgede bugüne kadarki en yüksek günlük üretim. Kasım sonunda üretim günde 84 bin varildi.",
   "sources": [
    {
     "source": "sozcu.com.tr",
-    "title": "Emekli maaşlarında yeni hesap: Zam oranları ve yaş sınırı değişiyor! EYT’liler zararlı çıkacak",
-    "url": "https://www.sozcu.com.tr/emekli-maaslarinda-yeni-hesap-zam-oranlari-ve-yas-siniri-degisiyor-eyt-liler-zararli-cikacak-p395064"
+    "title": "Bakan Bayraktar: Gabar’da üretim rekor seviyeye çıktı",
+    "url": "https://www.sozcu.com.tr/bakan-bayraktar-gabar-da-uretim-rekor-seviyeye-cikti-p395297"
    }
   ]
  },
  {
-  "title": "Kırsal kalkınma yatırımlarına yüzde 70'e kadar hibe desteği",
-  "summary": "Erdoğan'ın imzasıyla yayımlanan karara göre kırsal alandaki yatırımlara, hibeye esas proje tutarı üst limitinin yüzde 50'si ile 70'i arasında hibe verilecek; uygulama 1 Ocak 2027'de başlıyor. Destek tarım ürünlerinin işlenmesi ve depolanmasını, su ürünlerini, arıcılığı, tasarruflu sulamayı, ortak makine parklarını ve yapay zekâ ile robotik gibi dijital tarım yatırımlarını kapsıyor. Bütçenin en az yüzde 20'si kadın ve genç girişimcilere ayrılacak; iller, limitler ve başvuru koşulları Tarım ve Orman Bakanlığının tebliğiyle belirlenecek.",
+  "title": "Son dakika... Dışişleri Bakanlığından İsrail’in Suriye’ye yönelik saldırılarına kınama",
+  "summary": "Dışişleri Bakanlığı, İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerine düzenlediği son saldırıları ve sivillere yönelik ihlallerini kınadı. Saldırıların uluslararası hukuku açıkça ihlal ettiğini ve tüm bölgeyi istikrarsızlaştırma riski taşıdığını belirterek derhal durdurulmasını istedi. Bakanlık, İsrail'i işgal ettiği Suriye topraklarından çekilmeye ve 1974 tarihli Kuvvetlerin Ayrıştırılması Anlaşması'na uymaya çağırdı.",
   "sources": [
    {
     "source": "sozcu.com.tr",
-    "title": "Kırsal kalkınma yatırımlarına yüzde 70'e kadar hibe desteği",
-    "url": "https://www.sozcu.com.tr/kirsal-kalkinma-yatirimlarina-yuzde-70-e-kadar-hibe-destegi-p395054"
+    "title": "Son dakika... Dışişleri Bakanlığından İsrail’in Suriye’ye yönelik saldırılarına kınama",
+    "url": "https://www.sozcu.com.tr/son-dakika-disisleri-bakanligindan-israil-in-suriye-ye-yonelik-saldirilarina-kinama-p395279"
    }
   ]
  },
  {
-  "title": "Anayasa Mahkemesi üyeliğine Şükran Doğan seçildi",
-  "summary": "Cumhurbaşkanı Erdoğan, Danıştay üyesi Şükran Doğan'ı Anayasa Mahkemesi üyeliğine seçti. Danıştay Genel Kurulu'nun 15 Aralık'taki oylamasında 102 üyeden 51'i Abdullah Aygün'e, 24'ü Doğan'a, 12'si Gülay Ölmez'e oy vermiş, üç isim Cumhurbaşkanlığına sunulmuştu. 1977 doğumlu Doğan, Çalışma ve Sosyal Güvenlik Bakanlığında Hukuk Hizmetleri Genel Müdürlüğü yaptıktan sonra bu yıl haziranda Danıştay üyeliğine seçilmişti.",
-  "sources": [
-   {
-    "source": "sozcu.com.tr",
-    "title": "Anayasa Mahkemesi üyeliğine Şükran Doğan seçildi",
-    "url": "https://www.sozcu.com.tr/anayasa-mahkemesi-uyeligine-sukran-dogan-secildi-p395052"
-   }
-  ]
- },
- {
-  "title": "Bakanlık duyurdu: Evlilik kredisi desteği artırıldı",
-  "summary": "Aile ve Sosyal Hizmetler Bakanlığı, iki yıl geri ödemesiz ve faizsiz evlilik kredisini Ocak 2027'den itibaren 18-25 yaş için 300 bin liraya, 26-29 yaş için 250 bin liraya çıkardı. Evliliğinin ilk 48 ayında çocuk sahibi olan çiftlere hibe ve geri ödeme kolaylığı da sürecek.",
-  "sources": [
-   {
-    "source": "sozcu.com.tr",
-    "title": "Bakanlık duyurdu: Evlilik kredisi desteği artırıldı",
-    "url": "https://www.sozcu.com.tr/evlilik-kredisi-destegi-artirilacak-2027-p395025"
-   }
-  ]
- },
- {
-  "title": "Halkbank'ın esnaf kredilerinde ücret ve komisyonlara sınır",
-  "summary": "Halkbank'ın esnaf ve sanatkârlara kullandırdığı Hazine faiz destekli kredilerde ücret, kesinti ve komisyonların toplamı kredi tutarının yüzde 2'sini aşamayacak; bloke ve risk payı kesintileri bu sınırın dışında. 1 Ocak 2027'de yürürlüğe giren karara göre işletme kredilerinin en az yüzde 33'ünün faturayla belgelenmesi ya da nakde çevrilemeyen bir ticari karta aktarılması gerekiyor. Şartlara uymayan ya da krediyi nakde dönüştürenler faiz desteğini kaybedecek.",
+  "title": "İtalya'da bankacılık hizmetlerine siber saldırı önlemi",
+  "summary": "İtalya'da bankalara dijital altyapı sağlayan CSE, internet tabanlı hizmetlerini 31 Aralık akşamından 4 Ocak sabahına kadar durdurdu. Şirket kesintiyi olağanüstü bakım olarak tanımladı; İtalyan basınına göre karar, Noel tatilinde altyapısını hedef alan bir siber saldırının ardından alındı. CSE'nin CEO'su Vittorio Lombardi, tatillerde saldırıların yoğunlaştığını ve risk almak istemediklerini söyledi; yapay zekâ araçlarıyla bulunması kolaylaşan sistem açıklarını da bu sürede gidermeyi hedefliyorlar. Kesinti, aralarında Banca Generali ve Banca Popolare Pugliese'nin de bulunduğu bankaları etkiliyor. Sonbaharda başka bir teknoloji şirketine yapılan saldırı yaklaşık 30 finans kuruluşunu etkilemişti.",
   "sources": [
    {
     "source": "bloomberght.com",
-    "title": "Halkbank'ın esnaf kredilerinde ücret ve komisyonlara sınır",
-    "url": "https://www.bloomberght.com/halkbank-in-esnaf-kredilerinde-ucret-ve-komisyonlara-sinir-3799292"
+    "title": "İtalya'da bankacılık hizmetlerine siber saldırı önlemi",
+    "url": "https://www.bloomberght.com/italya-da-bankacilik-hizmetlerine-siber-saldiri-onlemi-3799408"
    }
   ]
  },
  {
-  "title": "THY'den Airbus siparişlerinde değişiklik",
-  "summary": "Türk Hava Yolları, Airbus'a verdiği 25 adet A350-900 siparişini daha büyük A350-1000 modeline çevirdi ve 10 adet A350F kargo uçağı için kesin sipariş verme kararı aldı. Kargo uçaklarının beşi mevcut A350F satın alma hakkından, beşi de A350F'ye dönüştürülen A350-900 haklarından geliyor. Yönetim kurulu kararı 17 Aralık'ta alınmış, belirsizlikler nedeniyle açıklanması ertelenmişti.",
+  "title": "ABD, İran bağlantılı 475 milyon dolarlık dijital varlığa el koydu",
+  "summary": "ABD Merkez Kuvvetler Komutanlığı, 2026'da İran'la bağlantılı yaklaşık 475 milyon dolarlık dijital paraya el konduğunu açıkladı. Komutan Brad Cooper, amaçlarının Devrim Muhafızları'nın vekil milisleri ve saldırıları finanse eden gelir kaynaklarını ortadan kaldırmak olduğunu söyledi. İran Merkez Bankası'yla bağlantılı olduğu belirtilen dondurulmuş varlıklar, mahkeme kararları uyarınca Irak ve Afganistan'da 2003-2019 arasında görev yapan askerler ve sivil yükleniciler ile hayatını kaybeden askerlerin ailelerinden oluşan 1.300'ü aşkın kişiye dağıtılacak.",
   "sources": [
    {
     "source": "bloomberght.com",
-    "title": "THY'den Airbus siparişlerinde değişiklik",
-    "url": "https://www.bloomberght.com/thy-den-airbus-siparislerinde-degisiklik-3799285"
+    "title": "ABD, İran bağlantılı 475 milyon dolarlık dijital varlığa el koydu",
+    "url": "https://www.bloomberght.com/abd-iran-baglantili-475-milyon-dolarlik-dijital-varliga-el-koydu-3799407"
    }
   ]
  },
  {
-  "title": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
-  "summary": "BDDK, bankacılıktaki parasal sınırları 1 Ocak 2027'den geçerli olmak üzere yükseltti. Bir gayrimenkul için iki ayrı değerleme raporu zorunluluğu 10 milyon yerine 30 milyon liradan sonra başlayacak; kredi alan şirketlerden bağımsız denetimli tablo istenen risk sınırı 200 milyondan 600 milyon liraya, derecelendirme notu istenen sınır 750 milyondan 2 milyar liraya çıktı. Sınırlar bundan sonra, aksi karar alınmadıkça her yıl yeniden değerleme oranında artacak.",
+  "title": "E-arşiv fatura zorunluluğuna erteleme",
+  "summary": "Basit usulde vergilendirilen mükellefler ile işletme hesabı defteri tutanların bütün faturalarını elektronik düzenleme zorunluluğu bir yıl ertelenerek 1 Ocak 2028'e alındı. Bu mükellefler 2027 boyunca yalnızca 5 bin lirayı aşan faturalarını e-arşiv fatura olarak düzenleyecek, bu tutarı aşmayanlar için kâğıt fatura kullanabilecek. Önceki düzenleme, tutarına bakılmaksızın tüm faturaların 1 Ocak 2027'den itibaren elektronik olmasını öngörüyordu.",
   "sources": [
    {
     "source": "bloomberght.com",
-    "title": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
-    "url": "https://www.bloomberght.com/bddk-dan-bankacilik-islemlerinde-parasal-sinir-artisi-3799273"
+    "title": "E-arşiv fatura zorunluluğuna erteleme",
+    "url": "https://www.bloomberght.com/e-arsiv-fatura-zorunluluguna-erteleme-3799402"
    }
   ]
  },
  {
-  "title": "İran, hasar gören havalimanlarının yeniden açıldığını duyurdu",
-  "summary": "İran, 12 ve 40 gün süren savaşlarda ABD ve İsrail saldırılarıyla hasar gören tüm havalimanlarının yeniden açıldığını duyurdu. Havalimanları şirketinin yönetim kurulu üyesi Ali Rustemi, kulesi zarar gören yerlerde geçici mobil kulelerin, terminali kullanılamayan yerlerde alternatif terminallerin hizmete alındığını söyledi. Şirket eylülde 27 havalimanının pist, terminal, kule ve seyrüsefer sistemlerinde hasar olduğunu açıklamıştı.",
+  "title": "2027 gelir vergisi dilimleri belli oldu",
+  "summary": "2027'de yıllık 240 bin liraya kadar olan gelirler yüzde 15, 500 bin liraya kadar yüzde 20, 1 milyon 270 bin liraya kadar yüzde 27, 6 milyon 700 bin liraya kadar yüzde 35, üstü ise yüzde 40 oranında vergilendirilecek. Ücretlilerde yüzde 27'lik dilimin üst sınırı 1 milyon 900 bin lira. Tutarlar yüzde 27,83'lük yeniden değerleme oranına göre artırıldı. Kira gelirindeki vergi istisnası 74 bin liraya, günlük yemek bedeli istisnası 380 liraya, ulaşım bedeli istisnası 200 liraya yükseltildi.",
   "sources": [
    {
     "source": "bloomberght.com",
-    "title": "İran, hasar gören havalimanlarının yeniden açıldığını duyurdu",
-    "url": "https://www.bloomberght.com/iran-hasar-goren-havalimanlarinin-yeniden-acildigini-duyurdu-3799267"
+    "title": "2027 gelir vergisi dilimleri belli oldu",
+    "url": "https://www.bloomberght.com/2027-gelir-vergisi-dilimleri-belli-oldu-3799399"
    }
   ]
  },
  {
-  "title": "Küresel bankalar siber güvenlik önlemlerini artırıyor",
-  "summary": "Asya ve Avrupa'da bankalar, yapay zekâ destekli siber saldırılar yüzünden önlemlerini sıkılaştırıyor. Çin'in en büyük bankaları, geçen hafta bazı işletmelerden milyonlarca yuan çalınmasının ardından kurumsal ödemelerde elle kontrole döndü; Belçika ve Hollanda'daki bazı bankalar çevrimiçi hizmetleri ikinci gün de kısıtladı, Malta'nın en büyük bankası ise üç gün aksayan ödemelerin ardından hizmetlerini kısmen açtı. Hindistan Merkez Bankası bankalardan 20'den fazla saldırı senaryosunu denemelerini istedi, Pakistan Merkez Bankası da güvenlik güncellemeleri nedeniyle geçici kesintiler olabileceğini duyurdu.",
+  "title": "TMO, Ocak'ta 3,5 milyon ton hububatı satışa açacak",
+  "summary": "Toprak Mahsulleri Ofisi, ocak ayında yaklaşık 3,5 milyon ton hububatı satışa çıkaracağını ve fiyatları artırmayacağını açıkladı. Satışlar hasat döneminde ilan edilen fiyatlardan sürecek; önceki aylardan farklı olarak birinci kalite buğday, 2026 ürünü lisanslı depo stokları ve kapalı depolardaki stoklar da satışa açılacak. Yemlik buğdayda yem ve kanatlı sektörüne 90 gün vadeli, vade farksız satış devam edecek.",
   "sources": [
    {
     "source": "bloomberght.com",
-    "title": "Küresel bankalar siber güvenlik önlemlerini artırıyor",
-    "url": "https://www.bloomberght.com/kuresel-bankalar-siber-guvenlik-onlemlerini-artiriyor-3799266"
+    "title": "TMO, Ocak'ta 3,5 milyon ton hububatı satışa açacak",
+    "url": "https://www.bloomberght.com/tmo-ocak-ta-3-5-milyon-ton-hububati-satisa-acacak-3799395"
    }
   ]
  },
  {
-  "title": "Rusya'da akaryakıt fiyatları enflasyonu ikiye katladı",
-  "summary": "Rusya'da benzin ve motorin fiyatları son bir yılda yüzde 16 ila 18 arttı; bu, yüzde 8'e yakın seyreden enflasyonun en az iki katı. Artışın arkasında Ukrayna'nın petrol rafinerilerine yönelik insansız hava aracı saldırıları var; arz sıkıntısı birçok bölgede satışların kısıtlanmasına ve ülkenin yurt dışında yakıt aramasına yol açtı. Merkez Bankası, enflasyonun yıl sonu tahminini aşmasının ardından yüzde 14 olan faizi 2027'de artırabileceğini açıklamıştı.",
+  "title": "KİT'ler ve özelleştirilecek kuruluşların borcu yaklaşık 1,4 trilyon lira oldu",
+  "summary": "Hazine ve Maliye Bakanlığı verilerine göre kamu iktisadi teşebbüsleri ile özelleştirme programındaki kuruluşların toplam borcu 2026'nın üçüncü çeyreğinde 1 trilyon 406 milyar liraya ulaştı. Bunun 1 trilyon 24 milyar lirası iç, 382 milyar lirası dış borç. İç borçta en büyük kalem 477 milyar lirayla ticari bankalara olan borçlar; kamu işletmelerine olan borç ise 258 milyar lira.",
   "sources": [
    {
     "source": "bloomberght.com",
-    "title": "Rusya'da akaryakıt fiyatları enflasyonu ikiye katladı",
-    "url": "https://www.bloomberght.com/rusya-da-akaryakit-fiyatlari-enflasyonu-ikiye-katladi-3799265"
+    "title": "KİT'ler ve özelleştirilecek kuruluşların borcu yaklaşık 1,4 trilyon lira oldu",
+    "url": "https://www.bloomberght.com/kit-ler-ve-ozellestirilecek-kuruluslarin-borcu-yaklasik-1-4-trilyon-lira-oldu-3799368"
    }
   ]
  },
  {
-  "title": "Çin'den 3. çeyrekte cari fazla",
-  "summary": "Çin'in cari dengesi 2026'nın üçüncü çeyreğinde 284,4 milyar dolar fazla verdi; fazla ilk çeyrekte 184,3 milyar, ikinci çeyrekte 193,7 milyar dolardı. Artış mal ticaretindeki 355,1 milyar dolarlık fazladan geldi, hizmet ticareti 63,9 milyar dolar açık verdi. İhracat temmuzda yıllık yüzde 23,9, ağustosta yüzde 25, eylülde yüzde 36,3 büyümüştü.",
+  "title": "Hazine 1,7 trilyon liralık iç borçlanmaya gidecek",
+  "summary": "Hazine, ocak-mart döneminde 1 trilyon 838,8 milyar liralık iç borç ödemesine karşılık 1 trilyon 679,5 milyar lira iç borçlanma yapacak. Borçlanma ocakta 610,8 milyar, şubatta 648 milyar, martta 420,7 milyar lira olacak. Dış borç ödemeleriyle birlikte üç ayda yapılacak toplam ödeme 2 trilyon 353,7 milyar liraya ulaşıyor; bunun 515 milyar lirası dış borç servisi. Dönem boyunca 17 tahvil, üç bono ve beş kira sertifikası ihraç edilecek.",
   "sources": [
    {
     "source": "bloomberght.com",
-    "title": "Çin'den 3. çeyrekte cari fazla",
-    "url": "https://www.bloomberght.com/cin-den-3-ceyrekte-cari-fazla-3799258"
+    "title": "Hazine 1,7 trilyon liralık iç borçlanmaya gidecek",
+    "url": "https://www.bloomberght.com/hazine-1-7-trilyonluk-ic-borclanmaya-gidecek-3799360"
    }
   ]
  },
  {
-  "title": "EPDK, Gün Öncesi Piyasası'nda elektrik tavan fiyatını yüzde 66,7 artırdı",
-  "summary": "EPDK, toptan elektrik piyasasındaki tavan fiyatları 1 Ocak 2027'den itibaren yükseltti: Gün Öncesi Piyasası'nda sınır yüzde 66,7 artışla megavatsaat başına 7 bin 500 liraya, Dengeleme Güç Piyasası'nda yüzde 33,3 artışla 6 bin liraya çıktı. Karar tüketici tarifelerini doğrudan değiştirmiyor. Enerji uzmanı Burak Yitgin, tavan fiyata bu yıl geçen yıldan yüzde 57 daha az saat ulaşıldığını, ancak Son Kaynak Tedarik Tarifesi'ndeki tüketicilerin maliyetinin artabileceğini, ortalama fiyatta ise BOTAŞ'ın santrallere uygulayacağı doğalgaz fiyatının belirleyici olacağını söyledi.",
+  "title": "ABD'de işsizlik maaşı başvuruları tarihi düşük seviyelerde kaldı",
+  "summary": "ABD'de ilk kez işsizlik maaşına başvuranların sayısı 26 Aralık'ta biten haftada 6 bin artarak 188 bine çıktı; veri beklentilere paralel geldi. Dört haftalık ortalama 186 bin 250 oldu. Süren başvurular 1 milyon 637 bin seviyesinde.",
   "sources": [
    {
     "source": "bloomberght.com",
-    "title": "EPDK, Gün Öncesi Piyasası'nda elektrik tavan fiyatını yüzde 66,7 artırdı",
-    "url": "https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255"
+    "title": "ABD'de işsizlik maaşı başvuruları tarihi düşük seviyelerde kaldı",
+    "url": "https://www.bloomberght.com/abd-de-issizlik-maasi-basvurulari-tarihi-dusuk-seviyelerde-kaldi-3799359"
    }
   ]
  },
  {
-  "title": "AMB/Kocher: Tahvil tedirginliğinin çözümü için araçlar var",
-  "summary": "Avrupa Merkez Bankası yetkilisi Kocher, yatırımcıların Fransa'nın mali politikasına dair endişeleri için AB'nin ve bankanın araçları ile acil durum önlemleri bulunduğunu, ancak şu anda acil durumdan söz etmek için neden olmadığını söyledi. Tahvil getiri farkının son aylarda daraldığını, Fransa'nın 2027 bütçesinin de onaylandığını belirterek iyimser olduğunu ekledi. Fransa'da bütçe açığının gelecek yıl milli gelirin yüzde 5'i civarında kalması bekleniyor ve nisanda cumhurbaşkanlığı seçimi yapılacak.",
+  "title": "İthalat rejimi ve ilave gümrük vergilerine güncelleme",
+  "summary": "Resmi Gazete'de yayımlanan iki Cumhurbaşkanı kararı, 2027 ithalat rejimini ve ilave gümrük vergilerini yeniden belirledi. Düzenlemeler tarım, otomotiv, tekstil, kimya, makine ve elektronik ürünlerini kapsıyor; gümrük vergisi belirli et ürünlerinde yüzde 225'e, bazı tahıllarda yüzde 130'a kadar çıkıyor. Vergisi yeni getirilen ya da artırılan ürünlerde beyannameler 31 Ocak'a kadar tescil edilirse önceki oranlar geçerli olacak. Ayrı bir kararla belirli kaplamalı kumaşların 8 milyon metrekarelik ithalatında ilave vergiden yıl sonuna kadar vazgeçildi.",
   "sources": [
    {
     "source": "bloomberght.com",
-    "title": "AMB/Kocher: Tahvil tedirginliğinin çözümü için araçlar var",
-    "url": "https://www.bloomberght.com/ambkocher-tahvil-tedirginliginin-cozumu-icin-araclar-var-3799252"
+    "title": "İthalat rejimi ve ilave gümrük vergilerine güncelleme",
+    "url": "https://www.bloomberght.com/ithalat-rejimi-ve-ilave-gumruk-vergilerine-guncelleme-3799354"
    }
   ]
  },
  {
-  "title": "Kuzey Kore liderinden dikkat çeken ‘Küba’ açıklaması",
-  "summary": "Kuzey Kore lideri Kim Jong Un, ABD'nin Küba saldırısını \"egemenliğin en ağır ihlali\" olarak niteledi ve Washington'dan ablukayı ve yaptırımları sona erdirmesini istedi. Kim, ABD'nin Venezuela ve İran'dan sonra bu yıl üçüncü kez egemen bir ülkeye askeri güç kullandığını söyledi. Trump'la \"mükemmel bir kişisel ilişkisi\" olduğunu da belirten Kim, Washington'ın ülkesini nükleer silahlı devlet olarak tanıması halinde iyi ilişkilere açık olduklarını, silahsızlanma talebi sürerse karşılık vereceklerini kaydetti.",
+  "title": "Mehmet Uçum, bölücü açılımın 2027 rotasını anlattı: Öcalan’ın ‘iradesi’ ve yeni anayasa…",
+  "summary": "Cumhurbaşkanı Başdanışmanı Mehmet Uçum, 2027'ye girerken silah bırakma sürecinin teyit raporuna elverişli hale geleceğini öngördü. Uçum'a göre silah bırakmaya direnenler sürecin dışına çıkar ve güvenlik tedbirleriyle karşılaşır; yasanın kapsamı dışında kalıp silah bırakmayı destekleyenlere ise böyle bir tedbir uygulanmaz. Muhataplarla yürütülen temasın üç konusu var: Örgütün feshi, toplumla bütünleşme ve demokratik siyasete uyum. Uçum, esas olanın süreçte yer alanların Öcalan'ın demokratikleşme iradesine bağlı hareket etmesi olduğunu yazdı. Yeni ve sivil anayasayı bu süreçten ayrı, toplumun tüm kesimlerinin katılacağı bir müzakereyle yürütülecek reform sürecinin parçası saydı.",
   "sources": [
    {
     "source": "veryansintv.com/direct",
-    "title": "Kuzey Kore liderinden dikkat çeken ‘Küba’ açıklaması",
-    "url": "https://www.veryansintv.com/kuzey-kore-liderinden-dikkat-ceken-kuba-aciklamasi"
+    "title": "Mehmet Uçum, bölücü açılımın 2027 rotasını anlattı: Öcalan’ın ‘iradesi’ ve yeni anayasa…",
+    "url": "https://www.veryansintv.com/mehmet-ucum-bolucu-acilimin-2027-rotasini-anlatti-ocalanin-iradesi-ve-yeni-anayasa"
    }
   ]
  },
  {
-  "title": "Geniş tanımlı işsiz sayısı 12 milyon 962 bine yükseldi",
-  "summary": "DİSK-AR'ın hesabına göre geniş tanımlı işsiz sayısı kasımda 12 milyon 962 bine çıktı; artış son bir yılda 831 bin, son iki yılda 1 milyon 247 bin kişi oldu. Dar tanımlı işsiz sayısı aynı ayda 3 milyon 352 bin. Dar tanımlı işsizlik oranı iki yılda yüzde 8,3'ten 9,3'e, geniş tanımlı oran yüzde 28,9'dan 31,4'e yükseldi.",
+  "title": "Özgür Özel’den yeni yıl mesajı: 2027 seçim yılı olmalıdır",
+  "summary": "Yeni Parti Genel Başkanı Özgür Özel, adil rekabet içinde yapılacak ve sonucuna herkesin saygı duyacağı bir seçimin Türkiye'yi siyasi ve ekonomik açıdan rahatlatacağını söyledi. 21 Mayıs 2026'da mahkemenin CHP hakkında butlan kararı verdiğini, 24 Mayıs'ta parti binasının kapılarının polis zoruyla kırıldığını hatırlattı; Yeni Parti'nin 24 Temmuz'da kurulduğunu ve ana muhalefet olduğunu belirtti. İktidarı, milletin barış umudundan kendi iktidarına pay çıkarmakla suçladı; siyasi tutukluların serbest bırakılmasını, uzun tutukluluğa ve kayyım uygulamasına son verilmesini istedi. 2027 bütçesinin faize 4 trilyon lira ayırdığını, ekonomik krizin derinleşerek süreceğini savundu.",
   "sources": [
    {
     "source": "veryansintv.com/direct",
-    "title": "Geniş tanımlı işsiz sayısı 12 milyon 962 bine yükseldi",
-    "url": "https://www.veryansintv.com/genis-tanimli-issiz-sayisi-12-milyon-962-bine-yukseldi"
+    "title": "Özgür Özel’den yeni yıl mesajı: 2027 seçim yılı olmalıdır",
+    "url": "https://www.veryansintv.com/ozgur-ozelden-yeni-yil-mesaji-2027-secim-yili-olmalidir"
    }
   ]
  },
  {
-  "title": "BM Güvenlik Konseyi’nin Küba oturumundan karar çıkmadı: ABD’nin müdahalesine İngiltere ve Fransa’dan eleştiri, Çin ve Rusya’dan kınama",
-  "summary": "Küba, Rusya ve Çin'in talebiyle olağanüstü toplanan BM Güvenlik Konseyi, ABD'nin Havana saldırısına ilişkin karar almadan dağıldı. Rusya ve Çin saldırıyı kınadı; İngiltere, müdahaleyi uluslararası hukuk açısından haklı çıkaracak kanıt görmediğini ve destekleyemeyeceğini, Fransa ise hukuka aykırı olduğunu söyledi. ABD temsilcisi Mike Waltz Küba'nın tehdit oluşturabilecek askeri kapasite geliştirdiğini savundu, Küba temsilcisi bunu reddetti; görev süresi biten Genel Sekreter Guterres \"Hukukun gücü, gücün hukukuna üstün gelmeli\" dedi.",
+  "title": "Cihaz desteğiyle nefes alan 78 yaşındaki karikatürist Nuri Kurtcebe cezaevine girecek",
+  "summary": "Cumhurbaşkanı'na hakaret suçundan aldığı 1 yıl 14 ay 7 günlük hapis cezası eylülde kesinleşen karikatürist Nuri Kurtcebe'nin 5 Ocak'a kadar teslim olması ve yaklaşık üç ay cezaevinde kalması bekleniyor. Ceza, 2017 ve 2018'deki beş Facebook paylaşımına dayanıyor. Solunum cihazlarıyla yaşayan ve yüzde 90 engelli raporu bulunan Kurtcebe'nin cezasını evde çekme talebi, bunun suç işlemeyi teşvik edeceği gerekçesiyle reddedildi. Mersin'deki hastanenin sağlık kurulu cezaevinde kalabileceği yönünde rapor verdi; avukatı, raporlar arasındaki çelişki için Adli Tıp Kurumu'na başvurulmasını istiyor. Karikatür ve mizah dünyasından 74 isim ortak bildiriyle karara tepki gösterdi.",
   "sources": [
    {
     "source": "veryansintv.com/direct",
-    "title": "BM Güvenlik Konseyi’nin Küba oturumundan karar çıkmadı: ABD’nin müdahalesine İngiltere ve Fransa’dan eleştiri, Çin ve Rusya’dan kınama",
-    "url": "https://www.veryansintv.com/bm-guvenlik-konseyinin-kuba-oturumundan-karar-cikmadi-abdnin-mudahalesine-ingiltere-ve-fransadan-elestiri-cin-ve-rusyadan-kinama"
+    "title": "Cihaz desteğiyle nefes alan 78 yaşındaki karikatürist Nuri Kurtcebe cezaevine girecek",
+    "url": "https://www.veryansintv.com/cihaz-destegiyle-nefes-alan-78-yasindaki-karikaturist-nuri-kurtcebe-cezaevine-girecek"
    }
   ]
  },
  {
-  "title": "Yeni yılda internete zam! İşte beklenen oran…",
-  "summary": "Telekomünikasyon işletmecilerinin derneği TELKODER'in başkanı Halil Nadir Teberci, Türk Telekom'un internet sağlayıcılara uyguladığı toptan tarifeyi 1 Ocak'ta yaklaşık yüzde 13 artırmayı öngördüğünü açıkladı. Teberci'ye göre bu artış sağlayıcıların maliyetini yükseltecek ve abone fiyatlarına kaçınılmaz olarak baskı yapacak, yansıma her şirkette farklı olacak. Dernek, temmuzda yüzde 28,59 olması gerekirken yüzde 37,59 oranında yapıldığını söylediği artışı yargıya taşımıştı.",
-  "sources": [
-   {
-    "source": "veryansintv.com/direct",
-    "title": "Yeni yılda internete zam! İşte beklenen oran…",
-    "url": "https://www.veryansintv.com/yeni-yilda-internete-zam-iste-beklenen-oran"
-   }
-  ]
- },
- {
-  "title": "İmralı'da Öcalan koordinatörlüğündeki kurulda kimler var, nasıl çalışacak?",
-  "summary": "Abdullah Öcalan'ın koordinatörlüğünde kurulan Barış ve Demokratik Toplum Koordinasyonu'nda siyasi hareketten ve kadın hareketinden iki temsilci ile İmralı'da Öcalan'la birlikte kalan bazı isimler yer alıyor; sözcüler DEM Parti'den Ebru Günay ve Hakkı Saruhan Oluç. DEM Partili Pervin Buldan, yapının daha çok \"dağdan gelişleri\" izleyip çıkan sorunları çözeceğini ve İmralı Heyeti'yle paralel çalışacağını söyledi. Kurulda devlet görevlileri de olacak ama isimleri açıklanmayabilir; kuruluş aşamasında Kandil ve Avrupa'dan düşünülen bazı isimlere devletin itiraz ettiği belirtiliyor, iktidardan ise henüz açıklama yapılmadı.",
+  "title": "Tutuklu gazeteci Selahattin Günday'ın tahliye talebi dördüncü kez reddedildi",
+  "summary": "Silivri Sulh Ceza Hâkimliği, gazeteci Selahattin Günday'ın tahliye talebini 31 Aralık'ta dördüncü kez reddetti. Günday, eski MİT görevlisi Kaşif Kozinoğlu'nun 2011'de cezaevinde ölmesiyle ilgili 15 yıl sonra yeniden açılan soruşturmada üç ayı aşkın süredir tutuklu. Kozinoğlu'nun adliyeye girerken çekilen görüntülerini yaymakla ve suç örgütü kurmakla suçlanıyor; görüntüleri kendisinin çekmediğini söylüyor, tüm suçlamaları reddediyor. Avukatları, eylemin o tarihte kanunda suç sayılmadığını ve zaman aşımına uğradığını savunuyor ve Anayasa Mahkemesi'ne başvurdu. Soruşturmada dokuz kişi tutuklu.",
   "sources": [
    {
     "source": "bbc.com/turkce",
-    "title": "İmralı'da Öcalan koordinatörlüğündeki kurulda kimler var, nasıl çalışacak?",
-    "url": "https://www.bbc.com/turkce/articles/c3qjj4l2lp7zo?at_medium=RSS&at_campaign=rss"
-   }
-  ]
- },
- {
-  "title": "Fon krizinde önemli tarihler: Kaç kişi tutuklandı ve tahliye oldu?",
-  "summary": "Fon soruşturmasında 30 Aralık'ta, aralarında BDDK'nın eski 4. Daire Başkanı Mustafa Alper Taş'ın da bulunduğu dört kişi tahliye edildi; toplam tahliye sayısının 15'e çıktığı belirtiliyor. Üç gün önce de eski AKP milletvekili Ertan Aydın ve eski Takasbank Genel Müdürü Yunus Arıncı'nın aralarında olduğu dört kişi tahliye edilmiş, Aydın ve Arıncı'ya ev hapsi verilmişti. Adalet Bakanı Akın Gürlek'in 22 Kasım'daki açıklamasına göre soruşturmada 632 şüpheli var, 91 şirkete kayyum atandı ve gönüllü iade kapsamında 85 kişiden 44,58 milyar lira toplandı.",
-  "sources": [
-   {
-    "source": "bbc.com/turkce",
-    "title": "Fon krizinde önemli tarihler: Kaç kişi tutuklandı ve tahliye oldu?",
-    "url": "https://www.bbc.com/turkce/articles/cmzxjn4205xqo?at_medium=RSS&at_campaign=rss"
+    "title": "Tutuklu gazeteci Selahattin Günday'ın tahliye talebi dördüncü kez reddedildi",
+    "url": "https://www.bbc.com/turkce/articles/cq8r7kjyl6leo?at_medium=RSS&at_campaign=rss"
    }
   ]
  }
